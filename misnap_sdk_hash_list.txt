@@ -1,54 +1,60 @@
 IADCommon.xcframework
-	ios-arm64_x86_64-simulator 876b6b5179337d8ee984737cf37d7152de74ec3f2c4e7a331207b4e7547ae3a5
-	ios-arm64                  df7d387799a338e2506584da08ee82a9be204834f96b6ff9b2d9a6030e593f3d
+	ios-arm64_x86_64-simulator 228d78ec20882a608b68c1fd319dd5912b2e2bef2f0379a978043ce758a59789
+	ios-arm64                  a262ebbf5a37fcc3253ff0ac9bdda6ff446dd6a0f81b08b0439d142379c341be
 MiSnapAssetManager.xcframework
-	ios-arm64_x86_64-simulator 6799c8d11e96f82a2b1f56a3eee29146773f66afdb3ba75ba41c2dd6a0a08c61
-	ios-arm64                  11505bead2551c6e91141e6b7a14b6dda6ef6095622be3715391aa14355391b9
+	ios-arm64_x86_64-simulator 3cd6fda453cc3ddb5b5b979734dbeb04241424682f23ac6ddfe1cc73dd100bc9
+	ios-arm64                  fdd2528e4437775c49061c31b58ea931e517a8a9612c6e843d059dfe35bb6eab
 MiSnapCore.xcframework
-	ios-arm64_x86_64-simulator 216aa2c6a94c0f358d622abd234c2b1da13837329cf690af7c260b498a998ad6
-	ios-arm64                  50f2e5bedd91bf57b5713a32f5cd5a0a09901a4911a51bfde97debec6a5166dc
+	ios-arm64_x86_64-simulator 650f0846dbe7f9fc165010660867959ba3f0c1ef53df55b7f9bc79bbccbd71b5
+	ios-arm64                  ec3d127633afb4ae84d585d266b815a5a17001c2cf2d51de5d62bc247e09efea
 MiSnapIAD.xcframework
-	ios-arm64_x86_64-simulator 3037d3ef61958f39de89405ca7f20be9b3399ec285c6ec6895d17192bb61690e
-	ios-arm64                  ee998456dfd22e16b7048ef900c8941d6e14d06073f2ca901d41b4d710d45c27
+	ios-arm64_x86_64-simulator 43351f0236e38021cb9609397c75c24ccf86fb1c8fc921cfc498d772bfc62854
+	ios-arm64                  8996908997937af1053b3f408b05c28897dde33ffe1fc7e81816077d8fa39448
 Barkoder.xcframework
-	ios-arm64_x86_64-simulator bd764ef2d3f910311ac0e24d64bd0a9c28dd4c20e26bb02ae38c51f83407edf1
-	ios-arm64                  99ef27a6b99562ed1c92f3665a202755e5f87b37eb04e5f9c45a0f2b2fec613c
+	ios-arm64_x86_64-simulator fefd58d097676ca5911948274231113c69c921defab84710402c50c57279756c
+	ios-arm64                  2f2aa09dbc210be59cd3bdd05d4b03d0a5049a6fe5a3931356c28cf5b9641971
 MiSnap.xcframework
-	ios-arm64_x86_64-simulator a02952477228966d6834885ef9860de5d84903913298734206ab96c78cbe9902
-	ios-arm64                  eb085e50190753c5db32c891e7556e766fbce52b10ebbfc44728b5983014328c
+	ios-arm64_x86_64-simulator 91744ed3766e363f7a1d6b5fcf6fe3ed7533113ff0b33e2608e232319e6e8677
+	ios-arm64                  25d95bcdec7481b5f54fed98d4735ecadbb39c35100fcec24e96985e99ed0cf6
 MiSnapBarcodeScanner.xcframework
-	ios-arm64_x86_64-simulator 8ff04c692824a2d6dc622abcb7e813cdafaa5df9e7679d587c1d14970a127fb6
-	ios-arm64                  926f56b51369c1f3bf82ac5b3558e12b4d225e0169a7d0e933e61732b4e0bd83
+	ios-arm64_x86_64-simulator fbaf4514228bf44383688b7069eb322759b5e594d4ca440785aa657d42964bdf
+	ios-arm64                  c01c7878a596f2f1ad2e16c32712dca94c891f1f311ff2a252c1bbbc34f47314
 MiSnapCamera.xcframework
-	ios-arm64_x86_64-simulator 633b2b566f0dfecd86b17f2477a8e3be25bdad07e635ccb024dfb8d25a33568e
-	ios-arm64                  e26b704794299671fa772ea11966c6a63cdcfc2f760489b41adbb07337a8b126
+	ios-arm64_x86_64-simulator 7fc80b0ad29139982ecd6e7095b6974afed377fa6111779057a5fbd9d5fd1bf3
+	ios-arm64                  31490aca4abefdbf16cccad641134292a5c37920f1f7eb86ebd7e6fb6d41f5d9
 MiSnapScience.xcframework
-	ios-arm64_x86_64-simulator 950edc1e18087708ab70a40c5a59b3fc879cfee7f33b1b9d66fa3c18fa250078
-	ios-arm64                  79a80e28a2a1ad052f221a03a1930e029c2e55d1d4409236480a51e31081d385
+	ios-arm64_x86_64-simulator 4157a7af9f8265e9b3ac92bc30d0838e52439d26647f8bb4c529a12bfaee09d0
+	ios-arm64                  8e52d7b629d112751ba2f4c55a54dc3f672bdee617f58f7a1b3f57c3ca65b70c
 MiSnapUX.xcframework
-	ios-arm64_x86_64-simulator 64c659c025ff4053887847d150121699defeb4b3361685a570cdfaf967ae4ef5
-	ios-arm64                  3e5088cc8998c18a2a54a521d5cc183e88c7c64d63f8725a7b269cb989eda17f
+	ios-arm64_x86_64-simulator aa583971caf7c7503ca34ce1f90da683e46bc0ae3c6f3fe467ab15915c408ce9
+	ios-arm64                  0559cbfddf6583c28903382a9963cfae7fdb42f384fd204b698f26b140a9c532
 MobileFlow.xcframework
-	ios-arm64_x86_64-simulator a3fb452f4a1d493b5fd5a1c14737fdf340b8a187f9de8451c72d5d43b992256e
-	ios-arm64                  f8350b2d58de03d4926f144ce8252f16f864357f49f88e8053bbb1d816be96f6
+	ios-arm64_x86_64-simulator 2f851ed3674073a2c1140854d1c5028ab1528b0e8cb47145f93dedde996b29b0
+	ios-arm64                  dce95a135437028af08198baf6a575d8d765e3c71e1050343acf7dd973f48efc
+MiSnapDigitalIdentity.xcframework
+	ios-arm64_x86_64-simulator 79ac107bfb375bdd24d59615b9da48a88a0299cd207861a800e2376070151e91
+	ios-arm64                  205e160633f92c4dd1f15c48383af8fc6a14046ab1cfaf80cd4d7e314a3eafc6
+MiSnapDigitalIdentityUX.xcframework
+	ios-arm64_x86_64-simulator fcdf4f46bf61cae8c4a261684166a50fed4e069c3f6d29c7947ada99c37a0dce
+	ios-arm64                  99bf0c0cde97988afeb2ceb226a87ca30db43b6bd785e09ac7c38b145fcdadc9
 MiSnapFacialCapture.xcframework
-	ios-arm64_x86_64-simulator 71b06367b77b17495cf2035920b994283344f6ee3da6f0bab4bdebedada00ed6
-	ios-arm64                  394c314b4efcdca2fa21d1acda2aac00b6b3bdc40d19f7088f5740e77fd3f3ac
+	ios-arm64_x86_64-simulator bc919941c0246cec1ba4835399d818c6cd1117128832817b83b9913118cb0a7d
+	ios-arm64                  f508dd378c1b2357638854abcba6e94786e10dd7775fe9ef159e851502b0b34d
 MiSnapFacialCaptureUX.xcframework
-	ios-arm64_x86_64-simulator cba77b8bcba9ea6a19f70e73c9f7fbc15372df148db761435971fea99ac2505e
-	ios-arm64                  ae55a552dfa14e23a4db81ef4fc60b6109e51fa89e91212c9b7bfae90dd88d9c
+	ios-arm64_x86_64-simulator 2d686d55925557a404bf3e8a55b33a4f2de56808a9d4d43c6705b517b840ea58
+	ios-arm64                  17d816ac96ef14daa4a45e0e9d604fc9a802803d1a525531e406ab04b706619b
 MiSnapNFC.xcframework
-	ios-arm64_x86_64-simulator e738af1eef4f2f0a3a15eb86f4de3ae2418ccd8d557ae3eb6cd1d5222fbe2813
-	ios-arm64                  ce58a49cc8af50af835f6c1e12c2e83f505f98101f778842251d5fe4868b7932
+	ios-arm64_x86_64-simulator e121560ebd7ea856cf67c60e97543fb45cc7009c75264b8c3c3357b78c3897e8
+	ios-arm64                  29bb4608f9082dc8e9b045e421e9e2a313c83f14ce5189e94e336c6774a0bee8
 MiSnapNFCUX.xcframework
-	ios-arm64_x86_64-simulator 7e10056a8ce9e2e52243add6a6363e40cb5bb70a26ca4fc213084f01c605b329
-	ios-arm64                  d229a8001f638ac35138bf003ed5dfe4ff5d3ead808cb5ece01a2e4d9f6c23da
+	ios-arm64_x86_64-simulator 989f3e0fa93f963f7b911f94945b2e6e6d4a4650d517db635ede60a258aaa2ab
+	ios-arm64                  9973ef76a3ad0d99fe585dae33fbadca9aa45a7ace3cc7dc434bc45742fa45f0
 MiSnapVoiceCapture.xcframework
-	ios-arm64_x86_64-simulator c77927316c288c5672eb0bb717a56c1b72ba1a79570cdb9f8e131bdfbfd44295
-	ios-arm64                  21c14dbdf9ec2bc75103e35ccf9ee48552b0860a2667ba47fb4a2291f05b0c77
+	ios-arm64_x86_64-simulator e36d57bd98ab99b71fa6c2336c1f0d4a7d65692f0b822cc8f7cf3146cf7ace98
+	ios-arm64                  7456c9136b186114e6861c2ea2bc2cdb4555382ca6feb2ba3038f27f9588f18d
 MiSnapVoiceCaptureUX.xcframework
-	ios-arm64_x86_64-simulator b00ae7d3cfd4b527d1860440613d272bcaa13ec2fcb167c02053ef8af8e35b2f
-	ios-arm64                  65396c9ae6c14e46ef092eff6d475888ee44377a192dcb7e806ed46ffd4647e6
+	ios-arm64_x86_64-simulator d2fe371b71731b81db7ebe0b59e6e71157dc69772dab103d7eae63341d70f768
+	ios-arm64                  7371549cc8763c13c56cdf40cd2df317b49dee150607e0ddd8ef501d7bb34193
 VoiceSdk.xcframework
 	ios-arm64_x86_64-simulator ff44b8b8a420a0b9c156a45430cb5383dcaa3c8c0477f11274e140493c757efc
 	ios-arm64                  4dcf7c90f48292563e3e357f5ea3b400b50ffdf83da0c69eebc8c29ada584577

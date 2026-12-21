@@ -43,7 +43,7 @@ final class FaceViewController: UIViewController {
 
     override func viewWillAppear(_ animated: Bool) {
         super.viewWillAppear(animated)
-        OrientationManager.shared.setOrientation(iPhone: .portrait, iPad: .all)
+        OrientationManager.shared.setCaptureOrientation()
     }
 
     private func setupLayout() {
@@ -93,6 +93,11 @@ final class FaceViewController: UIViewController {
             .sink { [weak self] _ in self?.refreshControlsHeader() }
             .store(in: &cancellables)
 
+        viewModel.$aiBasedRtsPayloadSize
+            .receive(on: DispatchQueue.main)
+            .sink { [weak self] _ in self?.refreshControlsHeader() }
+            .store(in: &cancellables)
+
         viewModel.$cameraPosition
             .receive(on: DispatchQueue.main)
             .sink { [weak self] _ in self?.refreshControlsHeader() }
@@ -102,6 +107,7 @@ final class FaceViewController: UIViewController {
     private func refreshControlsHeader() {
         controlsHeaderView?.configure(
             isAiBasedRtsEnabled: viewModel.aiBasedRtsEnabled,
+            payloadSize: viewModel.aiBasedRtsPayloadSize,
             cameraPosition: viewModel.cameraPosition
         )
     }
@@ -193,10 +199,14 @@ extension FaceViewController: UICollectionViewDataSource {
 
         header.configure(
             isAiBasedRtsEnabled: viewModel.aiBasedRtsEnabled,
+            payloadSize: viewModel.aiBasedRtsPayloadSize,
             cameraPosition: viewModel.cameraPosition
         )
         header.onAiBasedRtsChanged = { [weak self] isEnabled in
             self?.viewModel.aiBasedRtsEnabled = isEnabled
+        }
+        header.onPayloadSizeChanged = { [weak self] payloadSize in
+            self?.viewModel.aiBasedRtsPayloadSize = payloadSize
         }
         header.onCameraPositionChanged = { [weak self] position in
             self?.viewModel.cameraPosition = position

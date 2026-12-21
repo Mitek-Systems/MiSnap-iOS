@@ -94,7 +94,9 @@ struct MiSnapWorkflowViewControllerRepresentable: UIViewControllerRepresentable 
         )
     }
     
-    class Coordinator: NSObject, MiSnapWorkflowViewControllerDelegate {
+    // Workflow calls back on the main thread
+    @MainActor
+    class Coordinator: NSObject, @preconcurrency MiSnapWorkflowViewControllerDelegate {
         let onLicenseStatus: (MiSnapLicenseStatus) -> Void
         let onSuccess: (MiSnapWorkflowResult) -> Void
         let onCancelled: (MiSnapWorkflowResult) -> Void

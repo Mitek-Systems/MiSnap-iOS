@@ -370,17 +370,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -1003,38 +1003,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -1045,10 +1017,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           },
           {
             "kind": "Conformance",
@@ -1059,10 +1045,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           }
         ]
       },
@@ -1750,38 +1750,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -1792,10 +1764,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           },
           {
             "kind": "Conformance",
@@ -1806,10 +1792,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           }
         ]
       },
@@ -1995,17 +1995,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -3498,38 +3498,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -3540,10 +3512,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           },
           {
             "kind": "Conformance",
@@ -3554,10 +3540,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           }
         ]
       },
@@ -3743,17 +3743,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -4029,38 +4029,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -4071,10 +4043,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           },
           {
             "kind": "Conformance",
@@ -4085,10 +4071,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           }
         ]
       },
@@ -4409,17 +4409,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -4773,17 +4773,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -6897,6 +6897,48 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
@@ -6911,10 +6953,10 @@
           },
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -6925,52 +6967,10 @@
           },
           {
             "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
             "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
           }
         ]
       },
@@ -7673,6 +7673,48 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
@@ -7687,10 +7729,10 @@
           },
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
           },
           {
             "kind": "Conformance",
@@ -7701,52 +7743,10 @@
           },
           {
             "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
             "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
           }
         ]
       },
@@ -9400,38 +9400,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -9442,10 +9414,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           },
           {
             "kind": "Conformance",
@@ -9456,10 +9442,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           }
         ]
       },
@@ -9737,38 +9737,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -9779,10 +9751,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           },
           {
             "kind": "Conformance",
@@ -9793,10 +9779,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           }
         ]
       },
@@ -9995,38 +9995,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -10037,10 +10009,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           },
           {
             "kind": "Conformance",
@@ -10051,10 +10037,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           }
         ]
       },
@@ -10067,6 +10067,13 @@
         "declAttributes": [
           "RawDocComment"
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "AVFoundation",
+        "printedName": "AVFoundation",
+        "declKind": "Import",
+        "moduleName": "MiSnapUX"
       },
       {
         "kind": "Import",
@@ -11520,6 +11527,67 @@
           {
             "kind": "Function",
             "name": "didReceive",
+            "printedName": "didReceive(_:from:connection:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CMSampleBuffer",
+                "printedName": "CoreMedia.CMSampleBuffer",
+                "usr": "c:@T@CMSampleBufferRef"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "AVFoundation.AVCaptureOutput?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AVCaptureOutput",
+                    "printedName": "AVFoundation.AVCaptureOutput",
+                    "usr": "c:objc(cs)AVCaptureOutput"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "AVFoundation.AVCaptureConnection?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AVCaptureConnection",
+                    "printedName": "AVFoundation.AVCaptureConnection",
+                    "usr": "c:objc(cs)AVCaptureConnection"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@MiSnapUX@objc(cs)MiSnapViewController(im)didReceiveSampleBuffer:fromOutput:connection:",
+            "mangledName": "$s8MiSnapUX0aB14ViewControllerC10didReceive_4from10connectionySo17CMSampleBufferRefa_So15AVCaptureOutputCSgSo0M10ConnectionCSgtF",
+            "moduleName": "MiSnapUX",
+            "objc_name": "didReceiveSampleBuffer:fromOutput:connection:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "didReceive",
             "printedName": "didReceive(_:)",
             "children": [
               {
@@ -11852,38 +11920,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -11894,10 +11934,31 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "MiSnapTutorialViewControllerDelegate",
+            "printedName": "MiSnapTutorialViewControllerDelegate",
+            "usr": "c:@M@MiSnapUX@objc(pl)MiSnapTutorialViewControllerDelegate",
+            "mangledName": "$s8MiSnapUX0aB30TutorialViewControllerDelegateP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           },
           {
             "kind": "Conformance",
@@ -11908,10 +11969,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           },
           {
             "kind": "Conformance",
@@ -11933,13 +12008,201 @@
             "printedName": "UITraitChangeObservable",
             "usr": "s:5UIKit23UITraitChangeObservableP",
             "mangledName": "$s5UIKit23UITraitChangeObservableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "UIView",
+        "printedName": "UIView",
+        "declKind": "Class",
+        "usr": "c:objc(cs)UIView",
+        "moduleName": "UIKit",
+        "isOpen": true,
+        "intro_iOS": "2.0",
+        "objc_name": "UIView",
+        "declAttributes": [
+          "Preconcurrency",
+          "Available",
+          "ObjC",
+          "NonSendable",
+          "Custom",
+          "Dynamic"
+        ],
+        "superclassUsr": "c:objc(cs)UIResponder",
+        "isExternal": true,
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "UIKit.UIResponder",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
-            "name": "MiSnapTutorialViewControllerDelegate",
-            "printedName": "MiSnapTutorialViewControllerDelegate",
-            "usr": "c:@M@MiSnapUX@objc(pl)MiSnapTutorialViewControllerDelegate",
-            "mangledName": "$s8MiSnapUX0aB30TutorialViewControllerDelegateP"
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "__DefaultCustomPlaygroundQuickLookable",
+            "printedName": "__DefaultCustomPlaygroundQuickLookable",
+            "usr": "s:s38__DefaultCustomPlaygroundQuickLookableP",
+            "mangledName": "$ss38__DefaultCustomPlaygroundQuickLookableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "UITraitChangeObservable",
+            "printedName": "UITraitChangeObservable",
+            "usr": "s:5UIKit23UITraitChangeObservableP",
+            "mangledName": "$s5UIKit23UITraitChangeObservableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "UILayoutGuide",
+        "printedName": "UILayoutGuide",
+        "declKind": "Class",
+        "usr": "c:objc(cs)UILayoutGuide",
+        "moduleName": "UIKit",
+        "isOpen": true,
+        "intro_iOS": "9.0",
+        "objc_name": "UILayoutGuide",
+        "declAttributes": [
+          "Preconcurrency",
+          "Available",
+          "ObjC",
+          "NonSendable",
+          "Custom",
+          "Dynamic"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "isExternal": true,
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           }
         ]
       }
@@ -11948,1794 +12211,1794 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapOverlayView.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapOverlayView.swift",
       "kind": "BooleanLiteral",
-      "offset": 652,
+      "offset": 793,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapOverlayView.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapOverlayView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1332,
+      "offset": 1490,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapOverlayView.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapOverlayView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1705,
+      "offset": 2145,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapOverlayView.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapOverlayView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1749,
+      "offset": 2189,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapOverlayView.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapOverlayView.swift",
       "kind": "StringLiteral",
-      "offset": 1792,
+      "offset": 2232,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapOverlayView.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapOverlayView.swift",
       "kind": "BooleanLiteral",
-      "offset": 2688,
+      "offset": 3165,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 358,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 432,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 486,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 543,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 599,
       "length": 1,
       "value": "4"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "Array",
       "offset": 1680,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "Array",
       "offset": 1729,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "FloatLiteral",
       "offset": 2130,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "FloatLiteral",
       "offset": 2174,
       "length": 4,
       "value": "10.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "StringLiteral",
       "offset": 2224,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 2463,
+      "offset": 2531,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 3539,
+      "offset": 3607,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 6439,
+      "offset": 6584,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "StringLiteral",
-      "offset": 53788,
+      "offset": 54230,
       "length": 39,
       "value": "\"MiSnapTutorialButtonsConfiguration:\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "StringLiteral",
-      "offset": 53843,
+      "offset": 54285,
       "length": 27,
       "value": "\"\tbarColor: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "StringLiteral",
-      "offset": 53867,
+      "offset": 54309,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "StringLiteral",
-      "offset": 53886,
+      "offset": 54328,
       "length": 27,
       "value": "\"\tPrimaryConfiguration:\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "StringLiteral",
-      "offset": 53929,
+      "offset": 54371,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "StringLiteral",
-      "offset": 53981,
+      "offset": 54423,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "StringLiteral",
-      "offset": 53993,
+      "offset": 54435,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "StringLiteral",
-      "offset": 54003,
+      "offset": 54445,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "StringLiteral",
-      "offset": 54023,
+      "offset": 54465,
       "length": 29,
       "value": "\"\tSecondaryConfiguration:\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "StringLiteral",
-      "offset": 54068,
+      "offset": 54510,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "StringLiteral",
-      "offset": 54120,
+      "offset": 54562,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "StringLiteral",
-      "offset": 54132,
+      "offset": 54574,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "StringLiteral",
-      "offset": 54142,
+      "offset": 54584,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 55285,
+      "offset": 55727,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 55355,
+      "offset": 55797,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 57507,
+      "offset": 57949,
       "length": 4,
       "value": "10.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 58380,
+      "offset": 58822,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 58427,
+      "offset": 58869,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapTutorialViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 58947,
+      "offset": 59389,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "IntegerLiteral",
       "offset": 297,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "IntegerLiteral",
       "offset": 428,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "IntegerLiteral",
       "offset": 576,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "IntegerLiteral",
       "offset": 656,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "IntegerLiteral",
       "offset": 1226,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "IntegerLiteral",
       "offset": 1366,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "IntegerLiteral",
       "offset": 1490,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "IntegerLiteral",
       "offset": 1586,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 2303,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 2339,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 2379,
       "length": 5,
       "value": "600.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 2417,
       "length": 5,
       "value": "600.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 2491,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 2527,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 2567,
       "length": 4,
       "value": "90.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 2604,
       "length": 4,
       "value": "90.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 2198,
       "length": 4,
       "value": "20.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 3089,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 3593,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 3496,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 3965,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 3871,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 4319,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 4723,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 5184,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 5383,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 5653,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 5796,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 6139,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 6180,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 6225,
       "length": 4,
       "value": "10.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 6267,
       "length": 4,
       "value": "10.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "IntegerLiteral",
       "offset": 6355,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 6082,
       "length": 3,
       "value": "3.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 6738,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 6779,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 6824,
       "length": 4,
       "value": "10.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 6866,
       "length": 4,
       "value": "10.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 6681,
       "length": 3,
       "value": "1.5"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 7290,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 7506,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 7967,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 7843,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "Dictionary",
       "offset": 8149,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 8629,
       "length": 3,
       "value": "\"1\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 8635,
       "length": 3,
       "value": "\"0\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 8940,
       "length": 3,
       "value": "\"1\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 8946,
       "length": 3,
       "value": "\"0\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 9052,
       "length": 3,
       "value": "\"1\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 9058,
       "length": 3,
       "value": "\"0\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 9153,
       "length": 3,
       "value": "\"1\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 9159,
       "length": 3,
       "value": "\"0\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 9262,
       "length": 3,
       "value": "\"1\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 9268,
       "length": 3,
       "value": "\"0\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 9475,
       "length": 15,
       "value": "\"CameraTimeout\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 9511,
       "length": 6,
       "value": "\"Hint\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 9550,
       "length": 18,
       "value": "\"TerminationDelay\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 9603,
       "length": 20,
       "value": "\"UseCustomTutorials\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 9655,
       "length": 17,
       "value": "\"InstructionMode\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 9699,
       "length": 12,
       "value": "\"ReviewMode\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 9744,
       "length": 18,
       "value": "\"SeamlessFailover\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 9801,
       "length": 24,
       "value": "\"ShowManualButtonInAuto\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 9853,
       "length": 13,
       "value": "\"AutoDismiss\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 9894,
       "length": 13,
       "value": "\"ShowCorners\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 9939,
       "length": 13,
       "value": "\"InjectImage\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 9988,
       "length": 21,
       "value": "\"NavigationBarHidden\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 10143,
       "length": 23,
       "value": "\"MiSnapUxParameters:\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 10182,
       "length": 45,
       "value": "\"\ttimeout: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 10224,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 10243,
       "length": 67,
       "value": "\"\tuseCustomTutorials: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 10307,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 10326,
       "length": 21,
       "value": "\"\tinstructionMode: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 10380,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 10400,
       "length": 16,
       "value": "\"\treviewMode: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 10444,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 10464,
       "length": 63,
       "value": "\"\tseamlessFailover: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 10524,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 10543,
       "length": 75,
       "value": "\"\tshowManualButtonInAuto: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 10615,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 10634,
       "length": 53,
       "value": "\"\tautoDismiss: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 10684,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 10703,
       "length": 53,
       "value": "\"\tshowCorners: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 10753,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 10772,
       "length": 11,
       "value": "\"\thint:\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 10805,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 10825,
       "length": 63,
       "value": "\"\tterminationDelay: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 10885,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 10959,
       "length": 41,
       "value": "\"\tinjectImageName: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 10997,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 11026,
       "length": 69,
       "value": "\"\tnavigationBarHidden: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 11092,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 11757,
       "length": 3,
       "value": "0.1"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 11793,
       "length": 3,
       "value": "0.1"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 11833,
       "length": 4,
       "value": "30.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 11870,
       "length": 4,
       "value": "30.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 11705,
       "length": 3,
       "value": "1.5"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 12145,
       "length": 4,
       "value": "0.01"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 12185,
       "length": 4,
       "value": "0.01"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 12229,
       "length": 3,
       "value": "2.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 12268,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 12089,
       "length": 4,
       "value": "0.25"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 12521,
       "length": 3,
       "value": "0.5"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 12557,
       "length": 3,
       "value": "0.5"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 12597,
       "length": 4,
       "value": "20.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 12634,
       "length": 4,
       "value": "20.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 12469,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 12932,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 12973,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "FloatLiteral",
       "offset": 12875,
       "length": 3,
       "value": "1.5"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 13302,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "Dictionary",
       "offset": 13461,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 14129,
       "length": 13,
       "value": "\"BetweenTime\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 14173,
       "length": 16,
       "value": "\"TransitionTime\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 14217,
       "length": 13,
       "value": "\"DisplayTime\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 14263,
       "length": 18,
       "value": "\"InitialDelayTime\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 14309,
       "length": 13,
       "value": "\"AnnounceAll\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 14432,
       "length": 17,
       "value": "\"\tbetweenTime: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 14474,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 14494,
       "length": 20,
       "value": "\"\ttransitionTime: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 14542,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 14562,
       "length": 17,
       "value": "\"\tdisplayTime: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 14604,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 14624,
       "length": 22,
       "value": "\"\tinitialDelayTime: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 14676,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 14696,
       "length": 17,
       "value": "\"\tannounceAll: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapUxParameters.swift",
       "kind": "StringLiteral",
       "offset": 14738,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 8738,
       "length": 24,
       "value": "\"MiSnapConfiguration:\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 8822,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 8879,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 8891,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 8901,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 8921,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 8971,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 8983,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 8993,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9013,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9062,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9074,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9084,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9104,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9154,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9166,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9176,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9196,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9254,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9266,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9276,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9296,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9347,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9359,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9369,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9389,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9438,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9450,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9460,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9480,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9530,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9542,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9552,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9572,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9630,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9642,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9652,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9672,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9735,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9747,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9757,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9777,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9829,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9841,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9851,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9926,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9986,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 9998,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 10008,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 435,
       "length": 39,
       "value": "\"MiSnapResourceLocatorConfiguration:\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 490,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 547,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 559,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 569,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 589,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 647,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 659,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 669,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 994,
       "length": 19,
       "value": "\"MiSnapLocalizable\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 1231,
       "length": 36,
       "value": "\"MiSnapLocalizationConfiguration:\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 1283,
       "length": 43,
       "value": "\"\tbundle: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 1323,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 1342,
       "length": 33,
       "value": "\"\tstringsName: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 1372,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 1743,
       "length": 37,
       "value": "\"MiSnapAssetLocationConfiguration:\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 1796,
       "length": 43,
       "value": "\"\tbundle: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 1836,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 8164,
+      "offset": 8579,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 8212,
+      "offset": 8627,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 8259,
+      "offset": 8674,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 8306,
+      "offset": 8721,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 8365,
+      "offset": 8780,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 8541,
+      "offset": 8956,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 8588,
+      "offset": 9003,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 8644,
+      "offset": 9059,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 8700,
+      "offset": 9115,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 8754,
+      "offset": 9169,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 8808,
+      "offset": 9223,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 9699,
+      "offset": 13012,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 10901,
+      "offset": 14214,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 10952,
+      "offset": 14265,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 15288,
+      "offset": 18689,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 15576,
+      "offset": 18977,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 15607,
+      "offset": 19008,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 27984,
+      "offset": 31469,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 28012,
+      "offset": 31497,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 38384,
+      "offset": 41876,
       "length": 2,
       "value": "16"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 38389,
+      "offset": 41881,
       "length": 1,
       "value": "9"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 38459,
+      "offset": 41951,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 38603,
+      "offset": 42095,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 38631,
+      "offset": 42123,
       "length": 3,
       "value": "4.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnap\/MiSnapUX\/MiSnapUX\/MiSnapViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 38637,
+      "offset": 42129,
       "length": 3,
       "value": "3.0"
     }

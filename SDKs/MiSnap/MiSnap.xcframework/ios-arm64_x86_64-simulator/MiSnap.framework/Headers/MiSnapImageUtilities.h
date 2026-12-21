@@ -95,6 +95,13 @@
  */
 + (CMSampleBufferRef)copySampleBuffer:(CMSampleBufferRef)sampleBuffer;
 
+/**
+ Returns a CGImage-backed UIImage suitable for display and APIs that require `CGImage`.
+
+ CIImage-backed images are rasterized once; images that already have a `CGImage` are returned as-is.
+ */
++ (UIImage *)bitmapImageFromImage:(UIImage *)image;
+
 @end
 
 #endif /* MiSnapImageUtilities */

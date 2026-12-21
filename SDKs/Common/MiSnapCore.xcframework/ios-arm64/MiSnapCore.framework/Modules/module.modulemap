@@ -7,5 +7,4 @@ framework module MiSnapCore {
 
 module MiSnapCore.Swift {
   header "MiSnapCore-Swift.h"
-  requires objc
 }

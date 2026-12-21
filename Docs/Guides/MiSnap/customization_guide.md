@@ -31,6 +31,7 @@ Please refer to [DocumentsViewModel.swift](../../../Examples/Apps/MiSnapSampleAp
         * [MRZ only](#mrz-only)
         * [Barcode only](#barcode-only)
         * [Visible Digital Seal (VDS)](#visible-digital-seal-vds)
+    * [AI-based RTS](#ai-based-rts)
     * [Other](#other)
 
 # Overview
@@ -582,6 +583,78 @@ After a successful session, read the VDS result from the extraction result (see 
 :warning: Always use `vds.payload` — it is an RSA-3072/OAEP-SHA256 encrypted value produced by the SDK and intended for server-side verification only.
 
 :warning: `vds.isVds` will be `false` and `vds.payload` will be `nil` if the barcode is not ICAO 9303-13 compliant, even when barcode scanning is enabled.
+
+## AI-based RTS
+
+Create a configuration for a specific document type and chain `.withCustomParameters`. Refer to a snippet below:
+
+```Swift
+let configuration = MiSnapConfiguration(for: documentType)
+    .withCustomParameters { parameters in
+        parameters.aiBasedRtsEnabled = true
+    }
+```
+
+Note, this feature has a dependency on an optional library. You'll get an exception with a verbose explanation if you attempt to run the application without the library. To add this library:
+* SPM: add `MiSnapIAD` package
+* CocoaPods: add `pod 'MiSnapIAD'` to your Podfile
+* Manual: add `MiSnapIAD.xcframework` and `IADCommon.xcframework` to your Xcode project:
+    * Under `Frameworks, Libraries, and Embedded Content` with `Embed & Sign` option in `General` tab
+    * Add a valid path to the library in `Framework Search Paths` in `Build Settings` tab
+
+:warning: When AI-based RTS is enabled, the minimum supported iOS version is 13.0.
+
+### Payload size
+
+Controls how much data is collected in the RTS payload. Default is `.normal`. SaaS integrators should keep the default: `.small` is not supported for SaaS deployments.
+
+```Swift
+let configuration = MiSnapConfiguration(for: documentType)
+    .withCustomParameters { parameters in
+        parameters.aiBasedRtsEnabled = true
+        parameters.aiBasedRtsPayloadSize = .small  // .small or .normal (default)
+    }
+```
+
+> ⚠️ **Deployment compatibility:** The following features (custom encryption key, encryption key ID, and external metadata) are intended for on-prem deployments only. They are **not** compatible with MiVIP or Mobile Verify SaaS back-ends — the payload will fail to decrypt on the server side and will not be accepted. If you are unsure which deployment model you are using, contact your Mitek account team before enabling any of these parameters.
+
+### Custom encryption key
+
+Overrides the default public key used to encrypt the payload. Pass a Base64-encoded DER public key:
+
+```Swift
+let configuration = MiSnapConfiguration(for: documentType)
+    .withCustomParameters { parameters in
+        parameters.aiBasedRtsEnabled = true
+        parameters.aiBasedRtsEncryptionKey = "<base64-encoded-public-key>"
+    }
+```
+
+If the string is not valid Base64, an exception is raised at the time the property is set. If the key is valid Base64 but cryptographically incorrect, an exception is raised when the RTS bundle is created at the end of the capture.
+
+### Encryption key ID
+
+An identifier sent to the server to indicate which key was used to encrypt the payload. Only needed when the server manages multiple keys:
+
+```Swift
+let configuration = MiSnapConfiguration(for: documentType)
+    .withCustomParameters { parameters in
+        parameters.aiBasedRtsEnabled = true
+        parameters.aiBasedRtsKeyId = "key-2025-01"
+    }
+```
+
+### External metadata
+
+An arbitrary string embedded verbatim inside the payload (e.g. a session or request identifier):
+
+```Swift
+let configuration = MiSnapConfiguration(for: documentType)
+    .withCustomParameters { parameters in
+        parameters.aiBasedRtsEnabled = true
+        parameters.aiBasedRtsExternalMeta = "{\"sessionId\":\"abc123\"}"
+    }
+```
 
 ## Other
 

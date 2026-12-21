@@ -11,22 +11,27 @@ final class RootTabBarController: UITabBarController {
     override func viewDidLoad() {
         super.viewDidLoad()
         viewControllers = makeTabs()
+        // Docs, Face, DI, Workflow are in the bar; Voice/NFC land in More.
+        selectedIndex = 2 // DI
         addTargetBadge()
     }
 
     private func makeTabs() -> [UIViewController] {
         let documents = DocumentsViewController()
         let face = FaceViewController()
+        let digitalIdentity = DigitalIdentityViewController()
+        let workflow = WorkflowViewController()
         let voice = VoiceViewController()
         let nfc = NFCViewController()
-        let workflow = WorkflowViewController()
 
         return [
             makeNavigationController(root: documents, title: "Docs", icon: "person.text.rectangle"),
             makeNavigationController(root: face, title: "Face", icon: "faceid"),
+            // Digital Identity launcher needs a nav stack for embed demos.
+            makeNavigationController(root: digitalIdentity, title: "DI", icon: "person.badge.shield.checkmark"),
+            makeNavigationController(root: workflow, title: "Workflow", icon: "checklist"),
             makeNavigationController(root: voice, title: "Voice", icon: "waveform"),
-            makeNavigationController(root: nfc, title: "NFC", icon: "dot.radiowaves.left.and.right"),
-            makeNavigationController(root: workflow, title: "Workflow", icon: "checklist")
+            makeNavigationController(root: nfc, title: "NFC", icon: "dot.radiowaves.left.and.right")
         ]
     }
 
@@ -43,18 +48,20 @@ final class RootTabBarController: UITabBarController {
 
         nav.navigationBar.standardAppearance = standardAppearance
         nav.navigationBar.compactAppearance = standardAppearance
-        
+        nav.navigationBar.scrollEdgeAppearance = standardAppearance
+        nav.navigationBar.compactScrollEdgeAppearance = standardAppearance
+
         nav.tabBarItem = UITabBarItem(title: title, image: UIImage(systemName: icon), selectedImage: UIImage(systemName: icon))
         return nav
     }
     
     private func addTargetBadge() {
         let badgeContainer = UIView()
-        badgeContainer.backgroundColor = UIColor.secondaryLabel.withAlphaComponent(0.08)
+        badgeContainer.backgroundColor = .systemBackground
         badgeContainer.layer.cornerRadius = 10
         badgeContainer.layer.masksToBounds = true
         badgeContainer.layer.borderWidth = 0.5
-        badgeContainer.layer.borderColor = UIColor.secondaryLabel.withAlphaComponent(0.25).cgColor
+        badgeContainer.layer.borderColor = UIColor.secondaryLabel.withAlphaComponent(0.35).cgColor
         badgeContainer.isUserInteractionEnabled = false
         
         let badgeLabel = UILabel()
@@ -76,9 +83,17 @@ final class RootTabBarController: UITabBarController {
         
         view.addSubview(badgeContainer)
         
-        NSLayoutConstraint.activate([
-            badgeContainer.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor, constant: 16),
-            badgeContainer.leadingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leadingAnchor, constant: 16)
-        ])
+        // iPadOS 18+ floating tab bar: `tabBar` is not in `view`, so anchoring to it crashes.
+        if tabBar.isDescendant(of: view) {
+            NSLayoutConstraint.activate([
+                badgeContainer.trailingAnchor.constraint(equalTo: tabBar.trailingAnchor, constant: -40),
+                badgeContainer.bottomAnchor.constraint(equalTo: tabBar.topAnchor, constant: -6)
+            ])
+        } else {
+            NSLayoutConstraint.activate([
+                badgeContainer.trailingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.trailingAnchor, constant: -40),
+                badgeContainer.bottomAnchor.constraint(equalTo: view.safeAreaLayoutGuide.bottomAnchor, constant: -6)
+            ])
+        }
     }
 }

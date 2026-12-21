@@ -264,6 +264,12 @@ typedef NS_ENUM(NSInteger, MiSnapCameraResolution) {
  */
 @property (nonatomic) BOOL discardFramesWhenAdjusting;
 /**
+ Indicates whether AI-based RTS control frames should be collected
+
+ Default: `FALSE`
+ */
+@property (nonatomic) BOOL aiBasedRtsEnabled;
+/**
  Initializes parameters for a given document type
  */
 - (instancetype)initFor:(MiSnapCameraDocumentType)documentType;

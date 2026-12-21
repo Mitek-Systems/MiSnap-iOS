@@ -2,7 +2,7 @@
 
 ## Encountering an issue where localization and image assets are not found when upgrading from 5.0.0...5.1.1 version
 
-Refer to [this section](integration_guide.md#sdk-and-uxui) of the Integration guide for updated instructions.
+Refer to [this section](integration_guide.md#11-sdk-and-uxui) of the Integration guide for updated instructions.
 
 ## How to increase probability of NFC step to be presented for NLD DL?
 For NFC step to be presented 1-line MRZ should be extracted from the front of DL. In versions before 5.3.3 an extraction success rate was around 50-60%. In 5.3.3 there was an improvement made that increased the rate to around 90%. 

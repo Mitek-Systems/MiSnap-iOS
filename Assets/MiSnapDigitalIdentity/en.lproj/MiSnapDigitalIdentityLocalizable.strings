@@ -1,0 +1,84 @@
+/* Keys ending in `_a11y` are read by VoiceOver only. */
+
+/* Providers */
+"di_ux_providers_title" = "Select a provider";
+"di_ux_providers" = "Providers";
+"di_ux_matching_providers" = "Matching Providers";
+/* %d = number of providers. */
+"di_ux_providers_count_a11y" = "%d providers";
+/* %d = number of matching providers. */
+"di_ux_matching_providers_count_a11y" = "%d matching providers";
+"di_ux_recently_used" = "Recently Used";
+/* VoiceOver label of the trash button. */
+"di_ux_clear_recently_used" = "Clear recently used providers";
+"di_ux_clear_recently_used_title" = "Clear Recently Used?";
+/* Alert button that clears the list. */
+"di_ux_clear_recently_used_confirm" = "Clear";
+"di_ux_no_providers" = "No providers";
+"di_ux_no_providers_found" = "No providers found";
+"di_ux_search_prompt" = "Search countries or providers";
+/* VoiceOver label of the search button. */
+"di_ux_search" = "Search";
+/* VoiceOver label of the close button. */
+"di_ux_close" = "Close";
+"di_ux_cancel" = "Cancel";
+"di_ux_ok" = "OK";
+"di_ux_stop_title" = "Stop verification?";
+"di_ux_stop_message" = "You’ll need to start again to verify your identity.";
+/* Alert button that stops verification. */
+"di_ux_stop_confirm" = "Stop";
+"di_ux_stop_keep" = "Keep Going";
+
+/* Confirm / form */
+"di_ux_confirm_title" = "Confirm provider";
+"di_ux_selected_provider" = "Selected provider";
+"di_ux_confirm_form_enter_details_a11y" = "Provide details for this provider.";
+"di_ux_start_verification" = "Start verification";
+"di_ux_required_details" = "Required details";
+"di_ux_select_one_option" = "Select one option";
+"di_ux_select_any_option" = "Fill in at least one option";
+/* Separator between alternative options. */
+"di_ux_or" = "OR";
+/* Picker with no value selected. */
+"di_ux_select_placeholder" = "Select";
+/* Field error. %@ is the field name. */
+"di_ux_invalid_field" = "Enter a valid %@.";
+/* VoiceOver hint of the disabled Start button. */
+"di_ux_start_hint_incomplete" = "Complete required details to enable";
+/* %d = option number, starting at 1. */
+"di_ux_option_label" = "Option %d";
+/* %@ = field name. */
+"di_ux_format_help_a11y" = "Format help for %@";
+"di_ux_start_footnote_redirect" = "You’ll continue in a browser to verify with the provider.";
+"di_ux_start_footnote_qr" = "You’ll continue in your wallet app to verify with the provider.";
+"di_ux_start_footnote_push" = "Approve the request in the provider’s app when prompted.";
+"di_ux_start_footnote_default" = "You’ll continue with the provider to finish verification.";
+
+/* Waiting */
+"di_ux_status_title" = "Waiting for verification";
+"di_ux_status_default" = "We’re waiting for the provider to finish. This can take a moment.";
+"di_ux_status_redirect_open" = "Continue in the browser to finish verification.";
+"di_ux_status_redirect_return" = "We’re waiting for the provider to finish. This can take a moment.";
+"di_ux_status_qr" = "Continue in your wallet app to finish verification.";
+"di_ux_status_push_default" = "Approve the request on your device. This can take a moment.";
+"di_ux_status_verification_code_hint" = "Confirm this code matches the one in your app before entering your PIN.";
+"di_ux_status_continue" = "Waiting for verification to continue…";
+
+/* Errors */
+"di_ux_error_invalid_input" = "Can't start verification";
+"di_ux_error_invalid_input_body" = "These details can't be used with this provider. Check them and try again.";
+"di_ux_error_check_details" = "One or more fields are invalid. Check your details and try again.";
+"di_ux_error_missing_required" = "Required details are missing. Fill them in and try again.";
+"di_ux_error_check_fields" = "Check these details: %@.";
+"di_ux_error_fill_in_fields" = "Fill in these details: %@.";
+"di_ux_error_one_of" = "Fill in only one of these: %@.";
+"di_ux_error_any_of" = "Fill in at least one of these: %@.";
+"di_ux_error_dependent" = "%1$@ also needs: %2$@.";
+"di_ux_error_banner_a11y" = "Error. %1$@. %2$@";
+
+/* Coverage */
+"di_ux_coverage_none" = "No country listed";
+/* %d = number of countries (2 or more). */
+"di_ux_coverage_europe" = "Europe · %d countries";
+/* %d = number of countries (2 or more). */
+"di_ux_coverage_count" = "%d countries";

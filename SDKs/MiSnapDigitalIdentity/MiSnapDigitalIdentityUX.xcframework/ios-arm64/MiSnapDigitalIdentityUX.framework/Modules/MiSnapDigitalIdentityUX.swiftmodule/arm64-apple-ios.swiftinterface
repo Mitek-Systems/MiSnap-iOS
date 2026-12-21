@@ -1,0 +1,298 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.3.3 effective-5.10 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)
+// swift-module-flags: -target arm64-apple-ios15.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name MiSnapDigitalIdentityUX -module-alias Module___MiSnapDigitalIdentityUX=MiSnapDigitalIdentityUX -module-alias Module____StringProcessing=_StringProcessing -module-alias Module____SwiftConcurrencyShims=_SwiftConcurrencyShims -module-alias Module____Concurrency=_Concurrency -module-alias Module___SwiftUI=SwiftUI -module-alias Module___UIKit=UIKit -module-alias Module___Combine=Combine -module-alias Module___MiSnapDigitalIdentity=MiSnapDigitalIdentity -module-alias Module___AuthenticationServices=AuthenticationServices -module-alias Module___CoreGraphics=CoreGraphics -module-alias Module___MiSnapCore=MiSnapCore
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3.3
+import Module___AuthenticationServices
+import Module___Combine
+import Module___CoreGraphics
+import Foundation
+import Module___MiSnapCore
+import Module___MiSnapDigitalIdentity
+import Swift
+import Module___SwiftUI
+import Module___UIKit
+import Module____Concurrency
+import Module____StringProcessing
+import Module____SwiftConcurrencyShims
+@_hasMissingDesignatedInitializers @Module____Concurrency.MainActor final public class MiSnapDigitalIdentityProvidersScreenContext : Module___Combine.ObservableObject {
+  @Module____Concurrency.MainActor final public let providers: [Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityProvider]
+  @Module____Concurrency.MainActor final public let showsCancel: Swift.Bool
+  @Module___Combine.Published<[Swift.String]> @_projectedValueProperty($recentProviderIds) @Module____Concurrency.MainActor final public var recentProviderIds: [Swift.String] {
+    get
+  }
+  @Module____Concurrency.MainActor final public var $recentProviderIds: Module___Combine.Published<[Swift.String]>.Publisher {
+    get
+  }
+  @Module___Combine.Published<Swift.Bool> @_projectedValueProperty($allowsInput) @Module____Concurrency.MainActor final public var allowsInput: Swift.Bool {
+    get
+  }
+  @Module____Concurrency.MainActor final public var $allowsInput: Module___Combine.Published<Swift.Bool>.Publisher {
+    get
+  }
+  @Module____Concurrency.MainActor final public var canClearRecents: Swift.Bool {
+    get
+  }
+  @Module____Concurrency.MainActor final public func select(_ provider: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityProvider)
+  @Module____Concurrency.MainActor final public func cancel()
+  @Module____Concurrency.MainActor final public func clearRecents()
+  @Module____Concurrency.MainActor public static func preview(providers: [Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityProvider], recentProviderIds: [Swift.String] = [], allowsInput: Swift.Bool = true, onSelect: @escaping (Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityProvider) -> Swift.Void = { _ in }, onCancel: @escaping () -> Swift.Void = {}, onClearRecents: (() -> Swift.Void)? = nil) -> Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityProvidersScreenContext
+  public typealias ObjectWillChangePublisher = Module___Combine.ObservableObjectPublisher
+  @objc deinit
+}
+extension Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityConfiguration {
+  @Module____Concurrency.MainActor final public func setProvidersScreen<Content>(@SwiftUICore.ViewBuilder _ content: @escaping @Module____Concurrency.MainActor (Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityProvidersScreenContext) -> Content) where Content : SwiftUICore.View
+  @Module____Concurrency.MainActor final public func setConfirmScreen<Content>(@SwiftUICore.ViewBuilder _ content: @escaping @Module____Concurrency.MainActor (Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityConfirmScreenContext) -> Content) where Content : SwiftUICore.View
+  @Module____Concurrency.MainActor final public func setStatusScreen<Content>(@SwiftUICore.ViewBuilder _ content: @escaping @Module____Concurrency.MainActor (Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityStatusScreenContext) -> Content) where Content : SwiftUICore.View
+}
+@Module____Concurrency.MainActor final public class MiSnapDigitalIdentityConfiguration {
+  @Module____Concurrency.MainActor final public var uxParameters: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityUxParameters {
+    get
+  }
+  @Module____Concurrency.MainActor final public var localization: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityLocalizationConfiguration {
+    get
+  }
+  @Module____Concurrency.MainActor final public var theme: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityTheme {
+    get
+  }
+  @Module____Concurrency.MainActor public init()
+  @Module____Concurrency.MainActor final public func withCustomUxParameters(completion: (Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityUxParameters) -> Swift.Void) -> Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityConfiguration
+  @Module____Concurrency.MainActor final public func withCustomLocalization(completion: (Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityLocalizationConfiguration) -> Swift.Void) -> Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityConfiguration
+  @Module____Concurrency.MainActor final public func withCustomTheme(completion: (Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityTheme) -> Swift.Void) -> Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityConfiguration
+  @Module____Concurrency.MainActor final public func setProvidersScreen(viewController: @escaping @Module____Concurrency.MainActor (Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityProvidersScreenContext) -> Module___UIKit.UIViewController)
+  @Module____Concurrency.MainActor final public func setConfirmScreen(viewController: @escaping @Module____Concurrency.MainActor (Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityConfirmScreenContext) -> Module___UIKit.UIViewController)
+  @Module____Concurrency.MainActor final public func setStatusScreen(viewController: @escaping @Module____Concurrency.MainActor (Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityStatusScreenContext) -> Module___UIKit.UIViewController)
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers @Module____Concurrency.MainActor final public class MiSnapDigitalIdentityConfirmScreenContext : Module___Combine.ObservableObject {
+  @Module____Concurrency.MainActor final public let provider: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityProvider
+  @Module___Combine.Published<Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityUserInputValidationError?> @_projectedValueProperty($error) @Module____Concurrency.MainActor final public var error: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityUserInputValidationError? {
+    get
+  }
+  @Module____Concurrency.MainActor final public var $error: Module___Combine.Published<Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityUserInputValidationError?>.Publisher {
+    get
+  }
+  @Module____Concurrency.MainActor final public func submit(_ userData: [Swift.String : Swift.String]?)
+  @Module____Concurrency.MainActor final public func cancel()
+  @Module____Concurrency.MainActor final public func validateUserInputValue(_ value: Swift.String, for field: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityUserDataField) throws(Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityUserDataFieldValidationError)
+  @Module____Concurrency.MainActor public static func preview(provider: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityProvider, onSubmit: @escaping ([Swift.String : Swift.String]?) -> Swift.Void = { _ in }, onCancel: @escaping () -> Swift.Void = {}) -> Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityConfirmScreenContext
+  public typealias ObjectWillChangePublisher = Module___Combine.ObservableObjectPublisher
+  @objc deinit
+}
+final public class MiSnapDigitalIdentityLocalizationConfiguration {
+  final public var bundle: Foundation.Bundle
+  final public var stringsName: Swift.String
+  public init()
+  @objc deinit
+}
+extension Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityLocalizationConfiguration {
+  public static func fieldKeysTemplate(for providers: [Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityProvider]) -> Swift.String
+}
+public enum MiSnapDigitalIdentityProviderLogo {
+  public static func image(for provider: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityProvider, side: CoreFoundation.CGFloat = 44, fallbackColors: [Module___UIKit.UIColor]? = nil) -> Module___UIKit.UIImage
+}
+@_hasMissingDesignatedInitializers @Module____Concurrency.MainActor final public class MiSnapDigitalIdentityStatusScreenContext : Module___Combine.ObservableObject {
+  @Module____Concurrency.MainActor final public let provider: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityProvider
+  @Module___Combine.Published<Swift.String> @_projectedValueProperty($message) @Module____Concurrency.MainActor final public var message: Swift.String {
+    get
+  }
+  @Module____Concurrency.MainActor final public var $message: Module___Combine.Published<Swift.String>.Publisher {
+    get
+  }
+  @Module___Combine.Published<Swift.String?> @_projectedValueProperty($verificationCode) @Module____Concurrency.MainActor final public var verificationCode: Swift.String? {
+    get
+  }
+  @Module____Concurrency.MainActor final public var $verificationCode: Module___Combine.Published<Swift.String?>.Publisher {
+    get
+  }
+  @Module____Concurrency.MainActor public static func preview(provider: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityProvider, message: Swift.String, verificationCode: Swift.String? = nil) -> Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityStatusScreenContext
+  public typealias ObjectWillChangePublisher = Module___Combine.ObservableObjectPublisher
+  @objc deinit
+}
+public struct MiSnapDigitalIdentityBackgroundGradient {
+  public var colors: [Module___UIKit.UIColor]
+  public var startPoint: CoreFoundation.CGPoint
+  public var endPoint: CoreFoundation.CGPoint
+  public init(colors: [Module___UIKit.UIColor], startPoint: CoreFoundation.CGPoint = CGPoint(x: 0.5, y: 0), endPoint: CoreFoundation.CGPoint = CGPoint(x: 0.5, y: 1))
+}
+public enum MiSnapDigitalIdentityBackground {
+  case system
+  case color(Module___UIKit.UIColor)
+  case gradient(Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityBackgroundGradient)
+}
+public enum MiSnapDigitalIdentitySearchBarBackground {
+  case frosted
+  case clear
+  case matchesBackground
+  case color(Module___UIKit.UIColor)
+}
+public enum MiSnapDigitalIdentityCardStyle {
+  case system
+  case plain
+  case glass
+  public static func == (a: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityCardStyle, b: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityCardStyle) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public enum MiSnapDigitalIdentitySpacing {
+  case compact
+  case standard
+  case spacious
+  public static func == (a: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentitySpacing, b: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentitySpacing) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public enum MiSnapDigitalIdentityProviderLogoShape {
+  case roundedCorners
+  case circle
+  public static func == (a: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityProviderLogoShape, b: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityProviderLogoShape) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+final public class MiSnapDigitalIdentityTheme {
+  final public var accent: Module___UIKit.UIColor?
+  final public var surface: Module___UIKit.UIColor?
+  final public var background: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityBackground
+  final public var primaryText: Module___UIKit.UIColor?
+  final public var secondaryText: Module___UIKit.UIColor?
+  final public var error: Module___UIKit.UIColor?
+  final public var bodyFont: Module___UIKit.UIFont?
+  final public var titleFont: Module___UIKit.UIFont?
+  final public var fieldBackground: Module___UIKit.UIColor?
+  final public var cornerRadius: CoreFoundation.CGFloat?
+  final public var cardStyle: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityCardStyle
+  final public var spacing: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentitySpacing
+  final public var searchBarBackground: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentitySearchBarBackground
+  final public var providerLogoShape: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityProviderLogoShape
+  final public var providerLogoFallbackColors: [Module___UIKit.UIColor]?
+  public init()
+  @objc deinit
+}
+public enum MiSnapDigitalIdentityUXFramework {
+  public static var version: Swift.String {
+    get
+  }
+}
+public enum MiSnapDigitalIdentityProvidersSearchStyle {
+  case automatic
+  case inline
+  case hidden
+  public static func == (a: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityProvidersSearchStyle, b: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityProvidersSearchStyle) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+final public class MiSnapDigitalIdentityUxParameters {
+  final public var maxRecentProviders: Swift.Int
+  final public var providersSearchStyle: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityProvidersSearchStyle
+  final public var startVerificationTimeout: Swift.Double {
+    get
+    set
+  }
+  public init()
+  @objc deinit
+}
+public struct MiSnapDigitalIdentityProviderRowConfiguration {
+  @Module____Concurrency.MainActor @preconcurrency public struct Logo : SwiftUICore.View {
+    @Module____Concurrency.MainActor @preconcurrency public var body: some SwiftUICore.View {
+      get
+    }
+    public typealias Body = @_opaqueReturnTypeOf("$s23MiSnapDigitalIdentityUX0abcD24ProviderRowConfigurationV4LogoV4bodyQrvp", 0) __
+  }
+  public let provider: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityProvider
+  public let coverage: Swift.String
+  public let logo: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityProviderRowConfiguration.Logo
+}
+public enum MiSnapDigitalIdentityProviderRowContainer {
+  case card
+  case plain
+  public static func == (a: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityProviderRowContainer, b: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityProviderRowContainer) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+extension Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityConfiguration {
+  @Module____Concurrency.MainActor final public func setPrimaryButtonStyle<S>(_ style: S) where S : Module___SwiftUI.ButtonStyle
+  @Module____Concurrency.MainActor final public func setCloseButtonStyle<S>(_ style: S) where S : Module___SwiftUI.ButtonStyle
+  @Module____Concurrency.MainActor final public func setStatusProgressStyle<S>(_ style: S) where S : Module___SwiftUI.ProgressViewStyle
+  @Module____Concurrency.MainActor final public func setProviderRow<Content>(container: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityProviderRowContainer = .card, @SwiftUICore.ViewBuilder _ content: @escaping @Module____Concurrency.MainActor (Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityProviderRowConfiguration) -> Content) where Content : SwiftUICore.View
+}
+public struct MiSnapDigitalIdentityResult {
+  public let outcome: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityOutcome
+  public let providerId: Swift.String?
+  public let sessionId: Swift.String?
+  public let mibi: Module___MiSnapCore.MiSnapMibi
+  public let expiresAt: Swift.String?
+  public init(outcome: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityOutcome, providerId: Swift.String? = nil, sessionId: Swift.String? = nil, mibi: Module___MiSnapCore.MiSnapMibi = MiSnapMibi(), expiresAt: Swift.String? = nil)
+}
+public enum MiSnapDigitalIdentityOutcome : Swift.Sendable {
+  case verificationFinished
+  case cancelled(Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityOutcome.CancelReason)
+  case failed(Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityOutcome.Failure)
+  public enum CancelReason : Swift.Sendable {
+    case userClosed
+    case userDismissed
+    case hostCancelled
+    case browserClosed
+    public static func == (a: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityOutcome.CancelReason, b: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityOutcome.CancelReason) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  public enum Failure : Swift.Sendable {
+    case startPayload(Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityStartPayloadError)
+    case verificationSession(Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityVerificationSessionError)
+    case handoff(Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityOutcome.HandoffFailure)
+    case hostError(any Swift.Error)
+    case startVerificationTimeout
+  }
+  public enum HandoffFailure : Swift.Sendable {
+    case browserUnavailable(description: Swift.String)
+    case nativeAppUnavailable(description: Swift.String)
+  }
+}
+public struct MiSnapDigitalIdentityStartRequest : Swift.Sendable {
+  public let payload: Foundation.Data
+  public init(payload: Foundation.Data)
+}
+@Module____Concurrency.MainActor final public class MiSnapDigitalIdentitySession {
+  public typealias StartVerificationHandler = @Module____Concurrency.MainActor (_ request: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityStartRequest) async throws -> Foundation.Data
+  public typealias AwaitVerificationHandler = @Module____Concurrency.MainActor (_ session: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityVerificationSession) async throws -> Swift.Void
+  public typealias ResultHandler = @Module____Concurrency.MainActor (_ result: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityResult) -> Swift.Void
+  @Module____Concurrency.MainActor public init(providers: Foundation.Data, redirectUri: Swift.String? = nil, countries: [Swift.String]? = nil, configuration: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityConfiguration? = nil, startVerification: @escaping Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentitySession.StartVerificationHandler, awaitVerification: @escaping Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentitySession.AwaitVerificationHandler, onResult: @escaping Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentitySession.ResultHandler) throws(Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityInitializationError)
+  nonisolated public static func getCountries(for providers: Foundation.Data) throws(Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityInitializationError) -> [Swift.String]
+  @Module____Concurrency.MainActor final public func makeModalViewController(style: Module___UIKit.UIModalPresentationStyle = .pageSheet) -> Module___UIKit.UIViewController
+  @Module____Concurrency.MainActor final public func makeEmbeddedViewController() -> Module___UIKit.UIViewController
+  @Module____Concurrency.MainActor final public func cancel()
+  @objc deinit
+}
+extension SwiftUICore.View {
+  @Module____Concurrency.MainActor @preconcurrency public func miSnapDigitalIdentity(isPresented: SwiftUICore.Binding<Swift.Bool>, session: Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentitySession?, style: Module___UIKit.UIModalPresentationStyle = .pageSheet) -> some SwiftUICore.View
+  
+}
+extension Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityProvidersScreenContext : Swift.Sendable {}
+extension Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityConfiguration : Swift.Sendable {}
+extension Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityConfirmScreenContext : Swift.Sendable {}
+extension Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityStatusScreenContext : Swift.Sendable {}
+extension Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityCardStyle : Swift.Equatable {}
+extension Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityCardStyle : Swift.Hashable {}
+extension Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentitySpacing : Swift.Equatable {}
+extension Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentitySpacing : Swift.Hashable {}
+extension Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityProviderLogoShape : Swift.Equatable {}
+extension Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityProviderLogoShape : Swift.Hashable {}
+extension Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityProvidersSearchStyle : Swift.Equatable {}
+extension Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityProvidersSearchStyle : Swift.Hashable {}
+extension Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityProviderRowConfiguration.Logo : Swift.Sendable {}
+extension Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityProviderRowContainer : Swift.Equatable {}
+extension Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityProviderRowContainer : Swift.Hashable {}
+extension Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityOutcome.CancelReason : Swift.Equatable {}
+extension Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentityOutcome.CancelReason : Swift.Hashable {}
+extension Module___MiSnapDigitalIdentityUX.MiSnapDigitalIdentitySession : Swift.Sendable {}

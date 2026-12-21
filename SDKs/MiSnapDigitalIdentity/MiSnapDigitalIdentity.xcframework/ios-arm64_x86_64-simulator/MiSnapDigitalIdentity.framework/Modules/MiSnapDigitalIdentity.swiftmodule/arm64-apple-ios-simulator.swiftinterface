@@ -1,0 +1,222 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.3.3 effective-5.10 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)
+// swift-module-flags: -target arm64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name MiSnapDigitalIdentity -module-alias Module___MiSnapDigitalIdentity=MiSnapDigitalIdentity -module-alias Module____StringProcessing=_StringProcessing -module-alias Module____SwiftConcurrencyShims=_SwiftConcurrencyShims -module-alias Module____Concurrency=_Concurrency -module-alias Module___CryptoKit=CryptoKit -module-alias Module___MiSnapCore=MiSnapCore
+// swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3.3
+import Module___CryptoKit
+import Foundation
+import Module___MiSnapCore
+import Swift
+import Module____Concurrency
+import Module____StringProcessing
+import Module____SwiftConcurrencyShims
+public struct MiSnapDigitalIdentityVerificationSession : Swift.Codable, Swift.Equatable {
+  public let sessionId: Swift.String
+  public let expiresAt: Swift.String
+  public let status: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityVerificationSessionStatus
+  public let providerId: Swift.String
+  public let flowType: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityFlowType
+  public let flowDetails: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityFlowDetails?
+  public let polling: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityVerificationSessionPolling?
+  public static func == (a: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityVerificationSession, b: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityVerificationSession) -> Swift.Bool
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public enum MiSnapDigitalIdentityVerificationSessionStatus : Swift.Codable, Swift.Sendable, Swift.Equatable {
+  case unknown
+  case awaitingUserAction
+  case authenticating
+  case processing
+  case completed
+  case failed
+  case expired
+  case cancelled
+  public init(from decoder: any Swift.Decoder) throws
+  public static func == (a: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityVerificationSessionStatus, b: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityVerificationSessionStatus) -> Swift.Bool
+  public func encode(to encoder: any Swift.Encoder) throws
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public struct MiSnapDigitalIdentityFlowDetails : Swift.Codable, Swift.Equatable {
+  public let verificationCode: Swift.String?
+  public var redirectUrl: Foundation.URL? {
+    get
+  }
+  public var deepLinkUrl: Foundation.URL? {
+    get
+  }
+  public static func == (a: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityFlowDetails, b: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityFlowDetails) -> Swift.Bool
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct MiSnapDigitalIdentityVerificationSessionPolling : Swift.Codable, Swift.Equatable, Swift.Sendable {
+  public let intervalMs: Swift.Int
+  public let maxDurationMs: Swift.Int
+  public static func == (a: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityVerificationSessionPolling, b: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityVerificationSessionPolling) -> Swift.Bool
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public enum MiSnapDigitalIdentityFramework {
+  public static var version: Swift.String {
+    get
+  }
+}
+final public class MiSnapDigitalIdentityController {
+  final public var providers: [Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityProvider] {
+    get
+  }
+  public init(with providersData: Foundation.Data, redirectUri: Swift.String? = nil, countries: [Swift.String]? = nil) throws(Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityInitializationError)
+  final public func validateUserInputValue(_ value: Swift.String, for field: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityUserDataField) throws(Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityUserDataFieldValidationError)
+  final public func getProvider(withId providerId: Swift.String) -> Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityProvider?
+  @discardableResult
+  final public func validateUserInput(_ userInput: [Swift.String : Swift.String]?, for provider: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityProvider) throws(Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityUserInputValidationError) -> [Swift.String : Swift.String]?
+  final public func getVerificationSessionStartPayload(for provider: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityProvider, userInput: [Swift.String : Swift.String]? = nil) throws(Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityStartPayloadError) -> Foundation.Data
+  final public func getVerificationSession(from verificationSessionData: Foundation.Data) throws(Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityVerificationSessionError) -> Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityVerificationSession
+  final public func getMibi() -> Module___MiSnapCore.MiSnapMibi
+  public static func getCountries(for providersData: Foundation.Data) throws(Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityInitializationError) -> [Swift.String]
+  @objc deinit
+}
+public enum MiSnapDigitalIdentityFlowType : Swift.Codable, Swift.Equatable {
+  case unknown
+  case redirect
+  case qr
+  case push
+  public init(from decoder: any Swift.Decoder) throws
+  public static func == (a: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityFlowType, b: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityFlowType) -> Swift.Bool
+  public func encode(to encoder: any Swift.Encoder) throws
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public enum MiSnapDigitalIdentityDataType : Swift.Codable, Swift.Sendable, Swift.Equatable {
+  case unknown
+  case string
+  case image
+  case date
+  case select
+  public init(from decoder: any Swift.Decoder) throws
+  public static func == (a: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityDataType, b: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityDataType) -> Swift.Bool
+  public func encode(to encoder: any Swift.Encoder) throws
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public struct MiSnapDigitalIdentityAvailableClaim : Swift.Codable, Swift.Sendable {
+  public let key: Swift.String
+  public let name: Swift.String
+  public let description: Swift.String?
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct MiSnapDigitalIdentityUserDataAllowedValue : Swift.Codable, Swift.Sendable {
+  public let value: Swift.String
+  public let label: Swift.String
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct MiSnapDigitalIdentityUserDataField : Swift.Codable, Swift.Sendable {
+  public let key: Swift.String
+  public let description: Swift.String?
+  public let name: Swift.String
+  public let dataType: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityDataType
+  public let pattern: Swift.String?
+  public let allowedValues: [Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityUserDataAllowedValue]?
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct MiSnapDigitalIdentityRequiredFields : Swift.Codable, Swift.Sendable {
+  public let required: [Swift.String]
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct MiSnapDigitalIdentityUserDataRequirements : Swift.Codable, Swift.Sendable {
+  public let fields: [Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityUserDataField]
+  public let required: [Swift.String]?
+  public let oneOf: [Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityRequiredFields]?
+  public let anyOf: [Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityRequiredFields]?
+  public let dependentRequired: [Swift.String : [Swift.String]]?
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct MiSnapDigitalIdentityProvider : Swift.Codable {
+  public let logo: Swift.String?
+  public let id: Swift.String
+  public let groupId: Swift.String
+  public let name: Swift.String
+  public let countries: [Swift.String]
+  public let userDataRequirements: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityUserDataRequirements?
+  public let flowTypes: [Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityFlowType]
+  public let availableClaims: [Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityAvailableClaim]?
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public enum MiSnapDigitalIdentityInitializationError : Swift.Error, Swift.Equatable, Swift.Sendable {
+  case providersParsing(reason: Swift.String)
+  case emptyProviders
+  case invalidProviders(errorsByProviderId: [Swift.String : [Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityProviderValidationError]])
+  case missingRedirectUri
+  case invalidRedirectUri
+  public static func == (a: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityInitializationError, b: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityInitializationError) -> Swift.Bool
+}
+public enum MiSnapDigitalIdentityProviderValidationError : Swift.Equatable, Swift.Sendable {
+  case duplicateProviders
+  case duplicateFields
+  case invalidFieldPattern(fieldKey: Swift.String)
+  case emptyAllowedValuesForSelectField(fieldKey: Swift.String)
+  case duplicateRequired
+  case requiredNotInFields(fieldKeys: [Swift.String])
+  case duplicateOneOf
+  case oneOfNotInFields(fieldKeys: [Swift.String])
+  case duplicateAnyOf
+  case anyOfNotInFields(fieldKeys: [Swift.String])
+  case duplicateDependentRequired
+  case dependentRequiredNotInFields(fieldKeys: [Swift.String])
+  public static func == (a: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityProviderValidationError, b: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityProviderValidationError) -> Swift.Bool
+}
+public enum MiSnapDigitalIdentityUserDataFieldValidationError : Swift.Error, Swift.Equatable {
+  case notAllowed
+  case badPattern
+  public static func == (a: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityUserDataFieldValidationError, b: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityUserDataFieldValidationError) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public typealias MiSnapDigitalIdentityFailedValidation = (key: Swift.String, value: Swift.String, error: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityUserDataFieldValidationError)
+public enum MiSnapDigitalIdentityStartPayloadError : Swift.Error, Swift.Equatable {
+  case providerNotFound
+  case userInputValidationError(Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityUserInputValidationError)
+  case payloadGenerationError(code: Swift.Int)
+  public static func == (a: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityStartPayloadError, b: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityStartPayloadError) -> Swift.Bool
+}
+public enum MiSnapDigitalIdentityUserInputValidationError : Swift.Error, Swift.Equatable {
+  case unnecessaryUserInput
+  case noUserInput
+  case unexpectedUserInput(invalidKeys: [Swift.String])
+  case anyOfRequirementNotSatisfied(alternativeKeys: [[Swift.String]])
+  case oneOfRequirementNotSatisfied(alternativeKeys: [[Swift.String]])
+  case dependentRequirementNotSatisfied(key: Swift.String, requires: [Swift.String])
+  case missingRequiredKeys(missingKeys: [Swift.String])
+  case failedFieldsValidations(failedValidations: [Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityFailedValidation])
+  public static func == (lhs: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityUserInputValidationError, rhs: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityUserInputValidationError) -> Swift.Bool
+}
+public enum MiSnapDigitalIdentityVerificationSessionError : Swift.Error, Swift.Equatable {
+  case invalid
+  case unexpectedProvider
+  case noRedirectUrl
+  case noDeepLinkUrl
+  case unsupportedFlowType
+  public static func == (a: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityVerificationSessionError, b: Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityVerificationSessionError) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+extension Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityVerificationSessionStatus : Swift.Hashable {}
+extension Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityFlowType : Swift.Hashable {}
+extension Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityDataType : Swift.Hashable {}
+extension Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityUserDataFieldValidationError : Swift.Hashable {}
+extension Module___MiSnapDigitalIdentity.MiSnapDigitalIdentityVerificationSessionError : Swift.Hashable {}

@@ -172,6 +172,10 @@ enum MiSnapWorkflowFlow: Int {
  */
 protocol MiSnapWorkflowControllerDelegate: NSObject {
     /**
+     Traits that decide each step's supported orientations
+     */
+    var orientationTraits: UITraitCollection { get }
+    /**
      Delegates receive this callback only when license status is anything but valid
      */
     func miSnapWorkflowControllerLicenseStatus(_ status: MiSnapLicenseStatus)
@@ -360,6 +364,12 @@ class MiSnapWorkflowController: NSObject {
         self.phrase = phrase
     }
     /**
+     Supported orientations of the current step for given traits
+     */
+    func supportedOrientationForCurrentStep(traits: UITraitCollection) -> UIInterfaceOrientationMask {
+        controllerFactory.supportedOrientationFor(step: step, traits: traits)
+    }
+    /**
      Presents the next step
      */
     public func nextStep() {
@@ -404,7 +414,7 @@ class MiSnapWorkflowController: NSObject {
         default:
             fatalError("Could not build a desired view controller")
         }
-        let orientation = controllerFactory.supportedOrientationFor(step: step)
+        let orientation = controllerFactory.supportedOrientationFor(step: step, traits: delegate?.orientationTraits ?? UITraitCollection())
         
         delegate?.miSnapWorkflowControllerPresent(viewController, supportedOrientation: orientation, step: step)
     }

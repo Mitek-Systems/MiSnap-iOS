@@ -7,5 +7,4 @@ framework module MiSnapNFC {
 
 module MiSnapNFC.Swift {
   header "MiSnapNFC-Swift.h"
-  requires objc
 }

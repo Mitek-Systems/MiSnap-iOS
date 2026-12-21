@@ -303,38 +303,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -345,10 +317,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           },
           {
             "kind": "Conformance",
@@ -359,10 +345,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           }
         ]
       },
@@ -561,38 +561,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -603,10 +575,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           },
           {
             "kind": "Conformance",
@@ -617,10 +603,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           }
         ]
       },
@@ -816,17 +816,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -1041,17 +1041,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -1350,17 +1350,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -2982,38 +2982,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -3024,10 +2996,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           },
           {
             "kind": "Conformance",
@@ -3038,10 +3024,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           }
         ]
       },
@@ -4400,38 +4400,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -4442,10 +4414,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           },
           {
             "kind": "Conformance",
@@ -4456,10 +4442,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           }
         ]
       },
@@ -4645,17 +4645,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -5378,38 +5378,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -5420,10 +5392,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           },
           {
             "kind": "Conformance",
@@ -5434,10 +5420,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           }
         ]
       },
@@ -6926,38 +6926,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -6968,10 +6940,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           },
           {
             "kind": "Conformance",
@@ -6982,10 +6968,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           }
         ]
       },
@@ -8573,38 +8573,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -8615,17 +8587,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "MiSnapFacialCaptureTutorialViewControllerDelegate",
+            "printedName": "MiSnapFacialCaptureTutorialViewControllerDelegate",
+            "usr": "c:@M@MiSnapFacialCaptureUX@objc(pl)MiSnapFacialCaptureTutorialViewControllerDelegate",
+            "mangledName": "$s21MiSnapFacialCaptureUX0abcD30TutorialViewControllerDelegateP"
           },
           {
             "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
           },
           {
             "kind": "Conformance",
@@ -8636,10 +8615,31 @@
           },
           {
             "kind": "Conformance",
-            "name": "UITraitChangeObservable",
-            "printedName": "UITraitChangeObservable",
-            "usr": "s:5UIKit23UITraitChangeObservableP",
-            "mangledName": "$s5UIKit23UITraitChangeObservableP"
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           },
           {
             "kind": "Conformance",
@@ -8657,10 +8657,10 @@
           },
           {
             "kind": "Conformance",
-            "name": "MiSnapFacialCaptureTutorialViewControllerDelegate",
-            "printedName": "MiSnapFacialCaptureTutorialViewControllerDelegate",
-            "usr": "c:@M@MiSnapFacialCaptureUX@objc(pl)MiSnapFacialCaptureTutorialViewControllerDelegate",
-            "mangledName": "$s21MiSnapFacialCaptureUX0abcD30TutorialViewControllerDelegateP"
+            "name": "UITraitChangeObservable",
+            "printedName": "UITraitChangeObservable",
+            "usr": "s:5UIKit23UITraitChangeObservableP",
+            "mangledName": "$s5UIKit23UITraitChangeObservableP"
           }
         ]
       }
@@ -8669,1430 +8669,1444 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 484,
       "length": 39,
       "value": "\"MiSnapResourceLocatorConfiguration:\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 539,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 596,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 608,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 618,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 638,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 696,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 708,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 718,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 1056,
       "length": 32,
       "value": "\"MiSnapFacialCaptureLocalizable\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 1242,
       "length": 49,
       "value": "\"MiSnapFacialCaptureLocalizationConfiguration:\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 1307,
       "length": 43,
       "value": "\"\tbundle: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 1347,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 1366,
       "length": 33,
       "value": "\"\tstringsName: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 1396,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 1748,
       "length": 50,
       "value": "\"MiSnapFacialCaptureAssetLocationConfiguration:\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 1814,
       "length": 43,
       "value": "\"\tbundle: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 1854,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "IntegerLiteral",
       "offset": 257,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "IntegerLiteral",
       "offset": 318,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "IntegerLiteral",
       "offset": 515,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "IntegerLiteral",
       "offset": 646,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "IntegerLiteral",
       "offset": 982,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "IntegerLiteral",
       "offset": 1074,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "IntegerLiteral",
       "offset": 1162,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "IntegerLiteral",
       "offset": 1254,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 1677,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 1805,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 1927,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 2053,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 2351,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 2537,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 2697,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 2908,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 3027,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "FloatLiteral",
       "offset": 3287,
       "length": 3,
       "value": "1.5"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "FloatLiteral",
       "offset": 3328,
       "length": 3,
       "value": "1.5"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "IntegerLiteral",
       "offset": 3373,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "IntegerLiteral",
       "offset": 3413,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "FloatLiteral",
       "offset": 3230,
       "length": 3,
       "value": "1.5"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "FloatLiteral",
       "offset": 3679,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "FloatLiteral",
       "offset": 3715,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "FloatLiteral",
       "offset": 3755,
       "length": 5,
       "value": "600.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "FloatLiteral",
       "offset": 3793,
       "length": 5,
       "value": "600.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "FloatLiteral",
       "offset": 3867,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "FloatLiteral",
       "offset": 3903,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "FloatLiteral",
       "offset": 3943,
       "length": 4,
       "value": "30.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "FloatLiteral",
       "offset": 3980,
       "length": 4,
       "value": "30.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "FloatLiteral",
       "offset": 3574,
       "length": 4,
       "value": "20.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 4557,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 5045,
       "length": 15,
       "value": "\"CameraTimeout\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 5093,
       "length": 17,
       "value": "\"SmartHintPeriod\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 5143,
       "length": 18,
       "value": "\"TerminationDelay\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 5211,
       "length": 35,
       "value": "\"ShowIntroductoryInstructionScreen\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 5280,
       "length": 19,
       "value": "\"ShowTimeoutScreen\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 5330,
       "length": 16,
       "value": "\"ShowHelpScreen\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 5379,
       "length": 18,
       "value": "\"ShowReviewScreen\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 5424,
       "length": 12,
       "value": "\"ReviewMode\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 5466,
       "length": 15,
       "value": "\"ShowLandmarks\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 5514,
       "length": 18,
       "value": "\"SeamlessFailover\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 5571,
       "length": 24,
       "value": "\"ShowManualButtonInAuto\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 5623,
       "length": 13,
       "value": "\"AutoDismiss\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 5668,
       "length": 13,
       "value": "\"InjectImage\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 5717,
       "length": 21,
       "value": "\"LowLightSensitivity\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 5774,
       "length": 21,
       "value": "\"NavigationBarHidden\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "Dictionary",
       "offset": 5959,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 6361,
       "length": 3,
       "value": "\"1\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 6367,
       "length": 3,
       "value": "\"0\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 6468,
       "length": 3,
       "value": "\"1\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 6474,
       "length": 3,
       "value": "\"0\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 6572,
       "length": 3,
       "value": "\"1\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 6578,
       "length": 3,
       "value": "\"0\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 6678,
       "length": 3,
       "value": "\"1\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 6684,
       "length": 3,
       "value": "\"0\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 6901,
       "length": 3,
       "value": "\"1\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 6907,
       "length": 3,
       "value": "\"0\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 7002,
       "length": 3,
       "value": "\"1\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 7008,
       "length": 3,
       "value": "\"0\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 7237,
       "length": 3,
       "value": "\"1\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 7243,
       "length": 3,
       "value": "\"0\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 7499,
       "length": 36,
       "value": "\"MiSnapFacialCaptureUXParameters:\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 7551,
       "length": 39,
       "value": "\"\tflow: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 7587,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 7606,
       "length": 45,
       "value": "\"\ttimeout: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 7648,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 7667,
       "length": 97,
       "value": "\"\tshowIntroductoryInstructionScreen: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 7761,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 7780,
       "length": 65,
       "value": "\"\tshowTimeoutScreen: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 7842,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 7861,
       "length": 59,
       "value": "\"\tshowHelpScreen: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 7917,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 7936,
       "length": 63,
       "value": "\"\tshowReviewScreen: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 7996,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 8049,
       "length": 51,
       "value": "\"\treviewMode: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 8097,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 8126,
       "length": 57,
       "value": "\"\tshowLandmarks: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 8180,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 8199,
       "length": 63,
       "value": "\"\tseamlessFailover: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 8259,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 8278,
       "length": 65,
       "value": "\"\tplayShutterShound: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 8340,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 8359,
       "length": 53,
       "value": "\"\tautoDismiss: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 8409,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 8428,
       "length": 71,
       "value": "\"\taccessibilityEnabled: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 8496,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 8515,
       "length": 63,
       "value": "\"\tterminationDelay: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 8575,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 8594,
       "length": 69,
       "value": "\"\tnavigationBarHidden: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUXParameters.swift",
       "kind": "StringLiteral",
       "offset": 8660,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
       "kind": "Array",
       "offset": 1221,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 1467,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
       "kind": "FloatLiteral",
       "offset": 1523,
       "length": 4,
       "value": "0.65"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
       "kind": "FloatLiteral",
       "offset": 1566,
       "length": 3,
       "value": "0.5"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1661,
+      "offset": 1723,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 2287,
+      "offset": 2349,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 32629,
+      "offset": 31304,
       "length": 4,
       "value": "10.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 34960,
+      "offset": 33635,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 35067,
+      "offset": 33742,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
       "kind": "StringLiteral",
-      "offset": 36981,
+      "offset": 35656,
       "length": 45,
       "value": "\"MiSnapFacialCaptureTutorialConfiguration:\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
       "kind": "StringLiteral",
-      "offset": 37042,
+      "offset": 35717,
       "length": 26,
       "value": "\"\tCancelConfiguration:\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
       "kind": "StringLiteral",
-      "offset": 37084,
+      "offset": 35759,
       "length": 27,
       "value": "\"\tPrimaryConfiguration:\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
       "kind": "StringLiteral",
-      "offset": 37127,
+      "offset": 35802,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
       "kind": "StringLiteral",
-      "offset": 37179,
+      "offset": 35854,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
       "kind": "StringLiteral",
-      "offset": 37191,
+      "offset": 35866,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
       "kind": "StringLiteral",
-      "offset": 37201,
+      "offset": 35876,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
       "kind": "StringLiteral",
-      "offset": 37221,
+      "offset": 35896,
       "length": 29,
       "value": "\"\tSecondaryConfiguration:\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
       "kind": "StringLiteral",
-      "offset": 37266,
+      "offset": 35941,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
       "kind": "StringLiteral",
-      "offset": 37318,
+      "offset": 35993,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
       "kind": "StringLiteral",
-      "offset": 37330,
+      "offset": 36005,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureTutorialViewController.swift",
       "kind": "StringLiteral",
-      "offset": 37340,
+      "offset": 36015,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureLowLightDetector.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureLowLightDetector.swift",
       "kind": "BooleanLiteral",
       "offset": 482,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
       "kind": "BooleanLiteral",
       "offset": 821,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
       "kind": "BooleanLiteral",
       "offset": 1480,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
       "kind": "StringLiteral",
       "offset": 1536,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2184,
+      "length": 2,
+      "value": "20"
+    },
+    {
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
       "kind": "BooleanLiteral",
-      "offset": 2243,
+      "offset": 2531,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
       "kind": "FloatLiteral",
-      "offset": 27546,
+      "offset": 29276,
       "length": 3,
       "value": "6.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
       "kind": "BooleanLiteral",
-      "offset": 27573,
+      "offset": 29303,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
       "kind": "FloatLiteral",
-      "offset": 28847,
+      "offset": 30538,
       "length": 3,
       "value": "6.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
       "kind": "BooleanLiteral",
-      "offset": 28874,
+      "offset": 30565,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
       "kind": "FloatLiteral",
-      "offset": 29724,
+      "offset": 31376,
       "length": 3,
       "value": "6.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
       "kind": "BooleanLiteral",
-      "offset": 29751,
+      "offset": 31403,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
       "kind": "FloatLiteral",
-      "offset": 30891,
+      "offset": 32504,
       "length": 3,
       "value": "6.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
       "kind": "BooleanLiteral",
-      "offset": 30918,
+      "offset": 32531,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
       "kind": "FloatLiteral",
-      "offset": 33052,
+      "offset": 34587,
       "length": 3,
       "value": "6.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureOverlayView.swift",
       "kind": "BooleanLiteral",
-      "offset": 33079,
+      "offset": 34614,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 6743,
       "length": 37,
       "value": "\"MiSnapFacialCaptureConfiguration:\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 6840,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 6897,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 6909,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 6919,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 6939,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 6989,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7001,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7011,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7031,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7080,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7092,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7102,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7122,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7173,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7185,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7195,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7215,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7264,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7276,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7286,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7306,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7364,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7376,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7386,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7406,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7460,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7472,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7482,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7502,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7565,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7577,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7587,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7607,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7659,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7671,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7681,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7701,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7754,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7766,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7776,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7796,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7856,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7868,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 7878,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 3567,
+      "offset": 3755,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 4223,
+      "offset": 3879,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 4264,
+      "offset": 4535,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 4457,
+      "offset": 4576,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 4500,
+      "offset": 4769,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4812,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 4589,
+      "offset": 4901,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 4788,
+      "offset": 5100,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 4835,
+      "offset": 5147,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 4891,
+      "offset": 5203,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 4947,
+      "offset": 5259,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 5001,
+      "offset": 5313,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 5055,
+      "offset": 5367,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 5190,
+      "offset": 5502,
       "length": 3,
       "value": "0.5"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapBiometrics\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureUX\/MiSnapFacialCaptureViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 11486,
+      "offset": 13841,
       "length": 4,
       "value": "true"
     }

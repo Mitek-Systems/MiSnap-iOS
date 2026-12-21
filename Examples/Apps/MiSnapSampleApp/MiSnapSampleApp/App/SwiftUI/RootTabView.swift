@@ -23,30 +23,34 @@ struct RootTabView: View {
 }
 
 // MARK: - Tab Configuration
+// Order matters: first four stay in the tab bar; Voice/NFC fall into More.
 private enum AppTab: Int, CaseIterable {
-    case documents = 0
-    case face = 2
-    case voice = 3
-    case nfc = 1
-    case workflow = 4
+    case documents
+    case face
+    case digitalIdentity
+    case workflow
+    case voice
+    case nfc
     
     var title: String {
         switch self {
         case .documents: return "Docs"
-        case .nfc: return "NFC"
         case .face: return "Face"
-        case .voice: return "Voice"
+        case .digitalIdentity: return "DI"
         case .workflow: return "Workflow"
+        case .voice: return "Voice"
+        case .nfc: return "NFC"
         }
     }
     
     var icon: String {
         switch self {
         case .documents: return "person.text.rectangle"
-        case .nfc: return "dot.radiowaves.left.and.right"
         case .face: return "faceid"
-        case .voice: return "waveform"
+        case .digitalIdentity: return "person.badge.shield.checkmark"
         case .workflow: return "checklist"
+        case .voice: return "waveform"
+        case .nfc: return "dot.radiowaves.left.and.right"
         }
     }
     
@@ -55,10 +59,11 @@ private enum AppTab: Int, CaseIterable {
     var destination: some View {
         switch self {
         case .documents: DocumentsView(viewModel: DocumentsViewModel())
-        case .nfc:       NFCView(viewModel: NFCViewModel())
-        case .face:      FaceView(viewModel: FaceViewModel())
-        case .voice:     VoiceView(viewModel: VoiceViewModel())
-        case .workflow:  WorkflowView(viewModel: WorkflowViewModel())
+        case .face: FaceView(viewModel: FaceViewModel())
+        case .digitalIdentity: DigitalIdentityView(viewModel: DigitalIdentityViewModel())
+        case .workflow: WorkflowView(viewModel: WorkflowViewModel())
+        case .voice: VoiceView(viewModel: VoiceViewModel())
+        case .nfc: NFCView(viewModel: NFCViewModel())
         }
     }
 }
@@ -67,7 +72,7 @@ private enum AppTab: Int, CaseIterable {
 // MARK: - Modern Implementation (iOS 18+)
 @available(iOS 18, *)
 private struct ModernTabs: View {
-    @State private var selectedTab: AppTab = .documents
+    @State private var selectedTab: AppTab = .digitalIdentity
     
     var body: some View {
         TabView(selection: $selectedTab) {
@@ -84,7 +89,7 @@ private struct ModernTabs: View {
 
 // MARK: - Legacy Implementation (iOS 16-17)
 private struct LegacyTabs: View {
-    @State private var selectedTab: AppTab = .documents
+    @State private var selectedTab: AppTab = .digitalIdentity
     
     var body: some View {
         TabView(selection: $selectedTab) {

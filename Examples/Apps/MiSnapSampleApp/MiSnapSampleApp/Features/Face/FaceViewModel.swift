@@ -19,6 +19,7 @@ class FaceViewModel: ObservableObject {
     @Published var captureResult: FaceCaptureResult?
     @Published var alert: AlertConfig?
     @Published var aiBasedRtsEnabled = false
+    @Published var aiBasedRtsPayloadSize: FaceAiBasedRtsPayloadSize = .small
     @Published var cameraPosition: FaceCameraPosition = .front
     @Published var shouldShowCapture = false
 
@@ -121,6 +122,7 @@ class FaceViewModel: ObservableObject {
             configuration = configuration
                 .withCustomParameters { parameters in
                     parameters.aiBasedRtsEnabled = true
+                    parameters.aiBasedRtsPayloadSize = aiBasedRtsPayloadSize.sdkValue
                 }
         }
 
@@ -282,11 +284,29 @@ enum FaceCameraPosition {
     case back
 }
 
+enum FaceAiBasedRtsPayloadSize: Int, CaseIterable, Hashable {
+    case small = 0
+    case normal = 1
+
+    var title: String {
+        switch self {
+        case .small: return "Small"
+        case .normal: return "Normal"
+        }
+    }
+}
+
 extension FaceCameraPosition {
     var avPosition: AVCaptureDevice.Position {
         switch self {
         case .front: return .front
         case .back: return .back
         }
+    }
+}
+
+private extension FaceAiBasedRtsPayloadSize {
+    var sdkValue: MiSnapFacialCaptureAiBasedRtsPayloadSize {
+        MiSnapFacialCaptureAiBasedRtsPayloadSize(rawValue: rawValue) ?? .small
     }
 }

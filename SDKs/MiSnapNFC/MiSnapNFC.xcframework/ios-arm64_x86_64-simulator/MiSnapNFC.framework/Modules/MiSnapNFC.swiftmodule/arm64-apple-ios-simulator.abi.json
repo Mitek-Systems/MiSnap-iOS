@@ -1493,13 +1493,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Error",
             "printedName": "Error",
             "usr": "s:s5ErrorP",
@@ -1511,6 +1504,13 @@
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -1865,38 +1865,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -1907,10 +1879,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           },
           {
             "kind": "Conformance",
@@ -1921,10 +1907,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           }
         ]
       },
@@ -2217,38 +2217,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -2259,10 +2231,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           },
           {
             "kind": "Conformance",
@@ -2273,10 +2259,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           }
         ]
       },
@@ -2468,38 +2468,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -2510,10 +2482,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           },
           {
             "kind": "Conformance",
@@ -2524,10 +2510,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           }
         ]
       },
@@ -3015,17 +3015,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -3315,17 +3315,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -3917,45 +3917,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+            "name": "NFCTagReaderSessionDelegate",
+            "printedName": "NFCTagReaderSessionDelegate",
+            "usr": "s:7CoreNFC27NFCTagReaderSessionDelegateP",
+            "mangledName": "$s7CoreNFC27NFCTagReaderSessionDelegateP"
           },
           {
             "kind": "Conformance",
@@ -3966,10 +3931,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
           },
           {
             "kind": "Conformance",
@@ -3980,10 +3959,31 @@
           },
           {
             "kind": "Conformance",
-            "name": "NFCTagReaderSessionDelegate",
-            "printedName": "NFCTagReaderSessionDelegate",
-            "usr": "s:7CoreNFC27NFCTagReaderSessionDelegateP",
-            "mangledName": "$s7CoreNFC27NFCTagReaderSessionDelegateP"
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           }
         ]
       },
@@ -4335,17 +4335,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -4481,38 +4481,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -4523,10 +4495,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           },
           {
             "kind": "Conformance",
@@ -4537,10 +4523,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           }
         ]
       },
@@ -5540,38 +5540,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -5582,10 +5554,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           },
           {
             "kind": "Conformance",
@@ -5596,10 +5582,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           }
         ]
       },
@@ -7644,17 +7644,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -8640,38 +8640,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -8682,10 +8654,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           },
           {
             "kind": "Conformance",
@@ -8696,10 +8682,24 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           }
         ]
       },
@@ -8907,28 +8907,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "_ObjectiveCBridgeable",
-            "printedName": "_ObjectiveCBridgeable",
-            "children": [
-              {
-                "kind": "TypeWitness",
-                "name": "_ObjectiveCType",
-                "printedName": "_ObjectiveCType",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "NSString",
-                    "printedName": "Foundation.NSString",
-                    "usr": "c:objc(cs)NSString"
-                  }
-                ]
-              }
-            ],
-            "usr": "s:s21_ObjectiveCBridgeableP",
-            "mangledName": "$ss21_ObjectiveCBridgeableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
@@ -8990,6 +8968,28 @@
             "printedName": "SendableMetatype",
             "usr": "s:s16SendableMetatypeP",
             "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_ObjectiveCBridgeable",
+            "printedName": "_ObjectiveCBridgeable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "_ObjectiveCType",
+                "printedName": "_ObjectiveCType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSString",
+                    "printedName": "Foundation.NSString",
+                    "usr": "c:objc(cs)NSString"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s21_ObjectiveCBridgeableP",
+            "mangledName": "$ss21_ObjectiveCBridgeableP"
           }
         ]
       }
@@ -8998,2135 +8998,2135 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 1206,
       "length": 6,
       "value": "\"None\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 1235,
       "length": 6,
       "value": "\"3DES\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 1264,
       "length": 5,
       "value": "\"AES\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 1353,
       "length": 6,
       "value": "\"None\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 1382,
       "length": 7,
       "value": "\"SHA-1\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 1412,
       "length": 9,
       "value": "\"SHA-256\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 1507,
       "length": 6,
       "value": "\"None\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 1536,
       "length": 17,
       "value": "\"Generic Mapping\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 1576,
       "length": 20,
       "value": "\"Integrated Mapping\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 1619,
       "length": 29,
       "value": "\"Chip Authentication Mapping\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 1740,
       "length": 6,
       "value": "\"None\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 1769,
       "length": 4,
       "value": "\"DH\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 1796,
       "length": 6,
       "value": "\"ECDH\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 2215,
       "length": 16,
       "value": "\"2.23.136.1.1.5\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 2322,
       "length": 21,
       "value": "\"4.0.127.0.7.2.2.1.1\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 2390,
       "length": 21,
       "value": "\"4.0.127.0.7.2.2.1.2\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 2493,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.3.1.1\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 2563,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.3.1.2\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 2633,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.3.1.3\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 2703,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.3.1.4\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 2778,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.3.2.1\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 2848,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.3.2.2\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 2918,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.3.2.3\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 2988,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.3.2.4\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 3097,
       "length": 19,
       "value": "\"4.0.127.0.7.2.2.2\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 3184,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.4.1.1\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 3254,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.4.1.2\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 3324,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.4.1.3\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 3394,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.4.1.4\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 3469,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.4.2.1\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 3539,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.4.2.2\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 3609,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.4.2.3\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 3679,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.4.2.4\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 3754,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.4.3.1\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 3824,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.4.3.2\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 3894,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.4.3.3\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 3964,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.4.3.4\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 4039,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.4.4.1\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 4109,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.4.4.2\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 4179,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.4.4.3\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 4249,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.4.4.4\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 4324,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.4.6.2\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 4394,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.4.6.3\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 4464,
       "length": 23,
       "value": "\"4.0.127.0.7.2.2.4.6.4\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 4570,
       "length": 21,
       "value": "\"4.0.127.0.7.2.2.4.1\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 4638,
       "length": 21,
       "value": "\"4.0.127.0.7.2.2.4.2\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 4706,
       "length": 21,
       "value": "\"4.0.127.0.7.2.2.4.3\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 4774,
       "length": 21,
       "value": "\"4.0.127.0.7.2.2.4.4\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "StringLiteral",
       "offset": 4842,
       "length": 21,
       "value": "\"4.0.127.0.7.2.2.4.6\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "Array",
       "offset": 21602,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "IntegerLiteral",
       "offset": 21677,
       "length": 2,
       "value": "-1"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "IntegerLiteral",
       "offset": 22292,
       "length": 2,
       "value": "-1"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "IntegerLiteral",
       "offset": 23267,
       "length": 2,
       "value": "-1"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "IntegerLiteral",
       "offset": 23763,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "IntegerLiteral",
       "offset": 23813,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "IntegerLiteral",
       "offset": 23863,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "IntegerLiteral",
       "offset": 23917,
       "length": 1,
       "value": "8"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "IntegerLiteral",
       "offset": 23976,
       "length": 1,
       "value": "9"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "IntegerLiteral",
       "offset": 24030,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "IntegerLiteral",
       "offset": 24090,
       "length": 2,
       "value": "11"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "IntegerLiteral",
       "offset": 24145,
       "length": 2,
       "value": "12"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "IntegerLiteral",
       "offset": 24205,
       "length": 2,
       "value": "13"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "IntegerLiteral",
       "offset": 24265,
       "length": 2,
       "value": "14"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "IntegerLiteral",
       "offset": 24320,
       "length": 2,
       "value": "15"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "IntegerLiteral",
       "offset": 24380,
       "length": 2,
       "value": "16"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "IntegerLiteral",
       "offset": 24440,
       "length": 2,
       "value": "17"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCSecurityInfoParser.swift",
       "kind": "IntegerLiteral",
       "offset": 24495,
       "length": 2,
       "value": "18"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCTagReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCTagReader.swift",
       "kind": "FloatLiteral",
       "offset": 6422,
       "length": 4,
       "value": "16.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCTagReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCTagReader.swift",
       "kind": "IntegerLiteral",
       "offset": 6774,
       "length": 4,
       "value": "0xA0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCTagReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCTagReader.swift",
       "kind": "IntegerLiteral",
       "offset": 6805,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCTagReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCTagReader.swift",
       "kind": "IntegerLiteral",
       "offset": 6829,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCTagReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCTagReader.swift",
       "kind": "IntegerLiteral",
       "offset": 6863,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCTagReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCTagReader.swift",
       "kind": "IntegerLiteral",
       "offset": 6893,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCTagReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCTagReader.swift",
       "kind": "BooleanLiteral",
       "offset": 7737,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCTagReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCTagReader.swift",
       "kind": "BooleanLiteral",
       "offset": 8457,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCTagReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCTagReader.swift",
       "kind": "BooleanLiteral",
       "offset": 12052,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCTagReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCTagReader.swift",
       "kind": "BooleanLiteral",
       "offset": 20103,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
       "kind": "StringLiteral",
       "offset": 366,
       "length": 6,
       "value": "\"PACE\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
       "kind": "StringLiteral",
       "offset": 391,
       "length": 4,
       "value": "\"CA\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
       "kind": "StringLiteral",
       "offset": 414,
       "length": 5,
       "value": "\"BAC\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
       "kind": "Array",
       "offset": 1070,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
       "kind": "Array",
       "offset": 1106,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
       "kind": "Array",
       "offset": 1144,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
       "kind": "Array",
       "offset": 1181,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
       "kind": "Array",
       "offset": 1216,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
       "kind": "BooleanLiteral",
       "offset": 1620,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
       "kind": "Array",
       "offset": 1666,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
       "kind": "BooleanLiteral",
       "offset": 2865,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
       "kind": "BooleanLiteral",
       "offset": 35644,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCAccessControlHandler.swift",
       "kind": "IntegerLiteral",
       "offset": 36596,
       "length": 2,
       "value": "-1"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 673,
       "length": 42,
       "value": "\"MiSnapNFCResourceLocatorConfiguration:\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 731,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 788,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 800,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 810,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 830,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 888,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 900,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 910,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 1238,
       "length": 22,
       "value": "\"MiSnapNFCLocalizable\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 1404,
       "length": 39,
       "value": "\"MiSnapNFCLocalizationConfiguration:\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 1459,
       "length": 43,
       "value": "\"\tbundle: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 1499,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 1518,
       "length": 33,
       "value": "\"\tstringsName: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 1548,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 1913,
       "length": 40,
       "value": "\"MiSnapNFCAssetLocationConfiguration:\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 1969,
       "length": 43,
       "value": "\"\tbundle: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCResourceLocator.swift",
       "kind": "StringLiteral",
       "offset": 2009,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
       "kind": "StringLiteral",
       "offset": 1657,
       "length": 34,
       "value": "\"DidInvalidateNFCTagReaderSession\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
       "kind": "StringLiteral",
       "offset": 1785,
       "length": 14,
       "value": "\"DidDetectTag\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
       "kind": "IntegerLiteral",
       "offset": 1942,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
       "kind": "IntegerLiteral",
       "offset": 1996,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
       "kind": "IntegerLiteral",
       "offset": 2055,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
       "kind": "IntegerLiteral",
       "offset": 2115,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
       "kind": "StringLiteral",
       "offset": 3206,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
       "kind": "Array",
       "offset": 3260,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
       "kind": "BooleanLiteral",
       "offset": 3300,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
       "kind": "Array",
       "offset": 3340,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
       "kind": "FloatLiteral",
       "offset": 3834,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
       "kind": "FloatLiteral",
       "offset": 3883,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
       "kind": "BooleanLiteral",
       "offset": 3929,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
       "kind": "FloatLiteral",
       "offset": 4940,
       "length": 4,
       "value": "15.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
       "kind": "StringLiteral",
       "offset": 7362,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
       "kind": "StringLiteral",
       "offset": 7388,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
       "kind": "StringLiteral",
       "offset": 7415,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
       "kind": "StringLiteral",
       "offset": 7433,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
       "kind": "BooleanLiteral",
       "offset": 7791,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
       "kind": "BooleanLiteral",
       "offset": 33641,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCReader.swift",
       "kind": "BooleanLiteral",
       "offset": 36952,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
       "kind": "BooleanLiteral",
       "offset": 275,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
       "kind": "StringLiteral",
       "offset": 554,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
       "kind": "StringLiteral",
       "offset": 603,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
       "kind": "StringLiteral",
       "offset": 652,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
       "kind": "StringLiteral",
       "offset": 798,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
       "kind": "StringLiteral",
       "offset": 840,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
       "kind": "StringLiteral",
       "offset": 884,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
       "kind": "StringLiteral",
       "offset": 933,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
       "kind": "StringLiteral",
       "offset": 992,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
       "kind": "StringLiteral",
       "offset": 1063,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
       "kind": "StringLiteral",
       "offset": 1119,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
       "kind": "StringLiteral",
       "offset": 1157,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
       "kind": "StringLiteral",
       "offset": 1204,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
       "kind": "StringLiteral",
       "offset": 1261,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
       "kind": "StringLiteral",
       "offset": 1307,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
       "kind": "StringLiteral",
       "offset": 1361,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCMRZ.swift",
       "kind": "StringLiteral",
       "offset": 1410,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCChipLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCChipLocator.swift",
       "kind": "IntegerLiteral",
       "offset": 973,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCChipLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCChipLocator.swift",
       "kind": "IntegerLiteral",
       "offset": 1076,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCChipLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCChipLocator.swift",
       "kind": "IntegerLiteral",
       "offset": 1156,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCChipLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCChipLocator.swift",
       "kind": "IntegerLiteral",
       "offset": 1248,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCChipLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCChipLocator.swift",
       "kind": "StringLiteral",
       "offset": 2547,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCChipLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCChipLocator.swift",
       "kind": "StringLiteral",
       "offset": 2573,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCChipLocator.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCChipLocator.swift",
       "kind": "StringLiteral",
       "offset": 2600,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 292,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 390,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 490,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 566,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 1322,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 1418,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 1513,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 1925,
       "length": 20,
       "value": "\"MiSnapNFCInputs:\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 1961,
       "length": 20,
       "value": "\"\tdocumentNumber: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 2001,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 2021,
       "length": 17,
       "value": "\"\tdateOfBirth: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 2055,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 2075,
       "length": 18,
       "value": "\"\tdateOfExpiry: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 2111,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 2131,
       "length": 15,
       "value": "\"\tmrzString: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 2161,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 2181,
       "length": 18,
       "value": "\"\tdocumentType: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 2229,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 2249,
       "length": 18,
       "value": "\"\tchipLocation: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 2297,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 2317,
       "length": 9,
       "value": "\"\tpin: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 2335,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 2355,
       "length": 9,
       "value": "\"\tcan: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 2373,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 2393,
       "length": 9,
       "value": "\"\tpuk: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCInputs.swift",
       "kind": "StringLiteral",
       "offset": 2411,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 2140,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 2184,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "Dictionary",
       "offset": 2252,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 2333,
       "length": 11,
       "value": "\"supported\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "BooleanLiteral",
       "offset": 2347,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 2362,
       "length": 9,
       "value": "\"success\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "BooleanLiteral",
       "offset": 2374,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 2389,
       "length": 9,
       "value": "\"reasons\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "Array",
       "offset": 2401,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 2508,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "Dictionary",
       "offset": 2572,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 13843,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "Dictionary",
       "offset": 16964,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "IntegerLiteral",
       "offset": 17003,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "Array",
       "offset": 17128,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 31280,
       "length": 14,
       "value": "\"DocumentType\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 31385,
       "length": 14,
       "value": "\"DocumentCode\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 31487,
       "length": 16,
       "value": "\"PersonalNumber\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 31591,
       "length": 16,
       "value": "\"DocumentNumber\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 31690,
       "length": 11,
       "value": "\"GivenName\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 31781,
       "length": 9,
       "value": "\"Surname\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 31880,
       "length": 18,
       "value": "\"IssuingAuthority\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 31986,
       "length": 16,
       "value": "\"IssuingCountry\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 32085,
       "length": 11,
       "value": "\"IssueDate\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 32184,
       "length": 12,
       "value": "\"ExpiryDate\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 32282,
       "length": 13,
       "value": "\"DateOfBirth\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 32382,
       "length": 14,
       "value": "\"PlaceOfBirth\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 32472,
       "length": 5,
       "value": "\"Sex\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 32561,
       "length": 12,
       "value": "\"OtherNames\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 32653,
       "length": 9,
       "value": "\"Address\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 32751,
       "length": 11,
       "value": "\"Telephone\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 32845,
       "length": 12,
       "value": "\"Profession\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 32935,
       "length": 7,
       "value": "\"Title\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 33031,
       "length": 17,
       "value": "\"PersonalSummary\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 33150,
       "length": 23,
       "value": "\"OtherTravelDocNumbers\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 33265,
       "length": 20,
       "value": "\"CustodyInformation\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 33369,
       "length": 13,
       "value": "\"Nationality\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 33470,
       "length": 16,
       "value": "\"LicenseClasses\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 33572,
       "length": 14,
       "value": "\"LicenseClass\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 33683,
       "length": 23,
       "value": "\"LicenseClassIssueDate\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 33808,
       "length": 24,
       "value": "\"LicenseClassExpiryDate\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 33908,
       "length": 5,
       "value": "\"MRZ\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 34012,
       "length": 16,
       "value": "\"ReadDataGroups\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 34111,
       "length": 11,
       "value": "\"FaceImage\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 34232,
       "length": 18,
       "value": "\"EncodedFaceImage\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 34338,
       "length": 16,
       "value": "\"SignatureImage\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 34448,
       "length": 22,
       "value": "\"AuthenticationInputs\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 34565,
       "length": 23,
       "value": "\"AuthenticationOutputs\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 34680,
       "length": 20,
       "value": "\"InvalidationReason\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 34784,
       "length": 10,
       "value": "\"MibiData\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCData.swift",
       "kind": "StringLiteral",
       "offset": 34889,
       "length": 19,
       "value": "\"RequestDictionary\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC3DES_DESEncryption.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC3DES_DESEncryption.swift",
       "kind": "IntegerLiteral",
       "offset": 10609,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC3DES_DESEncryption.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC3DES_DESEncryption.swift",
       "kind": "IntegerLiteral",
       "offset": 12365,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC3DES_DESEncryption.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC3DES_DESEncryption.swift",
       "kind": "IntegerLiteral",
       "offset": 13909,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "IntegerLiteral",
       "offset": 524,
       "length": 20,
       "value": "1"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "IntegerLiteral",
       "offset": 601,
       "length": 19,
       "value": "2"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "FloatLiteral",
       "offset": 911,
       "length": 4,
       "value": "10.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "FloatLiteral",
       "offset": 944,
       "length": 4,
       "value": "10.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "FloatLiteral",
       "offset": 981,
       "length": 4,
       "value": "59.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "FloatLiteral",
       "offset": 1014,
       "length": 4,
       "value": "59.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "FloatLiteral",
       "offset": 862,
       "length": 4,
       "value": "15.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 1190,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 1397,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "FloatLiteral",
       "offset": 1535,
       "length": 4,
       "value": "16.0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "FloatLiteral",
       "offset": 1691,
       "length": 3,
       "value": "0.2"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "BooleanLiteral",
       "offset": 2259,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "StringLiteral",
       "offset": 2591,
       "length": 24,
       "value": "\"MiSnapNFCParameters:\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "StringLiteral",
       "offset": 2631,
       "length": 45,
       "value": "\"\ttimeout: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "StringLiteral",
       "offset": 2673,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "StringLiteral",
       "offset": 2692,
       "length": 43,
       "value": "\"\tskipCA: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "StringLiteral",
       "offset": 2732,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "StringLiteral",
       "offset": 2751,
       "length": 87,
       "value": "\"\toptionalDataRedactionEnabled: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "StringLiteral",
       "offset": 2835,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "StringLiteral",
       "offset": 2854,
       "length": 67,
       "value": "\"\trestartPollingTime: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "StringLiteral",
       "offset": 2918,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "StringLiteral",
       "offset": 2937,
       "length": 102,
       "value": "\"\tlogging: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "StringLiteral",
       "offset": 3015,
       "length": 4,
       "value": "\"\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "StringLiteral",
       "offset": 3027,
       "length": 6,
       "value": "\"\t\t\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "StringLiteral",
       "offset": 3036,
       "length": 1,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "StringLiteral",
       "offset": 3055,
       "length": 18,
       "value": "\"\tskipPortrait: \""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCParameters.swift",
       "kind": "StringLiteral",
       "offset": 3111,
       "length": 4,
       "value": "\"\n\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCUtils.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCUtils.swift",
       "kind": "Array",
       "offset": 2989,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCUtils.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCUtils.swift",
       "kind": "IntegerLiteral",
       "offset": 10650,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCUtils.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCUtils.swift",
       "kind": "IntegerLiteral",
       "offset": 11374,
       "length": 2,
       "value": "-1"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCUtils.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCUtils.swift",
       "kind": "BooleanLiteral",
       "offset": 30462,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCUtils.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCUtils.swift",
       "kind": "BooleanLiteral",
       "offset": 30488,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "Array",
       "offset": 10746,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "Array",
       "offset": 10773,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "IntegerLiteral",
       "offset": 10791,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "StringLiteral",
       "offset": 15318,
       "length": 9,
       "value": "\"Unknown\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "StringLiteral",
       "offset": 15368,
       "length": 9,
       "value": "\"Unknown\""
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "Array",
       "offset": 15428,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "Array",
       "offset": 17885,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "Dictionary",
       "offset": 18278,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "IntegerLiteral",
       "offset": 27461,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "IntegerLiteral",
       "offset": 27492,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "IntegerLiteral",
       "offset": 27524,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "IntegerLiteral",
       "offset": 27562,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "IntegerLiteral",
       "offset": 27602,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "IntegerLiteral",
       "offset": 27635,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "IntegerLiteral",
       "offset": 27659,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "IntegerLiteral",
       "offset": 27685,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "IntegerLiteral",
       "offset": 27712,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "IntegerLiteral",
       "offset": 27741,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "IntegerLiteral",
       "offset": 27769,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "IntegerLiteral",
       "offset": 27796,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "IntegerLiteral",
       "offset": 27834,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "IntegerLiteral",
       "offset": 27865,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "IntegerLiteral",
       "offset": 27896,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "IntegerLiteral",
       "offset": 27924,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "IntegerLiteral",
       "offset": 27953,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "IntegerLiteral",
       "offset": 27986,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "IntegerLiteral",
       "offset": 28014,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "IntegerLiteral",
       "offset": 28042,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "IntegerLiteral",
       "offset": 28067,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "Array",
       "offset": 28098,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "Array",
       "offset": 39287,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "Dictionary",
       "offset": 41491,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "Array",
       "offset": 41526,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "Dictionary",
       "offset": 43029,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "Array",
       "offset": 43477,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "Array",
       "offset": 43513,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "Dictionary",
       "offset": 45435,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "Array",
       "offset": 48221,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "Array",
       "offset": 50682,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
+      "filePath": "\/Users\/rschetinin\/Coding\/iOS\/IDRND\/_Mitek\/iOS-MobileVerify\/.claude\/worktrees\/dry-run\/MiSnapNFC\/MiSnapNFC\/MiSnapNFC\/MiSnapNFCDataGroupParser.swift",
       "kind": "Array",
       "offset": 51096,
       "length": 2,

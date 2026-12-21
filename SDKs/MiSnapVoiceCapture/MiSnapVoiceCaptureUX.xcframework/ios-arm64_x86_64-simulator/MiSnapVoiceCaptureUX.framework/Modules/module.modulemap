@@ -7,5 +7,4 @@ framework module MiSnapVoiceCaptureUX {
 
 module MiSnapVoiceCaptureUX.Swift {
   header "MiSnapVoiceCaptureUX-Swift.h"
-  requires objc
 }

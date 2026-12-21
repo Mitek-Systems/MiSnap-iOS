@@ -242,6 +242,7 @@ private class MobileVerifyRequestDossierMetadata: NSObject {
 private class MobileVerifyRequestEvidenceIdDocumentFront: NSObject {
     var data: String = ""
     var rts: String?
+    var aiBasedRts: String?
     var customerReferenceId: String?
     var qrCode: String?
 }
@@ -249,6 +250,7 @@ private class MobileVerifyRequestEvidenceIdDocumentFront: NSObject {
 private class MobileVerifyRequestEvidenceIdDocumentBack: NSObject {
     var data: String = ""
     var rts: String?
+    var aiBasedRts: String?
     var customerReferenceId: String?
     var pdf417: String?
 }
@@ -354,7 +356,11 @@ public class MobileVerifyAutoAuthenticationRequest: NSObject {
     /**
      Adds front evidence
      */
-    public func addFrontEvidence(withData data: String, qrCode: String? = nil, rts: String? = nil, customerReferenceId: String? = nil) {
+    public func addFrontEvidence(withData data: String,
+                                 qrCode: String? = nil,
+                                 rts: String? = nil,
+                                 aiBasedRts: String? = nil,
+                                 customerReferenceId: String? = nil) {
         frontEvidenceSet = true
         frontEvidence.data = data
         frontEvidence.rts = rts
@@ -363,13 +369,21 @@ public class MobileVerifyAutoAuthenticationRequest: NSObject {
             addVerifications([.injectionAttackDetection])
         }
         #endif
+        frontEvidence.aiBasedRts = aiBasedRts
+        if let aiBasedRts = aiBasedRts, !aiBasedRts.isEmpty {
+            addVerifications([.injectionAttackDetectionAI])
+        }
         frontEvidence.customerReferenceId = customerReferenceId
         frontEvidence.qrCode = qrCode
     }
     /**
      Adds back evidence
      */
-    public func addBackEvidence(withData data: String, pdf417: String? = nil, rts: String? = nil, customerReferenceId: String? = nil) {
+    public func addBackEvidence(withData data: String,
+                                pdf417: String? = nil,
+                                rts: String? = nil,
+                                aiBasedRts: String? = nil,
+                                customerReferenceId: String? = nil) {
         backEvidenceSet = true
         backEvidence.data = data
         backEvidence.rts = rts
@@ -378,6 +392,10 @@ public class MobileVerifyAutoAuthenticationRequest: NSObject {
             addVerifications([.injectionAttackDetection])
         }
         #endif
+        backEvidence.aiBasedRts = aiBasedRts
+        if let aiBasedRts = aiBasedRts, !aiBasedRts.isEmpty {
+            addVerifications([.injectionAttackDetectionAI])
+        }
         backEvidence.customerReferenceId = customerReferenceId
         backEvidence.pdf417 = pdf417
     }
@@ -466,6 +484,9 @@ public class MobileVerifyAutoAuthenticationRequest: NSObject {
             if let rts = frontEvidence.rts, rts.isEmpty {
                 errors.append(.emptyRts)
             }
+            if let aiBasedRts = frontEvidence.aiBasedRts, aiBasedRts.isEmpty {
+                errors.append(.emptyAiBasedRts)
+            }
         } else if !eidEvidenceSet {
             errors.append(.frontEvidenceNotSet)
         }
@@ -479,6 +500,9 @@ public class MobileVerifyAutoAuthenticationRequest: NSObject {
             }
             if let rts = backEvidence.rts, rts.isEmpty {
                 errors.append(.emptyRts)
+            }
+            if let aiBasedRts = backEvidence.aiBasedRts, aiBasedRts.isEmpty {
+                errors.append(.emptyAiBasedRts)
             }
         }
         
@@ -553,7 +577,12 @@ public class MobileVerifyAutoAuthenticationRequest: NSObject {
         var images: [[String : Any]] = []
         
         if frontEvidenceSet {
-            var frontDictionary: [String : Any] = ["data" : frontEvidence.data]
+            var frontDictionary: [String : Any] = [:]
+            if let aiBasedRts = frontEvidence.aiBasedRts {
+                frontDictionary["data"] = aiBasedRts
+            } else {
+                frontDictionary["data"] = frontEvidence.data
+            }
             if let customerReferenceId = frontEvidence.customerReferenceId {
                 frontDictionary["customerReferenceId"] = customerReferenceId
             }
@@ -567,7 +596,12 @@ public class MobileVerifyAutoAuthenticationRequest: NSObject {
         }
         
         if backEvidenceSet {
-            var backDictionary: [String : Any] = ["data" : backEvidence.data]
+            var backDictionary: [String : Any] = [:]
+            if let aiBasedRts = backEvidence.aiBasedRts {
+                backDictionary["data"] = aiBasedRts
+            } else {
+                backDictionary["data"] = backEvidence.data
+            }
             if let customerReferenceId = backEvidence.customerReferenceId {
                 backDictionary["customerReferenceId"] = customerReferenceId
             }
@@ -649,6 +683,21 @@ public class MobileVerifyAutoAuthenticationRequest: NSObject {
                 verificationsDictionary[verification.stringValue] = true
             }
             configurationDictionary["verifications"] = verificationsDictionary
+        }
+
+        if verifications.contains(.injectionAttackDetectionAI) {
+            // `injectionAttackDetectionAIScope`: see Mitek Mobile Verify API docs, "Mobile Verify - Auto" request.
+            // Built from the evidence that carries encrypted payloads (`aiBasedRts`).
+            var aiScope: [String] = []
+            if selfieEvidenceSet, selfieEvidence.aiBasedRts != nil {
+                aiScope.append("selfie")
+            }
+            if (frontEvidenceSet && frontEvidence.aiBasedRts != nil) || (backEvidenceSet && backEvidence.aiBasedRts != nil) {
+                aiScope.append("document")
+            }
+            if !aiScope.isEmpty {
+                configurationDictionary["injectionAttackDetectionAIScope"] = aiScope
+            }
         }
         
         configurationDictionary["responseImages"] = responseImages.map { $0.stringValue }

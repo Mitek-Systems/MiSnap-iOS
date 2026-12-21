@@ -16,10 +16,15 @@ struct MiSnapSampleSwiftUIApp: App {
         WindowGroup {
             ZStack {
                 RootTabView()
-                    .overlay(alignment: .topLeading) {
-                        TargetBadge(label: "SwiftUI")
-                            .padding(.top, 16)
-                            .padding(.leading, 16)
+                    .overlay {
+                        GeometryReader { geo in
+                            TargetBadge(label: "SwiftUI")
+                                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomTrailing)
+                                .padding(.trailing, 40)
+                                .padding(.bottom, geo.safeAreaInsets.bottom + 24)
+                        }
+                        .allowsHitTesting(false)
+                        .ignoresSafeArea(.keyboard)
                     }
                 
                 if showLaunchScreen {
@@ -48,14 +53,11 @@ private struct TargetBadge: View {
             .font(.caption2.weight(.semibold))
             .padding(.horizontal, 8)
             .padding(.vertical, 4)
-            .background(
-                Capsule()
-                    .fill(Color.secondary.opacity(0.08))
-            )
+            .foregroundColor(.secondary)
+            .background(.background, in: Capsule())
             .overlay(
                 Capsule()
-                    .stroke(Color.secondary.opacity(0.25), lineWidth: 0.5)
+                    .stroke(Color.secondary.opacity(0.35), lineWidth: 0.5)
             )
-            .foregroundColor(.secondary)
     }
 }

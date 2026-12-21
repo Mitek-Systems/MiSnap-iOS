@@ -51,8 +51,8 @@ struct VoiceView: View {
             }
             .alert(item: $viewModel.alert) { $0.alert }
         }
-        // Restrict to portrait orientation
-        .onAppear { OrientationManager.shared.setOrientation(.portrait) }
+        // Portrait on iPhone, all orientations where there's room (iPad, iPhone Duo inner display)
+        .onAppear { OrientationManager.shared.setCaptureOrientation() }
     }
     
     // MARK: - Subviews

@@ -69,8 +69,14 @@ public class MitekPlatformTokenManager {
             if let error = error {
                 return completed(nil, .error(error.localizedDescription, -1))
             } else if let httpResponse = response as? HTTPURLResponse, httpResponse.statusCode >= 400 && httpResponse.statusCode < 600 {
-                print("[Token Manager] HTTP error: \(httpResponse.statusCode)")
-                return completed(nil, .error("Undocumented error with code \(httpResponse.statusCode)", httpResponse.statusCode))
+                var message = ""
+                if let data {
+                    message = String(data: data, encoding: .utf8) ?? ""
+                }
+                let error = MitekPlatformError.error(message, httpResponse.statusCode)
+                
+                print("[Token Manager] " + error.stringValue)
+                return completed(nil, error)
             }
             
             guard let data = data else {

@@ -48,11 +48,13 @@ __Note__, `On-Device Classification (ODC)` `beta` feature is only available on d
 
 __Note__, for `MiSnapNFC` functionality, supported devices are all iPhone 7 and newer that support iOS 13.0 and above.
 
+__Note__, `MiSnapDigitalIdentity` requires iOS 15.0 or newer.
+
 - - -
 
 # License Key
 
-All iOS SDKs (MiSnap, MiSnapFacialCapture, MiSnapNFC) require a license key.
+All iOS SDKs (MiSnap, MiSnapFacialCapture, MiSnapNFC, MiSnapVoiceCapture) require a license key. MiSnapDigitalIdentity doesn't require a license key.
 
 Supported formats:
 * Specific bundle id (e.g. `com.company.AppName`) will be valid for this specific application only
@@ -73,6 +75,7 @@ Refer to [Integration Guides](#integration-guides) for setting the license key i
 * [MiSnapNFC](Docs/Guides/MiSnapNFC/integration_guide.md)
 * [MiSnapFacialCapture](Docs/Guides/MiSnapFacialCapture/integration_guide.md)
 * [MiSnapVoiceCapture](Docs/Guides/MiSnapVoiceCapture/integration_guide.md)
+* [MiSnapDigitalIdentity](Docs/Guides/MiSnapDigitalIdentity/README.md)
 
 For integration examples, see [MiSnapSampleApp](Examples/Apps/MiSnapSampleApp).
 
@@ -92,6 +95,7 @@ Use [Swift 6.x migration guide](Docs/Guides/Common/migration_guide_swift_6.x.md)
 * [MiSnapNFC](Docs/Guides/MiSnapNFC/customization_guide.md)
 * [MiSnapFacialCapture](Docs/Guides/MiSnapFacialCapture/customization_guide.md)
 * [MiSnapVoiceCapture](Docs/Guides/MiSnapVoiceCapture/customization_guide.md)
+* [MiSnapDigitalIdentity](Docs/Guides/MiSnapDigitalIdentity/customization_guide.md)
 
 - - -
 
@@ -107,6 +111,8 @@ For afore-mentioned reasons it is Mitek's preferred way of building workflows.
 
 See [this guide](Docs/Guides/Common/workflow.md) for `MiSnapWorkflow` integration and customization details.
 
+__Note__, `MiSnapDigitalIdentity` isn't supported in `MiSnapWorkflow` yet.
+
 - - -
 
 # SDKs Sizes
@@ -115,17 +121,19 @@ See [this guide](Docs/Guides/Common/workflow.md) for `MiSnapWorkflow` integratio
 
 | Component                        | Compressed, MB | Uncompressed, MB |
 | :------------------------------- | :------------: | :--------------: |
-| MiSnap                           |  1.77          |  4.38            |
-| MiSnap + MiSnapUX                |  2.17          |  5.78            |
+| MiSnap                           |  1.67          |  3.88            |
+| MiSnap + MiSnapUX                |  2.07          |  5.28            |
 | NFC                              |  1.87          |  4.78            |
 | NFC + NFCUX                      |  2.47          |  6.18            |
-| FacialCapture                    |  0.23          |  0.70            |
-| FacialCapture + FacialCaptureUX  |  0.66          |  2.08            |
+| FacialCapture                    |  0.23          |  0.73            |
+| FacialCapture + FacialCaptureUX  |  0.67          |  2.08            |
 | VoiceCapture                     |  0.92          |  2.28            |
 | VoiceCapture + VoiceCaptureUX    |  1.37          |  3.58            |
-| All SDKs (MiSnap + MiSnapNFC + MiSnapFacialCapture + MiSnapVoiceCapture)                   |  4.37          |  10.98           |
-| All SDKs + UXs (MiSnapUX + MiSnapNFCUX + MiSnapFacialCaptureUX + MiSnapVoiceCaptureUX)              |  5.37          |  13.58           |
-| MiSnapIAD + IADCommon (optional)    |  0.68          |  1.98            |
+| DigitalIdentity                  |  0.23          |  0.66            |
+| DigitalIdentity + DigitalIdentityUX |  0.74       |  2.28            |
+| All SDKs (MiSnap + MiSnapNFC + MiSnapFacialCapture + MiSnapVoiceCapture)                   |  4.27          |  10.48           |
+| All SDKs + UXs (MiSnapUX + MiSnapNFCUX + MiSnapFacialCaptureUX + MiSnapVoiceCaptureUX)              |  5.27          |  13.18           |
+| MiSnapIAD + IADCommon (optional)    |  0.69          |  1.98            |
 </center>
 
 Sizes are taken from "App Thinning Size Report.txt" of an Xcode distribution package for the latest iOS version where `compressed` is your app download size increase, and `uncompressed` size is equivalent to the size increase of your app once installed on the device. 
@@ -142,6 +150,8 @@ Refer to "Create the App Size Report" section of [this article](https://develope
 
 | Device                           | Version      |
 | :-----                           | :-----:      |
+| iPhone 18 Duo                    | 27.2.1       |
+| iPhone 18 Pro Max                | 27.2.1       |
 | iPhone 18 Pro                    | 27.0.1       |
 | iPhone 17 Pro Max                | 27.0.1       |
 |                                  | 27.0         |
@@ -150,7 +160,8 @@ Refer to "Create the App Size Report" section of [this article](https://develope
 |                                  | 27.0.1       |
 |                                  | 26.6.2       |
 | iPhone 17 Air                    | 26.0         |
-| iPhone 17                        | 26.7.1       |
+| iPhone 17                        | 27.2.1       |
+|                                  | 26.7.1       |
 |                                  | 26.0         |
 | iPhone 17e                       | 26.4         |
 | iPhone 16 Pro Max                | 27.2         |
@@ -220,12 +231,14 @@ Refer to "Create the App Size Report" section of [this article](https://develope
 | iPhone 8                         | 16.7.16      |
 | iPhone 7                         | 15.7.3       |
 | iPhone 6s                        | 15.8.8       |
-| iPhone SE (3rd gen)              | 18.7.8       |
+| iPhone SE (3rd gen)              | 26.5.2       |
+|                                  | 18.7.8       |
 |                                  | 17.1.1       |
 | iPhone SE (2nd gen)              | 18.6.1       |
 | iPhone SE (1st gen)              | 15.8.5       |
 | iPad Air (4th gen)               | 27.0         |
 | iPad Air (11th gen)              | 18.5         |
+| iPad Pro (4th gen)               | 27.2.1       |
 | iPad Pro (2nd gen)               | 26.1         |
 | iPad (5th gen)                   | 16.7.16      |
 | iPad (7th gen)                   | 18.7.9       |
@@ -245,6 +258,8 @@ Refer to "Create the App Size Report" section of [this article](https://develope
     * On iPhone 7 and earlier, the hint messages take a few seconds to begin appearing. During this time the message label will be blank
 * MiSnapVoiceCapture
     * None
+* MiSnapDigitalIdentity
+    * None
 * MiSnapWorkflow:
     * An edge case where UI alignment is occasionally broken when transitioning from a Landscape-only to a Portrait-only view controller when a device is held at an approximately 45 degree angle due to a defect in iOS (pre-iOS 16 versions) where a method notifying that transition is happening isn't called in such cases
 
@@ -256,6 +271,7 @@ Refer to "Create the App Size Report" section of [this article](https://develope
 * [MiSnapNFC](Docs/Guides/MiSnapNFC/faq.md)
 * [MiSnapFacialCapture](Docs/Guides/MiSnapFacialCapture/faq.md)
 * [MiSnapVoiceCapture](Docs/Guides/MiSnapVoiceCapture/faq.md)
+* [MiSnapDigitalIdentity](Docs/Guides/MiSnapDigitalIdentity/faq.md)
 
 - - -
 
@@ -264,4 +280,5 @@ Refer to "Create the App Size Report" section of [this article](https://develope
 * [MiSnapNFC](Docs/Guides/MiSnapNFC/3rd_party_licensing_info.md)
 * MiSnapFacialCapture (no third-party dependencies)
 * MiSnapVoiceCapture (no third-party dependencies)
+* MiSnapDigitalIdentity (no third-party dependencies)
 

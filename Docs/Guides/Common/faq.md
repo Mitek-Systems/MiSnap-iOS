@@ -6,6 +6,16 @@ For 2 reasons:
 * Apple has set the minimum supported iOS to 12.0 in the latest Xcode 15.0. It is always advised by Apple and internally by our IT department to always use the latest version of any software. 
 * Per our internal reports there wasn't a single transaction submitted to MobileVerify from a device running iOS 11.x in over a year.
 
+## How does MiSnap behave on iPhone Duo?
+
+MiSnap supports both iPhone Duo displays with no extra setup: the camera preview, guides and controls follow the display and its orientation, and the selfie camera follows the display your app is on.
+
+How much of the inner display your app uses depends on the Xcode version **your app** is built with, not on the MiSnap SDK:
+* Built with Xcode 26 or earlier: iOS runs the app in compatibility mode, in a phone-sized window on the inner display. The whole app, MiSnap screens included, looks smaller there. This is expected and can't be changed from the SDK or with a setting.
+* Built with the latest Xcode (27.1 or later): the app uses the full inner display, and MiSnap screens fill it.
+
+To get the full-screen experience on iPhone Duo, build your app with the latest Xcode. For more information, see Apple's [Preparing your app for iPhone Duo](https://developer.apple.com/documentation/technologyoverviews/preparing-your-app-for-iphone-duo).
+
 ## Encountering a build error when upgrading from 5.0.0...5.3.4 version
 
 Starting from 5.4.0 `MiSnapLicenseManager`, `MiSnapMibiData` and `MiSnapDeviceKit` were moved into `MiSnapCore`. With this change there were a few very minor breaking changes requiring following updates:

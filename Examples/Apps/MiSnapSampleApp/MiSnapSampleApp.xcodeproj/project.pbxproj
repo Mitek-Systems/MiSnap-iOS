@@ -128,6 +128,7 @@
 		7DCD402A2F8D36B50037FF8E /* MiSnapVoiceCaptureCustomLocalizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 7DCD40272F8D36B50037FF8E /* MiSnapVoiceCaptureCustomLocalizable.strings */; };
 		8A1100112F600000A0A00011 /* RootTabBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1100012F600000A0A00001 /* RootTabBarController.swift */; };
 		8A1100122F600000A0A00012 /* UIViewController+Alert.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1100022F600000A0A00002 /* UIViewController+Alert.swift */; };
+		8A11001D2F600000A0A0001D /* UIViewController+Alert.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1100022F600000A0A00002 /* UIViewController+Alert.swift */; };
 		8A1100132F600000A0A00013 /* ResultViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1100032F600000A0A00003 /* ResultViewController.swift */; };
 		8A1100142F600000A0A00014 /* DocumentsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1100042F600000A0A00004 /* DocumentsViewController.swift */; };
 		8A1100152F600000A0A00015 /* PresetCardCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1100052F600000A0A00005 /* PresetCardCell.swift */; };
@@ -137,6 +138,23 @@
 		8A1100192F600000A0A00019 /* WorkflowViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1100092F600000A0A00009 /* WorkflowViewController.swift */; };
 		8A11001B2F600000A0A0001B /* NFCInputsHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A11001A2F600000A0A0001A /* NFCInputsHeaderView.swift */; };
 		BB1100022F700000B0B00002 /* FaceControlsHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB1100012F700000B0B00001 /* FaceControlsHeaderView.swift */; };
+		DIA000012F700000A0A00041 /* providers_valid.json in Resources */ = {isa = PBXBuildFile; fileRef = DIA000012F700000A0A00040 /* providers_valid.json */; };
+		DIA000012F700000A0A00042 /* providers_valid.json in Resources */ = {isa = PBXBuildFile; fileRef = DIA000012F700000A0A00040 /* providers_valid.json */; };
+		DIA000012F700000A0A00053 /* validVerificationSessionRedirectFlow.json in Resources */ = {isa = PBXBuildFile; fileRef = DIA000012F700000A0A00050 /* validVerificationSessionRedirectFlow.json */; };
+		DIA000012F700000A0A00054 /* validVerificationSessionRedirectFlow.json in Resources */ = {isa = PBXBuildFile; fileRef = DIA000012F700000A0A00050 /* validVerificationSessionRedirectFlow.json */; };
+		DIA000012F700000A0A00055 /* validVerificationSessionQrFlow.json in Resources */ = {isa = PBXBuildFile; fileRef = DIA000012F700000A0A00051 /* validVerificationSessionQrFlow.json */; };
+		DIA000012F700000A0A00056 /* validVerificationSessionQrFlow.json in Resources */ = {isa = PBXBuildFile; fileRef = DIA000012F700000A0A00051 /* validVerificationSessionQrFlow.json */; };
+		DIA000012F700000A0A00057 /* session_push.json in Resources */ = {isa = PBXBuildFile; fileRef = DIA000012F700000A0A00052 /* session_push.json */; };
+		DIA000012F700000A0A00058 /* session_push.json in Resources */ = {isa = PBXBuildFile; fileRef = DIA000012F700000A0A00052 /* session_push.json */; };
+		DIA000012F700000A0A00020 /* DigitalIdentityViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DIA000012F700000A0A00001 /* DigitalIdentityViewModel.swift */; };
+		DIA000012F700000A0A00111 /* DigitalIdentityBackend.swift in Sources */ = {isa = PBXBuildFile; fileRef = DIA000012F700000A0A00110 /* DigitalIdentityBackend.swift */; };
+		DIA000012F700000A0A00021 /* DigitalIdentityViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DIA000012F700000A0A00004 /* DigitalIdentityViewController.swift */; };
+		DIA000012F700000A0A00030 /* DigitalIdentityViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DIA000012F700000A0A00001 /* DigitalIdentityViewModel.swift */; };
+		DIA000012F700000A0A00112 /* DigitalIdentityBackend.swift in Sources */ = {isa = PBXBuildFile; fileRef = DIA000012F700000A0A00110 /* DigitalIdentityBackend.swift */; };
+		DIA000012F700000A0A00031 /* DigitalIdentityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DIA000012F700000A0A00002 /* DigitalIdentityView.swift */; };
+		DIA000012F700000A0A00032 /* MiSnapDigitalIdentityViewControllerRepresentable.swift in Sources */ = {isa = PBXBuildFile; fileRef = DIA000012F700000A0A00003 /* MiSnapDigitalIdentityViewControllerRepresentable.swift */; };
+		DIA000012F700000A0A00095 /* MiSnapDigitalIdentityLocalizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = DIA000012F700000A0A00091 /* MiSnapDigitalIdentityLocalizable.strings */; };
+		DIA000012F700000A0A00096 /* MiSnapDigitalIdentityLocalizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = DIA000012F700000A0A00091 /* MiSnapDigitalIdentityLocalizable.strings */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -250,6 +268,17 @@
 		8A1100092F600000A0A00009 /* WorkflowViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkflowViewController.swift; sourceTree = "<group>"; };
 		8A11001A2F600000A0A0001A /* NFCInputsHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NFCInputsHeaderView.swift; sourceTree = "<group>"; };
 		BB1100012F700000B0B00001 /* FaceControlsHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FaceControlsHeaderView.swift; sourceTree = "<group>"; };
+		DIA000012F700000A0A00001 /* DigitalIdentityViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DigitalIdentityViewModel.swift; sourceTree = "<group>"; };
+		DIA000012F700000A0A00110 /* DigitalIdentityBackend.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DigitalIdentityBackend.swift; sourceTree = "<group>"; };
+		DIA000012F700000A0A00002 /* DigitalIdentityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DigitalIdentityView.swift; sourceTree = "<group>"; };
+		DIA000012F700000A0A00003 /* MiSnapDigitalIdentityViewControllerRepresentable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiSnapDigitalIdentityViewControllerRepresentable.swift; sourceTree = "<group>"; };
+		DIA000012F700000A0A00004 /* DigitalIdentityViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DigitalIdentityViewController.swift; sourceTree = "<group>"; };
+		DIA000012F700000A0A00090 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/MiSnapDigitalIdentityLocalizable.strings; sourceTree = "<group>"; };
+		48DA619D721E73895413287B /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/MiSnapDigitalIdentityLocalizable.strings; sourceTree = "<group>"; };
+		DIA000012F700000A0A00040 /* providers_valid.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = providers_valid.json; sourceTree = "<group>"; };
+		DIA000012F700000A0A00050 /* validVerificationSessionRedirectFlow.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = validVerificationSessionRedirectFlow.json; path = ../../../../../../../MiSnapDigitalIdentity/MiSnapDigitalIdentityTests/verification_session_jsons/validVerificationSessionRedirectFlow.json; sourceTree = "<group>"; };
+		DIA000012F700000A0A00051 /* validVerificationSessionQrFlow.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = validVerificationSessionQrFlow.json; path = ../../../../../../../MiSnapDigitalIdentity/MiSnapDigitalIdentityTests/verification_session_jsons/validVerificationSessionQrFlow.json; sourceTree = "<group>"; };
+		DIA000012F700000A0A00052 /* session_push.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = session_push.json; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -368,6 +397,15 @@
 			path = ../../../../../../../../Assets/MiSnapVoiceCapture;
 			sourceTree = "<group>";
 		};
+		AA1200052F700000C0C00005 /* MiSnapVoiceCaptureCustom */ = {
+			isa = PBXGroup;
+			children = (
+				7DCD40272F8D36B50037FF8E /* MiSnapVoiceCaptureCustomLocalizable.strings */,
+			);
+			name = MiSnapVoiceCaptureCustom;
+			path = MiSnapVoiceCapture;
+			sourceTree = "<group>";
+		};
 		7D7519602EB8CF43002C05C2 /* Models */ = {
 			isa = PBXGroup;
 			children = (
@@ -468,6 +506,7 @@
 		7D75198E2EB8CF43002C05C2 /* Features */ = {
 			isa = PBXGroup;
 			children = (
+				DIA000012F700000A0A00010 /* DigitalIdentity */,
 				7D7519712EB8CF43002C05C2 /* Documents */,
 				7D7519772EB8CF43002C05C2 /* Face */,
 				7D75197D2EB8CF43002C05C2 /* NFC */,
@@ -727,13 +766,71 @@
 			path = Assets;
 			sourceTree = "<group>";
 		};
-		AA1200052F700000C0C00005 /* MiSnapVoiceCaptureCustom */ = {
+		DIA000012F700000A0A00010 /* DigitalIdentity */ = {
 			isa = PBXGroup;
 			children = (
-				7DCD40272F8D36B50037FF8E /* MiSnapVoiceCaptureCustomLocalizable.strings */,
+				DIA000012F700000A0A00001 /* DigitalIdentityViewModel.swift */,
+				DIA000012F700000A0A00110 /* DigitalIdentityBackend.swift */,
+				DIA000012F700000A0A00094 /* Shared */,
+				DIA000012F700000A0A00011 /* SwiftUI */,
+				DIA000012F700000A0A00012 /* UIKit */,
+				DIA000012F700000A0A00043 /* Fixtures */,
 			);
-			name = MiSnapVoiceCaptureCustom;
-			path = MiSnapVoiceCapture;
+			path = DigitalIdentity;
+			sourceTree = "<group>";
+		};
+		DIA000012F700000A0A00094 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				DIA000012F700000A0A00093 /* Assets */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		DIA000012F700000A0A00093 /* Assets */ = {
+			isa = PBXGroup;
+			children = (
+				DIA000012F700000A0A00092 /* MiSnapDigitalIdentity */,
+			);
+			path = Assets;
+			sourceTree = "<group>";
+		};
+		DIA000012F700000A0A00092 /* MiSnapDigitalIdentity */ = {
+			isa = PBXGroup;
+			children = (
+				DIA000012F700000A0A00091 /* MiSnapDigitalIdentityLocalizable.strings */,
+			);
+			name = MiSnapDigitalIdentity;
+			path = ../../../../../../../../Assets/MiSnapDigitalIdentity;
+			sourceTree = "<group>";
+		};
+
+		DIA000012F700000A0A00011 /* SwiftUI */ = {
+			isa = PBXGroup;
+			children = (
+				DIA000012F700000A0A00002 /* DigitalIdentityView.swift */,
+				DIA000012F700000A0A00003 /* MiSnapDigitalIdentityViewControllerRepresentable.swift */,
+			);
+			path = SwiftUI;
+			sourceTree = "<group>";
+		};
+		DIA000012F700000A0A00012 /* UIKit */ = {
+			isa = PBXGroup;
+			children = (
+				DIA000012F700000A0A00004 /* DigitalIdentityViewController.swift */,
+			);
+			path = UIKit;
+			sourceTree = "<group>";
+		};
+		DIA000012F700000A0A00043 /* Fixtures */ = {
+			isa = PBXGroup;
+			children = (
+				DIA000012F700000A0A00040 /* providers_valid.json */,
+				DIA000012F700000A0A00050 /* validVerificationSessionRedirectFlow.json */,
+				DIA000012F700000A0A00051 /* validVerificationSessionQrFlow.json */,
+				DIA000012F700000A0A00052 /* session_push.json */,
+			);
+			path = Fixtures;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -849,6 +946,10 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DIA000012F700000A0A00041 /* providers_valid.json in Resources */,
+				DIA000012F700000A0A00053 /* validVerificationSessionRedirectFlow.json in Resources */,
+				DIA000012F700000A0A00055 /* validVerificationSessionQrFlow.json in Resources */,
+				DIA000012F700000A0A00057 /* session_push.json in Resources */,
 				7D22B3C02F4CA8A7002F0BC7 /* Assets.xcassets in Resources */,
 				7D22B42A2F4DCC46002F0BC7 /* MiSnapVoiceCaptureLocalizable.strings in Resources */,
 				7DCD40292F8D36B50037FF8E /* MiSnapVoiceCaptureCustomLocalizable.strings in Resources */,
@@ -860,6 +961,7 @@
 				7D22B4292F4DCC3F002F0BC7 /* device.png in Resources */,
 				7D22B4322F4E2C05002F0BC7 /* LaunchScreen.storyboard in Resources */,
 				7D22B4242F4DCC2F002F0BC7 /* MiSnapLocalizable.strings in Resources */,
+				DIA000012F700000A0A00095 /* MiSnapDigitalIdentityLocalizable.strings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -867,8 +969,13 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DIA000012F700000A0A00042 /* providers_valid.json in Resources */,
+				DIA000012F700000A0A00054 /* validVerificationSessionRedirectFlow.json in Resources */,
+				DIA000012F700000A0A00056 /* validVerificationSessionQrFlow.json in Resources */,
+				DIA000012F700000A0A00058 /* session_push.json in Resources */,
 				7D7519942EB8CF43002C05C2 /* device.png in Resources */,
 				7D7519952EB8CF43002C05C2 /* MiSnapLocalizable.strings in Resources */,
+				DIA000012F700000A0A00096 /* MiSnapDigitalIdentityLocalizable.strings in Resources */,
 				7DCD402A2F8D36B50037FF8E /* MiSnapVoiceCaptureCustomLocalizable.strings in Resources */,
 				7D7519972EB8CF43002C05C2 /* MiSnapNFCLocalizable.strings in Resources */,
 				7D7519982EB8CF43002C05C2 /* MiSnapFacialCaptureLocalizable.strings in Resources */,
@@ -928,6 +1035,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DIA000012F700000A0A00020 /* DigitalIdentityViewModel.swift in Sources */,
+				DIA000012F700000A0A00111 /* DigitalIdentityBackend.swift in Sources */,
+				DIA000012F700000A0A00021 /* DigitalIdentityViewController.swift in Sources */,
 				7D22B40A2F4DBCA9002F0BC7 /* WorkflowViewModel.swift in Sources */,
 				7D22B40B2F4DBCA9002F0BC7 /* NFCViewModel.swift in Sources */,
 				7D22B41E2F4DBD1C002F0BC7 /* CustomTutorialHandler.swift in Sources */,
@@ -975,6 +1085,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8A11001D2F600000A0A0001D /* UIViewController+Alert.swift in Sources */,
+				DIA000012F700000A0A00030 /* DigitalIdentityViewModel.swift in Sources */,
+				DIA000012F700000A0A00112 /* DigitalIdentityBackend.swift in Sources */,
+				DIA000012F700000A0A00031 /* DigitalIdentityView.swift in Sources */,
+				DIA000012F700000A0A00032 /* MiSnapDigitalIdentityViewControllerRepresentable.swift in Sources */,
 				7D75199F2EB8CF43002C05C2 /* FaceCaptureResult.swift in Sources */,
 				7D7519A02EB8CF43002C05C2 /* AudioPlayer.swift in Sources */,
 				7D7519A12EB8CF43002C05C2 /* FaceView.swift in Sources */,
@@ -1071,6 +1186,15 @@
 				7DCD40282F8D36B50037FF8E /* en */,
 			);
 			name = MiSnapVoiceCaptureCustomLocalizable.strings;
+			sourceTree = "<group>";
+		};
+		DIA000012F700000A0A00091 /* MiSnapDigitalIdentityLocalizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				DIA000012F700000A0A00090 /* en */,
+				48DA619D721E73895413287B /* es */,
+			);
+			name = MiSnapDigitalIdentityLocalizable.strings;
 			sourceTree = "<group>";
 		};
 /* End PBXVariantGroup section */
@@ -1292,7 +1416,6 @@
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIRequiresFullScreen = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -1329,7 +1452,6 @@
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIRequiresFullScreen = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -1382,7 +1504,7 @@
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/Mitek-Systems/MiSnap-iOS.git";
 			requirement = {
-				branch = release/5.13.0;
+				branch = release/5.12.0;
 				kind = branch;
 			};
 		};

@@ -35,6 +35,7 @@ import UIKit
 ///     return OrientationManager.shared.currentOrientation
 /// }
 /// ```
+@MainActor
 final class OrientationManager {
     /// Shared singleton instance
     static let shared = OrientationManager()
@@ -45,9 +46,18 @@ final class OrientationManager {
     /// This value is read by AppDelegate to determine allowed orientations
     private(set) var currentOrientation: UIInterfaceOrientationMask = .all
     
+    /// Scene size-class observation while `setCaptureOrientation()` is in effect, and the scene it's registered on
+    private var sizeClassRegistration: Any?
+    private weak var observedScene: UIWindowScene?
+    
     /// Sets the supported orientation for the app
     /// - Parameter orientation: The desired interface orientation mask (e.g., .portrait, .landscape, .all)
     func setOrientation(_ orientation: UIInterfaceOrientationMask) {
+        stopFollowingSizeClasses()
+        apply(orientation)
+    }
+    
+    private func apply(_ orientation: UIInterfaceOrientationMask) {
         currentOrientation = orientation
         
         guard let windowScene = UIApplication.shared.connectedScenes.first as? UIWindowScene else { return }
@@ -75,6 +85,37 @@ final class OrientationManager {
     func setOrientation(iPhone: UIInterfaceOrientationMask, iPad: UIInterfaceOrientationMask) {
         let orientation = UIDevice.current.userInterfaceIdiom == .pad ? iPad : iPhone
         setOrientation(orientation)
+    }
+    
+    /// Sets the orientation for MiSnap capture screens and keeps it in sync: all orientations only where there's room
+    /// (iPad, iPhone Duo inner display), portrait elsewhere, as the SDK screens decide from size classes.
+    /// Follows the window scene, so a fold/unfold applies even while a capture screen covers the caller.
+    func setCaptureOrientation() {
+        stopFollowingSizeClasses()
+        guard #available(iOS 17.0, *) else {
+            // No size-class observation before iOS 17 (and no foldable iPhones): decide by device type
+            return apply(UIDevice.current.userInterfaceIdiom == .pad ? .all : .portrait)
+        }
+        guard let windowScene = UIApplication.shared.connectedScenes.first as? UIWindowScene else { return apply(.portrait) }
+        applyCaptureOrientation(for: windowScene.traitCollection)
+        observedScene = windowScene
+        sizeClassRegistration = windowScene.registerForTraitChanges([UITraitHorizontalSizeClass.self, UITraitVerticalSizeClass.self]) {
+            (scene: UIWindowScene, _: UITraitCollection) in
+            OrientationManager.shared.applyCaptureOrientation(for: scene.traitCollection)
+        }
+    }
+    
+    private func applyCaptureOrientation(for traits: UITraitCollection) {
+        apply(traits.horizontalSizeClass == .regular && traits.verticalSizeClass == .regular ? .all : .portrait)
+    }
+    
+    private func stopFollowingSizeClasses() {
+        guard let registration = sizeClassRegistration else { return }
+        sizeClassRegistration = nil
+        if #available(iOS 17.0, *), let registration = registration as? UITraitChangeRegistration {
+            observedScene?.unregisterForTraitChanges(registration)
+        }
+        observedScene = nil
     }
     
     /// Resets orientation to support all orientations (default state)

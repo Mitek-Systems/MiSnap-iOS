@@ -7,5 +7,4 @@ framework module MiSnapNFCUX {
 
 module MiSnapNFCUX.Swift {
   header "MiSnapNFCUX-Swift.h"
-  requires objc
 }

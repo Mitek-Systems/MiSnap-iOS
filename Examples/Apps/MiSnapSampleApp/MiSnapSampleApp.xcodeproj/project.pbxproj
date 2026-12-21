@@ -1510,7 +1510,7 @@
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/Mitek-Systems/MiSnap-iOS.git";
 			requirement = {
-				branch = release/5.12.0;
+				branch = unstable/do_not_use_this_branch;
 				kind = branch;
 			};
 		};

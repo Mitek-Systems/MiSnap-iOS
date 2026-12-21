@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Mitek-Systems/MiSnap-iOS.git",
       "state" : {
-        "branch" : "release/5.12.0",
-        "revision" : "3a3a1fa740239e5f8a68807bb404a4d90b25e386"
+        "branch" : "unstable/do_not_use_this_branch",
+        "revision" : "0f2b05bedce11a692123d78761d1e28958db08b1"
       }
     }
   ],

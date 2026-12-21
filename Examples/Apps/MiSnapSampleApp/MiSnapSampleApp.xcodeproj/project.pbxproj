@@ -7,6 +7,10 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		DIA0000F2F700000A0A01A01 /* MiSnapDigitalIdentity in Frameworks */ = {isa = PBXBuildFile; productRef = DIA0000F2F700000A0A01A02 /* MiSnapDigitalIdentity */; };
+		DIA0000F2F700000A0A01B01 /* MiSnapDigitalIdentityUX in Frameworks */ = {isa = PBXBuildFile; productRef = DIA0000F2F700000A0A01B02 /* MiSnapDigitalIdentityUX */; };
+		DIA0000F2F700000A0A02A01 /* MiSnapDigitalIdentity in Frameworks */ = {isa = PBXBuildFile; productRef = DIA0000F2F700000A0A02A02 /* MiSnapDigitalIdentity */; };
+		DIA0000F2F700000A0A02B01 /* MiSnapDigitalIdentityUX in Frameworks */ = {isa = PBXBuildFile; productRef = DIA0000F2F700000A0A02B02 /* MiSnapDigitalIdentityUX */; };
 		7D22B3C02F4CA8A7002F0BC7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7D22B3B72F4CA8A7002F0BC7 /* Assets.xcassets */; };
 		7D22B3C42F4CA8A7002F0BC7 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D22B3B62F4CA8A7002F0BC7 /* AppDelegate.swift */; };
 		7D22B3C52F4CA8A7002F0BC7 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D22B3BD2F4CA8A7002F0BC7 /* SceneDelegate.swift */; };
@@ -293,6 +297,8 @@
 				7D6049272F51EED400FDE41E /* MiSnapFacialCaptureUX in Frameworks */,
 				7D6049252F51EED400FDE41E /* MiSnapFacialCapture in Frameworks */,
 				7D6049332F51EED400FDE41E /* MiSnapVoiceCaptureUX in Frameworks */,
+				DIA0000F2F700000A0A01A01 /* MiSnapDigitalIdentity in Frameworks */,
+				DIA0000F2F700000A0A01B01 /* MiSnapDigitalIdentityUX in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -310,6 +316,8 @@
 				7D6049172F51EEC700FDE41E /* MiSnapFacialCaptureUX in Frameworks */,
 				7D6049152F51EEC700FDE41E /* MiSnapFacialCapture in Frameworks */,
 				7D6049372F51EF4100FDE41E /* MiSnapVoiceCaptureUX in Frameworks */,
+				DIA0000F2F700000A0A02A01 /* MiSnapDigitalIdentity in Frameworks */,
+				DIA0000F2F700000A0A02B01 /* MiSnapDigitalIdentityUX in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -857,6 +865,8 @@
 				7D60492E2F51EED400FDE41E /* MiSnapUX */,
 				7D6049302F51EED400FDE41E /* MiSnapVoiceCapture */,
 				7D6049322F51EED400FDE41E /* MiSnapVoiceCaptureUX */,
+				DIA0000F2F700000A0A01A02 /* MiSnapDigitalIdentity */,
+				DIA0000F2F700000A0A01B02 /* MiSnapDigitalIdentityUX */,
 			);
 			productName = MiSnapSampleAppUIKit;
 			productReference = 7D22B3A12F4CA833002F0BC7 /* MiSnapSampleAppUIKit.app */;
@@ -889,6 +899,8 @@
 				7D60491E2F51EEC700FDE41E /* MiSnapUX */,
 				7D6049342F51EF4100FDE41E /* MiSnapVoiceCapture */,
 				7D6049362F51EF4100FDE41E /* MiSnapVoiceCaptureUX */,
+				DIA0000F2F700000A0A02A02 /* MiSnapDigitalIdentity */,
+				DIA0000F2F700000A0A02B02 /* MiSnapDigitalIdentityUX */,
 			);
 			productName = MiSnapSampleAppSwiftUI;
 			productReference = 7D4CDF362EA6421C00CBBB24 /* MiSnapSampleAppSwiftUI.app */;
@@ -1498,7 +1510,7 @@
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/Mitek-Systems/MiSnap-iOS.git";
 			requirement = {
-				branch = unstable/do_not_use_this_branch;
+				branch = release/5.12.0;
 				kind = branch;
 			};
 		};
@@ -1604,6 +1616,26 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 7D60490F2F51EEC700FDE41E /* XCRemoteSwiftPackageReference "MiSnap-iOS" */;
 			productName = MiSnapVoiceCaptureUX;
+		};
+		DIA0000F2F700000A0A01A02 /* MiSnapDigitalIdentity */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7D60490F2F51EEC700FDE41E /* XCRemoteSwiftPackageReference "MiSnap-iOS" */;
+			productName = MiSnapDigitalIdentity;
+		};
+		DIA0000F2F700000A0A01B02 /* MiSnapDigitalIdentityUX */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7D60490F2F51EEC700FDE41E /* XCRemoteSwiftPackageReference "MiSnap-iOS" */;
+			productName = MiSnapDigitalIdentityUX;
+		};
+		DIA0000F2F700000A0A02A02 /* MiSnapDigitalIdentity */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7D60490F2F51EEC700FDE41E /* XCRemoteSwiftPackageReference "MiSnap-iOS" */;
+			productName = MiSnapDigitalIdentity;
+		};
+		DIA0000F2F700000A0A02B02 /* MiSnapDigitalIdentityUX */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7D60490F2F51EEC700FDE41E /* XCRemoteSwiftPackageReference "MiSnap-iOS" */;
+			productName = MiSnapDigitalIdentityUX;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

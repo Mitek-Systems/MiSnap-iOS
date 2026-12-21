@@ -18,11 +18,11 @@
 		</data>
 		<key>ios-arm64/MiSnapCore.framework/MiSnapCore</key>
 		<data>
-		baFYMV4Jm4ZaTIdico0yGnc3DUY=
+		l2usjfNQzjQvW/QitT3m0dmWL/A=
 		</data>
 		<key>ios-arm64/MiSnapCore.framework/Modules/MiSnapCore.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		RVsuUszrHvCIfqCKYaCWBWf6Wb4=
+		cTBXoKMVYwwx5xdxhCrMxlVbQ7w=
 		</data>
 		<key>ios-arm64/MiSnapCore.framework/Modules/MiSnapCore.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>ios-arm64/MiSnapCore.framework/_CodeSignature/CodeResources</key>
 		<data>
-		3GsCiQ7aWvQa3k/illWRAbcrtZQ=
+		f8fsMQZWuRd+HhV6bt6MwiQSZ8M=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapCore.framework/Headers/MiSnapCore-Swift.h</key>
 		<data>
@@ -62,11 +62,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapCore.framework/MiSnapCore</key>
 		<data>
-		/Qs6Ar5Mr9t759yWeNtIsjTAFQs=
+		GZ+7EllHQUoogE4aVqH8Da9wrig=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapCore.framework/Modules/MiSnapCore.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		RVsuUszrHvCIfqCKYaCWBWf6Wb4=
+		cTBXoKMVYwwx5xdxhCrMxlVbQ7w=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapCore.framework/Modules/MiSnapCore.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -82,7 +82,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapCore.framework/Modules/MiSnapCore.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		RVsuUszrHvCIfqCKYaCWBWf6Wb4=
+		cTBXoKMVYwwx5xdxhCrMxlVbQ7w=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapCore.framework/Modules/MiSnapCore.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -106,7 +106,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapCore.framework/_CodeSignature/CodeResources</key>
 		<data>
-		Jqc+2JhU6km49QHPYOpYxaX5Oo0=
+		Cvd5IcmB13q2RDikQt1L7kPMVfw=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -136,14 +136,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			7D0SdjOvtK6E1YXSZrgVpaFwAcLPLVHeXWK8JH4J7+o=
+			24iAWps9ZsUQJ59nc7/IM+jBe/wL+XkWf73na8YO3Jw=
 			</data>
 		</dict>
 		<key>ios-arm64/MiSnapCore.framework/Modules/MiSnapCore.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			smsEvZ+HLPgUVE5D87sCzE5hGjvzmVa/5LseqTKPUBI=
+			pn5bM/reygzucl0bbuTt9KLmGulBuqAEsd6rBSigIyU=
 			</data>
 		</dict>
 		<key>ios-arm64/MiSnapCore.framework/Modules/MiSnapCore.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -185,7 +185,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			35qK8gMuJm9/iVkJh/4OuBdai9Dox1OQ4Fg9cd0c3ks=
+			BzEopwGVrDaniATL79Jy3yCRoB4WCvk1w6pxAUR7syo=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MiSnapCore.framework/Headers/MiSnapCore-Swift.h</key>
@@ -213,14 +213,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZQ8IRtvn+fwWUBBmCGeVm6Pwwe9T31W3+bx5u8y9cbU=
+			KXw6mI9TWWdtg/p0TXyWHbuzy9A2dviWt3MSGZ00RI0=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MiSnapCore.framework/Modules/MiSnapCore.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			smsEvZ+HLPgUVE5D87sCzE5hGjvzmVa/5LseqTKPUBI=
+			pn5bM/reygzucl0bbuTt9KLmGulBuqAEsd6rBSigIyU=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MiSnapCore.framework/Modules/MiSnapCore.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -248,7 +248,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			smsEvZ+HLPgUVE5D87sCzE5hGjvzmVa/5LseqTKPUBI=
+			pn5bM/reygzucl0bbuTt9KLmGulBuqAEsd6rBSigIyU=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MiSnapCore.framework/Modules/MiSnapCore.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -290,7 +290,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			aDiCPWliV2myx8H4VEDG3rAri0OJ0UVldsiFfcIZp/Y=
+			3OPMFeqYeSlC51lvhnNdFK9NcoPOlEfRAOM8h7kE0Ic=
 			</data>
 		</dict>
 	</dict>

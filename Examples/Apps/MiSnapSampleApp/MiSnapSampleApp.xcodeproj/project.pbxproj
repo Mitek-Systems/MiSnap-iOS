@@ -142,8 +142,6 @@
 		DIA000012F700000A0A00042 /* providers_valid.json in Resources */ = {isa = PBXBuildFile; fileRef = DIA000012F700000A0A00040 /* providers_valid.json */; };
 		DIA000012F700000A0A00053 /* validVerificationSessionRedirectFlow.json in Resources */ = {isa = PBXBuildFile; fileRef = DIA000012F700000A0A00050 /* validVerificationSessionRedirectFlow.json */; };
 		DIA000012F700000A0A00054 /* validVerificationSessionRedirectFlow.json in Resources */ = {isa = PBXBuildFile; fileRef = DIA000012F700000A0A00050 /* validVerificationSessionRedirectFlow.json */; };
-		DIA000012F700000A0A00055 /* validVerificationSessionQrFlow.json in Resources */ = {isa = PBXBuildFile; fileRef = DIA000012F700000A0A00051 /* validVerificationSessionQrFlow.json */; };
-		DIA000012F700000A0A00056 /* validVerificationSessionQrFlow.json in Resources */ = {isa = PBXBuildFile; fileRef = DIA000012F700000A0A00051 /* validVerificationSessionQrFlow.json */; };
 		DIA000012F700000A0A00057 /* session_push.json in Resources */ = {isa = PBXBuildFile; fileRef = DIA000012F700000A0A00052 /* session_push.json */; };
 		DIA000012F700000A0A00058 /* session_push.json in Resources */ = {isa = PBXBuildFile; fileRef = DIA000012F700000A0A00052 /* session_push.json */; };
 		DIA000012F700000A0A00020 /* DigitalIdentityViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DIA000012F700000A0A00001 /* DigitalIdentityViewModel.swift */; };
@@ -276,8 +274,7 @@
 		DIA000012F700000A0A00090 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/MiSnapDigitalIdentityLocalizable.strings; sourceTree = "<group>"; };
 		48DA619D721E73895413287B /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/MiSnapDigitalIdentityLocalizable.strings; sourceTree = "<group>"; };
 		DIA000012F700000A0A00040 /* providers_valid.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = providers_valid.json; sourceTree = "<group>"; };
-		DIA000012F700000A0A00050 /* validVerificationSessionRedirectFlow.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = validVerificationSessionRedirectFlow.json; path = ../../../../../../../MiSnapDigitalIdentity/MiSnapDigitalIdentityTests/verification_session_jsons/validVerificationSessionRedirectFlow.json; sourceTree = "<group>"; };
-		DIA000012F700000A0A00051 /* validVerificationSessionQrFlow.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = validVerificationSessionQrFlow.json; path = ../../../../../../../MiSnapDigitalIdentity/MiSnapDigitalIdentityTests/verification_session_jsons/validVerificationSessionQrFlow.json; sourceTree = "<group>"; };
+		DIA000012F700000A0A00050 /* validVerificationSessionRedirectFlow.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = validVerificationSessionRedirectFlow.json; sourceTree = "<group>"; };
 		DIA000012F700000A0A00052 /* session_push.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = session_push.json; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -827,7 +824,6 @@
 			children = (
 				DIA000012F700000A0A00040 /* providers_valid.json */,
 				DIA000012F700000A0A00050 /* validVerificationSessionRedirectFlow.json */,
-				DIA000012F700000A0A00051 /* validVerificationSessionQrFlow.json */,
 				DIA000012F700000A0A00052 /* session_push.json */,
 			);
 			path = Fixtures;
@@ -948,7 +944,6 @@
 			files = (
 				DIA000012F700000A0A00041 /* providers_valid.json in Resources */,
 				DIA000012F700000A0A00053 /* validVerificationSessionRedirectFlow.json in Resources */,
-				DIA000012F700000A0A00055 /* validVerificationSessionQrFlow.json in Resources */,
 				DIA000012F700000A0A00057 /* session_push.json in Resources */,
 				7D22B3C02F4CA8A7002F0BC7 /* Assets.xcassets in Resources */,
 				7D22B42A2F4DCC46002F0BC7 /* MiSnapVoiceCaptureLocalizable.strings in Resources */,
@@ -971,7 +966,6 @@
 			files = (
 				DIA000012F700000A0A00042 /* providers_valid.json in Resources */,
 				DIA000012F700000A0A00054 /* validVerificationSessionRedirectFlow.json in Resources */,
-				DIA000012F700000A0A00056 /* validVerificationSessionQrFlow.json in Resources */,
 				DIA000012F700000A0A00058 /* session_push.json in Resources */,
 				7D7519942EB8CF43002C05C2 /* device.png in Resources */,
 				7D7519952EB8CF43002C05C2 /* MiSnapLocalizable.strings in Resources */,
@@ -1504,7 +1498,7 @@
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/Mitek-Systems/MiSnap-iOS.git";
 			requirement = {
-				branch = unstable/do_not_use_this_branch;
+				branch = release/5.12.0;
 				kind = branch;
 			};
 		};

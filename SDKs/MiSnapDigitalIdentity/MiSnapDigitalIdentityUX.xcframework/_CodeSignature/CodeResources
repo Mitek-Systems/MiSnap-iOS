@@ -14,11 +14,11 @@
 		</data>
 		<key>ios-arm64/MiSnapDigitalIdentityUX.framework/MiSnapDigitalIdentityUX</key>
 		<data>
-		CcUq1rugc/LCXeuufInaw7UpLhg=
+		HGNC24S97HWhyODe0NYDdqoCV0s=
 		</data>
 		<key>ios-arm64/MiSnapDigitalIdentityUX.framework/Modules/MiSnapDigitalIdentityUX.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		VgtN2PEAkjC06GuE0hBcDTSvia8=
+		Pf6ZUIIBh1xllWdKMafYdQ4Exzo=
 		</data>
 		<key>ios-arm64/MiSnapDigitalIdentityUX.framework/Modules/MiSnapDigitalIdentityUX.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -50,11 +50,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapDigitalIdentityUX.framework/MiSnapDigitalIdentityUX</key>
 		<data>
-		AJxxJSXaB8Swc4xXjlANNyyAHLY=
+		legGHM848qZa5fvuM6l1fc50T+8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapDigitalIdentityUX.framework/Modules/MiSnapDigitalIdentityUX.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		VgtN2PEAkjC06GuE0hBcDTSvia8=
+		Pf6ZUIIBh1xllWdKMafYdQ4Exzo=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapDigitalIdentityUX.framework/Modules/MiSnapDigitalIdentityUX.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -70,7 +70,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapDigitalIdentityUX.framework/Modules/MiSnapDigitalIdentityUX.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		VgtN2PEAkjC06GuE0hBcDTSvia8=
+		Pf6ZUIIBh1xllWdKMafYdQ4Exzo=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapDigitalIdentityUX.framework/Modules/MiSnapDigitalIdentityUX.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -94,7 +94,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapDigitalIdentityUX.framework/_CodeSignature/CodeResources</key>
 		<data>
-		5wfjca4iSvAVAZfB6Ne/PWltWwo=
+		hoXw29YNMhUpNzpKnrZu7qmLa80=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -117,14 +117,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			mb8MDN6XmIr+ss6yJqh8ow20O2vXheCax8OLFF/Nrck=
+			mDgSG6N76ADO+9IXFnhjfXb7H3AhyfaMUByB7AJsQog=
 			</data>
 		</dict>
 		<key>ios-arm64/MiSnapDigitalIdentityUX.framework/Modules/MiSnapDigitalIdentityUX.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7h7BbYuusohDnuQRm59nShdkc41pBcvNO0k/jGTRaJY=
+			wFEQz1TD8MoyYASZYJaCUg5peA9+I87yVCsN3dbYDgk=
 			</data>
 		</dict>
 		<key>ios-arm64/MiSnapDigitalIdentityUX.framework/Modules/MiSnapDigitalIdentityUX.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -180,14 +180,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			/N9PRr9hyujEomFoQWalD+1OBpw/bSnHlHramcN6Dc4=
+			C8GobHEJmrJU9ZT8HB2T4WvZfUSkxI1Jmt2bx8YV5SA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MiSnapDigitalIdentityUX.framework/Modules/MiSnapDigitalIdentityUX.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7h7BbYuusohDnuQRm59nShdkc41pBcvNO0k/jGTRaJY=
+			wFEQz1TD8MoyYASZYJaCUg5peA9+I87yVCsN3dbYDgk=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MiSnapDigitalIdentityUX.framework/Modules/MiSnapDigitalIdentityUX.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -215,7 +215,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			7h7BbYuusohDnuQRm59nShdkc41pBcvNO0k/jGTRaJY=
+			wFEQz1TD8MoyYASZYJaCUg5peA9+I87yVCsN3dbYDgk=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MiSnapDigitalIdentityUX.framework/Modules/MiSnapDigitalIdentityUX.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -257,7 +257,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Dq7gnVdBNvHm79dtQJPHFUxWICpVB+31rxdfYRQwzUM=
+			nmTbs5SJ4XgDHFrkeM65utMFfWDpsSwL5hrQAQqjH6k=
 			</data>
 		</dict>
 	</dict>

@@ -1,0 +1,874 @@
+{
+  "providers": [
+    {
+      "id": "aa-02-required-field-types",
+      "groupId": "aa-02-required-field-types",
+      "name": "AA 02 Required: field types",
+      "countries": [
+        "gb",
+        "nl",
+        "de"
+      ],
+      "flowTypes": [
+        "push"
+      ],
+      "verificationModel": "disclosure",
+      "misnapPlatforms": [
+        "ios"
+      ],
+      "availableClaims": [
+        {
+          "key": "id",
+          "name": "Id"
+        },
+        {
+          "key": "name",
+          "name": "Name"
+        }
+      ],
+      "userDataRequirements": {
+        "fields": [
+          {
+            "key": "nationalId",
+            "name": "National ID number",
+            "dataType": "string",
+            "description": "9 digits.",
+            "pattern": "^[0-9]{9}$"
+          },
+          {
+            "key": "email",
+            "name": "Email address",
+            "dataType": "string",
+            "description": "We will send a confirmation link."
+          },
+          {
+            "key": "mobilePhone",
+            "name": "Mobile phone",
+            "dataType": "string",
+            "description": "International format, e.g. +31612345678.",
+            "pattern": "^\\+[0-9]{8,15}$"
+          },
+          {
+            "key": "country",
+            "name": "Country of residence",
+            "dataType": "string",
+            "allowedValues": [
+              {
+                "value": "NL",
+                "label": "Netherlands"
+              },
+              {
+                "value": "DE",
+                "label": "Germany"
+              },
+              {
+                "value": "FR",
+                "label": "France"
+              },
+              {
+                "value": "BE",
+                "label": "Belgium"
+              }
+            ]
+          }
+        ],
+        "required": [
+          "nationalId",
+          "email",
+          "mobilePhone",
+          "country"
+        ]
+      }
+    },
+    {
+      "id": "aa-05-required-oneof",
+      "groupId": "aa-05-required-oneof",
+      "name": "AA 05 Required + one of",
+      "countries": [
+        "gb",
+        "nl",
+        "de"
+      ],
+      "flowTypes": [
+        "push"
+      ],
+      "verificationModel": "disclosure",
+      "misnapPlatforms": [
+        "ios"
+      ],
+      "availableClaims": [
+        {
+          "key": "id",
+          "name": "Id"
+        },
+        {
+          "key": "name",
+          "name": "Name"
+        }
+      ],
+      "userDataRequirements": {
+        "fields": [
+          {
+            "key": "email",
+            "name": "Email address",
+            "dataType": "string",
+            "description": "We will send a confirmation link."
+          },
+          {
+            "key": "mobilePhone",
+            "name": "Mobile phone",
+            "dataType": "string",
+            "description": "International format, e.g. +31612345678.",
+            "pattern": "^\\+[0-9]{8,15}$"
+          },
+          {
+            "key": "nationalId",
+            "name": "National ID number",
+            "dataType": "string",
+            "description": "9 digits.",
+            "pattern": "^[0-9]{9}$"
+          }
+        ],
+        "required": [
+          "email"
+        ],
+        "oneOf": [
+          {
+            "required": [
+              "mobilePhone"
+            ]
+          },
+          {
+            "required": [
+              "nationalId"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "aa-06-dependent-chain-optional",
+      "groupId": "aa-06-dependent-chain-optional",
+      "name": "AA 06 Dependent chain (required)",
+      "countries": [
+        "gb",
+        "nl",
+        "de"
+      ],
+      "flowTypes": [
+        "push"
+      ],
+      "verificationModel": "disclosure",
+      "misnapPlatforms": [
+        "ios"
+      ],
+      "availableClaims": [
+        {
+          "key": "id",
+          "name": "Id"
+        },
+        {
+          "key": "name",
+          "name": "Name"
+        }
+      ],
+      "userDataRequirements": {
+        "fields": [
+          {
+            "key": "email",
+            "name": "Email address",
+            "dataType": "string",
+            "description": "We will send a confirmation link."
+          },
+          {
+            "key": "country",
+            "name": "Country of residence",
+            "dataType": "string",
+            "allowedValues": [
+              {
+                "value": "NL",
+                "label": "Netherlands"
+              },
+              {
+                "value": "DE",
+                "label": "Germany"
+              },
+              {
+                "value": "FR",
+                "label": "France"
+              },
+              {
+                "value": "BE",
+                "label": "Belgium"
+              }
+            ]
+          },
+          {
+            "key": "subdivision",
+            "name": "Region",
+            "dataType": "string"
+          },
+          {
+            "key": "postalCode",
+            "name": "Postal code",
+            "dataType": "string",
+            "pattern": "^[A-Za-z0-9 -]{3,10}$"
+          }
+        ],
+        "required": [
+          "email",
+          "country"
+        ],
+        "dependentRequired": {
+          "country": [
+            "subdivision"
+          ],
+          "subdivision": [
+            "postalCode"
+          ]
+        }
+      }
+    },
+    {
+      "id": "aa-08-required-anyof",
+      "groupId": "aa-08-required-anyof",
+      "name": "AA 08 Required + any of",
+      "countries": ["gb", "nl", "de"],
+      "flowTypes": ["push"],
+      "verificationModel": "disclosure",
+      "misnapPlatforms": ["ios"],
+      "availableClaims": [
+        { "key": "id", "name": "Id" },
+        { "key": "name", "name": "Name" }
+      ],
+      "userDataRequirements": {
+        "fields": [
+          { "key": "email", "name": "Email address", "dataType": "string", "description": "We will send a confirmation link.", "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$" },
+          { "key": "phone", "name": "Mobile phone", "dataType": "string", "description": "International format, e.g. +31612345678.", "pattern": "^\\+[0-9]{8,15}$" },
+          { "key": "nationalId", "name": "National ID number", "dataType": "string", "description": "9 digits.", "pattern": "^[0-9]{9}$" }
+        ],
+        "required": ["email"],
+        "anyOf": [
+          { "required": ["phone"] },
+          { "required": ["nationalId"] }
+        ]
+      }
+    },
+    {
+      "id": "aa-09-everything-combined",
+      "groupId": "aa-09-everything-combined",
+      "name": "AA 09 Everything combined",
+      "countries": ["gb", "nl", "de"],
+      "flowTypes": ["push"],
+      "verificationModel": "disclosure",
+      "misnapPlatforms": ["ios"],
+      "availableClaims": [
+        { "key": "id", "name": "Id" },
+        { "key": "name", "name": "Name" }
+      ],
+      "userDataRequirements": {
+        "fields": [
+          { "key": "email", "name": "Email address", "dataType": "string", "description": "We will send a confirmation link.", "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$" },
+          { "key": "passportNumber", "name": "Passport number", "dataType": "string", "description": "8 or 9 uppercase letters or digits.", "pattern": "^[A-Z0-9]{8,9}$" },
+          { "key": "drivingLicense", "name": "Driving licence number", "dataType": "string", "description": "6 to 12 uppercase letters or digits.", "pattern": "^[A-Z0-9]{6,12}$" },
+          { "key": "phone", "name": "Mobile phone", "dataType": "string", "description": "International format, e.g. +31612345678.", "pattern": "^\\+[0-9]{8,15}$" },
+          { "key": "nationalId", "name": "National ID number", "dataType": "string", "description": "9 digits.", "pattern": "^[0-9]{9}$" }
+        ],
+        "required": ["email"],
+        "oneOf": [
+          { "required": ["passportNumber"] },
+          { "required": ["drivingLicense"] }
+        ],
+        "anyOf": [
+          { "required": ["phone"] },
+          { "required": ["nationalId"] }
+        ]
+      }
+    },
+    {
+      "id": "sample-email",
+      "groupId": "sample-email",
+      "name": "Sample Email Verify",
+      "countries": [
+        "us"
+      ],
+      "flowTypes": [
+        "redirect"
+      ],
+      "verificationModel": "disclosure",
+      "misnapPlatforms": [
+        "ios",
+        "android",
+        "web"
+      ],
+      "availableClaims": [
+        {
+          "key": "email",
+          "name": "Email"
+        }
+      ],
+      "userDataRequirements": {
+        "fields": [
+          {
+            "key": "email",
+            "name": "Email",
+            "description": "Use the email address registered with the provider.",
+            "dataType": "string",
+            "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+          }
+        ],
+        "required": [
+          "email"
+        ]
+      }
+    },
+    {
+      "id": "sk-mobile-id",
+      "name": "Mobile-ID",
+      "groupId": "sk-mobile-id",
+      "countries": [
+        "ee",
+        "lt"
+      ],
+      "flowTypes": [
+        "push"
+      ],
+      "loa": [
+        "High"
+      ],
+      "verificationModel": "disclosure",
+      "misnapPlatforms": [
+        "ios",
+        "android",
+        "web"
+      ],
+      "availableClaims": [
+        {
+          "key": "name",
+          "name": "Name"
+        },
+        {
+          "key": "given_name",
+          "name": "Given Name"
+        },
+        {
+          "key": "family_name",
+          "name": "Family Name"
+        },
+        {
+          "key": "birthdate",
+          "name": "Birthdate",
+          "description": "Date of birth (YYYY-MM-DD)."
+        },
+        {
+          "key": "nationality",
+          "name": "Nationality",
+          "description": "ISO 3166-1 alpha-2 country code."
+        },
+        {
+          "key": "personal_code",
+          "name": "Personal Code"
+        },
+        {
+          "key": "source_id",
+          "name": "Source ID",
+          "description": "Stable identifier for the same person on this connection."
+        }
+      ],
+      "userDataRequirements": {
+        "fields": [
+          {
+            "key": "nationalIdentityNumber",
+            "name": "National Identity Number",
+            "description": "Your 11-digit national identity number.",
+            "dataType": "String",
+            "pattern": "^\\d{11}$"
+          },
+          {
+            "key": "phoneNumber",
+            "name": "Phone Number",
+            "description": "Your Mobile-ID phone number, including the country code.",
+            "dataType": "String",
+            "pattern": "^\\+\\d{7,15}$"
+          }
+        ],
+        "required": [
+          "phoneNumber",
+          "nationalIdentityNumber"
+        ]
+      }
+    },
+    {
+      "id": "evrotrust-identity-attestation",
+      "name": "Evrotrust",
+      "groupId": "evrotrust",
+      "countries": [
+        "al",
+        "ad",
+        "am",
+        "au",
+        "at",
+        "az",
+        "by",
+        "be",
+        "ba",
+        "bg",
+        "ca",
+        "cn",
+        "hr",
+        "cu",
+        "cy",
+        "cz",
+        "dk",
+        "ee",
+        "eg",
+        "fi",
+        "fr",
+        "ge",
+        "de",
+        "gr",
+        "hu",
+        "is",
+        "ie",
+        "it",
+        "il",
+        "kz",
+        "ke",
+        "xk",
+        "kg",
+        "lv",
+        "li",
+        "lt",
+        "lu",
+        "mt",
+        "md",
+        "mc",
+        "me",
+        "nl",
+        "nz",
+        "mk",
+        "no",
+        "pl",
+        "pt",
+        "ro",
+        "ru",
+        "sm",
+        "rs",
+        "sk",
+        "si",
+        "es",
+        "se",
+        "ch",
+        "tr",
+        "ua",
+        "gb",
+        "us",
+        "uz",
+        "va"
+      ],
+      "flowTypes": [
+        "push"
+      ],
+      "loa": [
+        "Substantial",
+        "High"
+      ],
+      "verificationModel": "disclosure",
+      "misnapPlatforms": [
+        "ios",
+        "android",
+        "web"
+      ],
+      "availableClaims": [
+        {
+          "key": "address",
+          "name": "Address"
+        },
+        {
+          "key": "birthdate",
+          "name": "Birthdate",
+          "description": "Date of birth (YYYY-MM-DD)."
+        },
+        {
+          "key": "email",
+          "name": "Email"
+        },
+        {
+          "key": "family_name",
+          "name": "Family Name"
+        },
+        {
+          "key": "gender",
+          "name": "Gender"
+        },
+        {
+          "key": "given_name",
+          "name": "Given Name"
+        },
+        {
+          "key": "name",
+          "name": "Name"
+        },
+        {
+          "key": "middle_name",
+          "name": "Middle Name"
+        },
+        {
+          "key": "nationality",
+          "name": "Nationality",
+          "description": "ISO 3166-1 alpha-2 country code."
+        },
+        {
+          "key": "phone_number",
+          "name": "Phone Number",
+          "description": "Phone number in E.164 format."
+        },
+        {
+          "key": "picture",
+          "name": "Picture",
+          "description": "Base64-encoded portrait image."
+        },
+        {
+          "key": "nationalityCountryCode",
+          "name": "Nationality Country Code"
+        },
+        {
+          "key": "document_type",
+          "name": "Document Type"
+        },
+        {
+          "key": "document_number",
+          "name": "Document Number"
+        },
+        {
+          "key": "place_of_birth",
+          "name": "Place Of Birth"
+        },
+        {
+          "key": "document_issuer_name",
+          "name": "Document Issuer Name"
+        },
+        {
+          "key": "document_valid_date",
+          "name": "Document Valid Date"
+        },
+        {
+          "key": "document_issue_date",
+          "name": "Document Issue Date"
+        },
+        {
+          "key": "doc_type",
+          "name": "Doc Type"
+        },
+        {
+          "key": "identification_reason",
+          "name": "Identification Reason"
+        },
+        {
+          "key": "documentIssuerName",
+          "name": "Document Issuer Name"
+        },
+        {
+          "key": "documentValidDate",
+          "name": "Document Valid Date"
+        },
+        {
+          "key": "documentIssueDate",
+          "name": "Document Issue Date"
+        },
+        {
+          "key": "docType",
+          "name": "Doc Type"
+        },
+        {
+          "key": "identificationReason",
+          "name": "Identification Reason"
+        },
+        {
+          "key": "identificationNumber",
+          "name": "Identification Number"
+        },
+        {
+          "key": "documentCountry",
+          "name": "Document Country"
+        },
+        {
+          "key": "documentCountryCode",
+          "name": "Document Country Code"
+        },
+        {
+          "key": "source_id",
+          "name": "Source ID",
+          "description": "Stable identifier for the same person on this connection."
+        }
+      ],
+      "userDataRequirements": {
+        "fields": [
+          {
+            "key": "country",
+            "name": "Country",
+            "description": "The two-letter country code that issued your identification number, such as BG.",
+            "dataType": "String"
+          },
+          {
+            "key": "email",
+            "name": "Email",
+            "description": "The email address registered with your Evrotrust account.",
+            "dataType": "String",
+            "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+          },
+          {
+            "key": "identificationNumber",
+            "name": "Identification Number",
+            "description": "Your national identification number. Provide the issuing country with it.",
+            "dataType": "String"
+          },
+          {
+            "key": "phone",
+            "name": "Phone",
+            "description": "The phone number registered with your Evrotrust account, including the country code.",
+            "dataType": "String",
+            "pattern": "^\\+?[\\d\\s\\-()]+$"
+          }
+        ],
+        "oneOf": [
+          {
+            "required": [
+              "identificationNumber",
+              "country"
+            ]
+          },
+          {
+            "required": [
+              "email"
+            ]
+          },
+          {
+            "required": [
+              "phone"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "freja-plus",
+      "name": "Freja",
+      "groupId": "freja-plus",
+      "countries": [
+        "se"
+      ],
+      "flowTypes": [
+        "qr"
+      ],
+      "loa": [
+        "Substantial"
+      ],
+      "verificationModel": "disclosure",
+      "misnapPlatforms": [
+        "ios",
+        "android",
+        "web"
+      ],
+      "availableClaims": [
+        {
+          "key": "given_name",
+          "name": "Given Name"
+        },
+        {
+          "key": "family_name",
+          "name": "Family Name"
+        },
+        {
+          "key": "birthdate",
+          "name": "Birthdate",
+          "description": "Date of birth (YYYY-MM-DD)."
+        },
+        {
+          "key": "address",
+          "name": "Address"
+        },
+        {
+          "key": "picture",
+          "name": "Picture",
+          "description": "Base64-encoded portrait image."
+        },
+        {
+          "key": "nationality",
+          "name": "Nationality",
+          "description": "ISO 3166-1 alpha-2 country code."
+        },
+        {
+          "key": "phone_number",
+          "name": "Phone Number",
+          "description": "Phone number in E.164 format."
+        },
+        {
+          "key": "age",
+          "name": "Age"
+        },
+        {
+          "key": "ssn",
+          "name": "SSN"
+        },
+        {
+          "key": "document",
+          "name": "Document"
+        },
+        {
+          "key": "registrationLevel",
+          "name": "Registration Level"
+        },
+        {
+          "key": "relyingPartyUserId",
+          "name": "Relying Party User ID"
+        },
+        {
+          "key": "integratorSpecificUserId",
+          "name": "Integrator Specific User ID"
+        },
+        {
+          "key": "uniquePersonalIdentifier",
+          "name": "Unique Personal Identifier"
+        },
+        {
+          "key": "loaLevel",
+          "name": "LoA Level"
+        },
+        {
+          "key": "source_id",
+          "name": "Source ID",
+          "description": "Stable identifier for the same person on this connection."
+        }
+      ],
+      "userDataRequirements": {
+        "fields": [
+          {
+            "key": "userInfo",
+            "name": "Identifier",
+            "description": "The email address, phone number or Swedish personal number matching the type you chose.",
+            "dataType": "String"
+          },
+          {
+            "key": "userInfoType",
+            "name": "Identifier Type",
+            "description": "Which identifier you will use to find your Freja account.",
+            "dataType": "Select",
+            "allowedValues": [
+              {
+                "value": "EMAIL",
+                "label": "EMAIL"
+              },
+              {
+                "value": "PHONE",
+                "label": "PHONE"
+              },
+              {
+                "value": "SSN",
+                "label": "SSN"
+              }
+            ]
+          }
+        ],
+        "dependentRequired": {
+          "userInfo": [
+            "userInfoType"
+          ],
+          "userInfoType": [
+            "userInfo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "fr-laposte-idn",
+      "name": "L’Identité Numérique La Poste - L’Identité Numérique",
+      "groupId": "fr-laposte-idn",
+      "countries": [
+        "fr"
+      ],
+      "flowTypes": [
+        "redirect"
+      ],
+      "loa": [
+        "Substantial"
+      ],
+      "verificationModel": "disclosure",
+      "misnapPlatforms": [
+        "ios",
+        "android",
+        "web"
+      ],
+      "availableClaims": [
+        {
+          "key": "gender",
+          "name": "Gender"
+        },
+        {
+          "key": "given_name",
+          "name": "Given Name"
+        },
+        {
+          "key": "family_name",
+          "name": "Family Name"
+        },
+        {
+          "key": "birthdate",
+          "name": "Birthdate",
+          "description": "Date of birth (YYYY-MM-DD)."
+        },
+        {
+          "key": "birthplace",
+          "name": "Birthplace"
+        },
+        {
+          "key": "birthcountry",
+          "name": "Birthcountry"
+        },
+        {
+          "key": "preferred_username",
+          "name": "Preferred Username"
+        },
+        {
+          "key": "birthdepartment",
+          "name": "Birthdepartment"
+        },
+        {
+          "key": "nationality",
+          "name": "Nationality",
+          "description": "ISO 3166-1 alpha-2 country code."
+        },
+        {
+          "key": "email",
+          "name": "Email"
+        },
+        {
+          "key": "email_verified",
+          "name": "Email Verified"
+        },
+        {
+          "key": "phone_number",
+          "name": "Phone Number",
+          "description": "Phone number in E.164 format."
+        },
+        {
+          "key": "phone_number_verified",
+          "name": "Phone Number Verified"
+        },
+        {
+          "key": "place_of_birth",
+          "name": "Place Of Birth"
+        },
+        {
+          "key": "birthcountry_iso",
+          "name": "Birthcountry Iso"
+        },
+        {
+          "key": "source_id",
+          "name": "Source ID",
+          "description": "Stable identifier for the same person on this connection."
+        }
+      ]
+    }
+  ]
+}

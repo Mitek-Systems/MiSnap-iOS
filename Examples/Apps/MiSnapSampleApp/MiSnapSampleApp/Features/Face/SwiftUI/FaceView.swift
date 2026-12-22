@@ -19,7 +19,11 @@ struct FaceView: View {
         NavigationStack {
             ScrollView {
                 VStack(spacing: 16) {
-                    aiBasedRtsToggle
+                    VStack(spacing: 16) {
+                        aiBasedRtsToggle
+                        payloadSizePicker
+                    }
+                    controlsSeparator
                     cameraPositionPicker
                     captureTypesGrid
                 }
@@ -37,8 +41,8 @@ struct FaceView: View {
             }
             .alert(item: $viewModel.alert) { $0.alert }
         }
-        // Face capture: portrait only on iPhone, all orientations on iPad
-        .onAppear { OrientationManager.shared.setOrientation(iPhone: .portrait, iPad: .all) }
+        // Portrait on iPhone, all orientations where there's room (iPad, iPhone Duo inner display)
+        .onAppear { OrientationManager.shared.setCaptureOrientation() }
     }
 
     // MARK: - Subviews
@@ -55,6 +59,22 @@ struct FaceView: View {
         .padding(.top)
     }
 
+    private var payloadSizePicker: some View {
+        HStack {
+            Label("Payload Size", systemImage: "arrow.down.doc")
+                .font(.headline)
+            Spacer()
+            Picker("Payload Size", selection: $viewModel.aiBasedRtsPayloadSize) {
+                ForEach(FaceAiBasedRtsPayloadSize.allCases, id: \.self) { size in
+                    Text(size.title).tag(size)
+                }
+            }
+            .pickerStyle(.menu)
+            .disabled(!viewModel.aiBasedRtsEnabled)
+        }
+        .padding(.horizontal)
+    }
+
     private var cameraPositionPicker: some View {
         HStack {
             Label("Camera", systemImage: "arrow.trianglehead.2.clockwise.rotate.90.camera")
@@ -68,6 +88,11 @@ struct FaceView: View {
             .disabled(viewModel.aiBasedRtsEnabled)
         }
         .padding(.horizontal)
+    }
+
+    private var controlsSeparator: some View {
+        Divider()
+            .padding(.horizontal)
     }
 
     private var captureTypesGrid: some View {

@@ -139,9 +139,24 @@
 - (void)turnTorchOff;
 
 /**
+ Passes sample buffer for analysis with full capture context for AI-based RTS processing
+ 
+ @param sampleBuffer with `kCVPixelFormatType_32BGRA` pixel format type
+ @param output The AVCaptureOutput that produced the sample buffer (nullable for backward compatibility)
+ @param connection The AVCaptureConnection from which the sample buffer was received (nullable for backward compatibility)
+ 
+ @note When output and connection are nil, AI-based RTS processing is skipped but IQA analysis proceeds normally.
+ */
+- (void)didReceiveSampleBuffer:(CMSampleBufferRef _Nonnull)sampleBuffer
+                    fromOutput:(AVCaptureOutput * _Nullable)output
+                    connection:(AVCaptureConnection * _Nullable)connection;
+
+/**
  Passes sample buffer for analysis
  
  @param sampleBuffer with `kCVPixelFormatType_32BGRA` pixel format type
+ 
+ @note Provided for backward compatibility. Use `didReceiveSampleBuffer:fromOutput:connection:` instead.
  */
 - (void)didReceiveSampleBuffer:(CMSampleBufferRef _Nonnull)sampleBuffer;
 

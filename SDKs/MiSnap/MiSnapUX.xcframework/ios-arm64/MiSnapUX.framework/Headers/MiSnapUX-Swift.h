@@ -803,26 +803,6 @@ SWIFT_CLASS("_TtC8MiSnapUX20MiSnapViewController")
 - (nonnull instancetype)initWithNibName:(NSString * _Nullable)nibNameOrNil bundle:(NSBundle * _Nullable)nibBundleOrNil SWIFT_UNAVAILABLE;
 @end
 
-@class NSData;
-@interface MiSnapViewController (SWIFT_EXTENSION(MiSnapUX)) <MiSnapCameraDelegate>
-/// Called when a camera received a sample buffer
-/// note:
-/// Only exposed due to public status of parent’s function. Do not call it.
-- (void)didReceiveSampleBuffer:(CMSampleBufferRef _Nonnull)sampleBuffer;
-/// Called when a camera received a decoded barcode string
-/// note:
-/// Only exposed due to public status of parent’s function. Do not call it.
-- (void)didDecodeBarcode:(NSString * _Nonnull)decodedBarcodeString;
-/// Called when a camera finished recording a video
-/// note:
-/// Only exposed due to public status of parent’s function. Do not call it.
-- (void)didFinishRecordingVideo:(NSData * _Nullable)videoData error:(NSError * _Nullable)error;
-/// Called when a camera is configured and ready to be started
-/// note:
-/// Only exposed due to public status of parent’s function. Do not call it.
-- (void)didFinishConfiguringSession;
-@end
-
 @class MiSnapResult;
 @class NSException;
 @interface MiSnapViewController (SWIFT_EXTENSION(MiSnapUX)) <MiSnapAnalyzerDelegate>
@@ -846,6 +826,32 @@ SWIFT_CLASS("_TtC8MiSnapUX20MiSnapViewController")
 /// note:
 /// Only exposed due to public status of parent’s function. Do not call it.
 - (void)miSnapAnalyzerException:(NSException * _Nonnull)exception;
+@end
+
+@class AVCaptureOutput;
+@class AVCaptureConnection;
+@class NSData;
+@interface MiSnapViewController (SWIFT_EXTENSION(MiSnapUX)) <MiSnapCameraDelegate>
+/// Called when a camera received a sample buffer with full capture context for AI based RTS processing
+/// note:
+/// Only exposed due to public status of parent’s function. Do not call it.
+- (void)didReceiveSampleBuffer:(CMSampleBufferRef _Nonnull)sampleBuffer fromOutput:(AVCaptureOutput * _Nullable)output connection:(AVCaptureConnection * _Nullable)connection;
+/// Called when a camera received a sample buffer
+/// note:
+/// Only exposed due to public status of parent’s function. Do not call it.
+- (void)didReceiveSampleBuffer:(CMSampleBufferRef _Nonnull)sampleBuffer;
+/// Called when a camera received a decoded barcode string
+/// note:
+/// Only exposed due to public status of parent’s function. Do not call it.
+- (void)didDecodeBarcode:(NSString * _Nonnull)decodedBarcodeString;
+/// Called when a camera finished recording a video
+/// note:
+/// Only exposed due to public status of parent’s function. Do not call it.
+- (void)didFinishRecordingVideo:(NSData * _Nullable)videoData error:(NSError * _Nullable)error;
+/// Called when a camera is configured and ready to be started
+/// note:
+/// Only exposed due to public status of parent’s function. Do not call it.
+- (void)didFinishConfiguringSession;
 @end
 
 @interface MiSnapViewController (SWIFT_EXTENSION(MiSnapUX))

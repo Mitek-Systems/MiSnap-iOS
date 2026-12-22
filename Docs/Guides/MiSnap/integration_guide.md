@@ -2,7 +2,7 @@
 
 :warning: MiSnap 5.x has breaking API changes therefore to migrate from 3.x and 4.x series, remove all old MiSnap references from your project.
 
-Please refer to [MiSnapSampleApp](../../../Examples/Apps/MiSnapSampleApp) as a working example. The sample app is a single workspace with two targets: use the `MiSnapSampleAppUIKit` scheme for UIKit-first integration and `MiSnapSampleAppSwiftUI` for SwiftUI-first integration.
+Please refer to [MiSnapSampleApp](../../../Examples/Apps/MiSnapSampleApp) as a working example. The sample app is a single workspace with two targets: use the `MiSnapSampleUIKit` scheme for UIKit-first integration and `MiSnapSampleSwiftUI` for SwiftUI-first integration.
 
 ## 1. Obtain the SDK(s)
 MiSnap 5.x is distributed through CocoaPods and Swift Package Manager. For detailed installation instructions refer to:
@@ -33,6 +33,8 @@ Add the following repository url:
 
 then check `MiSnap` and `MiSnapUX` checkboxes in a list of Package Products.
 
+If AI-based RTS feature is required then additionally check `MiSnapIAD`.
+
 ### CocoaPods
 
 Include the following in your Podfile
@@ -42,11 +44,21 @@ pod 'MiSnap'
 pod 'MiSnapUX'
 ```
 
+If AI-based RTS feature is required add the following in your Podfile
+
+```Ruby
+pod 'MiSnapIAD'
+```
+
 ### Manual integration
 
 From [Common](../../../SDKs/Common) copy:
 * MiSnapCore.xcframework
 * MiSnapAssetManager.xcframework
+
+If AI-based RTS feature is required then additionally copy:
+* MiSnapIAD.xcframework
+* IADCommon.xcframework
 
 From [MiSnap](../../../SDKs/MiSnap) copy:
 * MiSnap.xcframework
@@ -79,6 +91,8 @@ Add the following repository url:
 
 then check `MiSnap` checkbox in a list of Package Products.
 
+If AI-based RTS feature is required then additionally check `MiSnapIAD`.
+
 ### CocoaPods
 
 Include the following in your Podfile
@@ -87,10 +101,20 @@ Include the following in your Podfile
 pod 'MiSnap'
 ```
 
+If AI-based RTS feature is required add the following in your Podfile
+
+```Ruby
+pod 'MiSnapIAD'
+```
+
 ### Manual integration
 
 From [Common](../../../SDKs/Common) copy:
 * MiSnapCore.xcframework
+
+If AI-based RTS feature is required then additionally copy:
+* MiSnapIAD.xcframework
+* IADCommon.xcframework
 
 From [MiSnap](../../../SDKs/MiSnap) copy:
 * MiSnap.xcframework

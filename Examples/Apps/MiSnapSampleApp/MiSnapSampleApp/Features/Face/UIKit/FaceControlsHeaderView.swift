@@ -12,12 +12,17 @@ final class FaceControlsHeaderView: UICollectionReusableView {
     static let elementKind = "FaceControlsHeaderViewKind"
 
     var onAiBasedRtsChanged: ((Bool) -> Void)?
+    var onPayloadSizeChanged: ((FaceAiBasedRtsPayloadSize) -> Void)?
     var onCameraPositionChanged: ((FaceCameraPosition) -> Void)?
 
     private let rootStack = UIStackView()
     private let iconView = UIImageView()
     private let titleLabel = UILabel()
     private let toggleSwitch = UISwitch()
+
+    private let payloadIconView = UIImageView()
+    private let payloadTitleLabel = UILabel()
+    private let payloadMenuButton = UIButton(type: .system)
 
     private let cameraIconView = UIImageView()
     private let cameraTitleLabel = UILabel()
@@ -35,9 +40,15 @@ final class FaceControlsHeaderView: UICollectionReusableView {
 
     func configure(
         isAiBasedRtsEnabled: Bool,
+        payloadSize: FaceAiBasedRtsPayloadSize = .small,
         cameraPosition: FaceCameraPosition = .front
     ) {
         toggleSwitch.setOn(isAiBasedRtsEnabled, animated: false)
+
+        payloadMenuButton.setTitle(payloadSize.title, for: .normal)
+        payloadMenuButton.menu = makePayloadMenu(current: payloadSize)
+        payloadMenuButton.isEnabled = isAiBasedRtsEnabled
+
         let effectivePosition: FaceCameraPosition = isAiBasedRtsEnabled ? .front : cameraPosition
         cameraMenuButton.setTitle(effectivePosition == .front ? "Front" : "Back", for: .normal)
         cameraMenuButton.menu = makeCameraMenu(current: effectivePosition)
@@ -62,6 +73,23 @@ final class FaceControlsHeaderView: UICollectionReusableView {
         toggleSwitch.translatesAutoresizingMaskIntoConstraints = false
         toggleSwitch.addTarget(self, action: #selector(toggleChanged), for: .valueChanged)
 
+        payloadIconView.translatesAutoresizingMaskIntoConstraints = false
+        payloadIconView.image = UIImage(systemName: "arrow.down.doc")
+        payloadIconView.tintColor = .label
+        payloadIconView.preferredSymbolConfiguration = .init(pointSize: 18, weight: .semibold)
+
+        payloadTitleLabel.translatesAutoresizingMaskIntoConstraints = false
+        payloadTitleLabel.text = "Payload Size"
+        payloadTitleLabel.font = .preferredFont(forTextStyle: .headline)
+        payloadTitleLabel.textColor = .label
+
+        payloadMenuButton.translatesAutoresizingMaskIntoConstraints = false
+        payloadMenuButton.setTitle("Small", for: .normal)
+        payloadMenuButton.semanticContentAttribute = .forceRightToLeft
+        payloadMenuButton.showsMenuAsPrimaryAction = true
+        payloadMenuButton.changesSelectionAsPrimaryAction = false
+        payloadMenuButton.menu = makePayloadMenu(current: .small)
+
         cameraIconView.translatesAutoresizingMaskIntoConstraints = false
         cameraIconView.image = UIImage(systemName: "camera")
         cameraIconView.tintColor = .label
@@ -84,6 +112,11 @@ final class FaceControlsHeaderView: UICollectionReusableView {
         rtsRow.alignment = .center
         rtsRow.spacing = 8
 
+        let payloadRow = UIStackView(arrangedSubviews: [payloadIconView, payloadTitleLabel, UIView(), payloadMenuButton])
+        payloadRow.axis = .horizontal
+        payloadRow.alignment = .center
+        payloadRow.spacing = 8
+
         let cameraRow = UIStackView(arrangedSubviews: [cameraIconView, cameraTitleLabel, UIView(), cameraMenuButton])
         cameraRow.axis = .horizontal
         cameraRow.alignment = .center
@@ -92,11 +125,14 @@ final class FaceControlsHeaderView: UICollectionReusableView {
         NSLayoutConstraint.activate([
             iconView.widthAnchor.constraint(equalToConstant: 20),
             iconView.heightAnchor.constraint(equalToConstant: 20),
+            payloadIconView.widthAnchor.constraint(equalToConstant: 20),
+            payloadIconView.heightAnchor.constraint(equalToConstant: 20),
             cameraIconView.widthAnchor.constraint(equalToConstant: 20),
             cameraIconView.heightAnchor.constraint(equalToConstant: 20)
         ])
 
         rootStack.addArrangedSubview(rtsRow)
+        rootStack.addArrangedSubview(payloadRow)
         rootStack.addArrangedSubview(cameraRow)
         addSubview(rootStack)
     }
@@ -127,6 +163,14 @@ final class FaceControlsHeaderView: UICollectionReusableView {
 
     @objc private func toggleChanged(_ sender: UISwitch) {
         onAiBasedRtsChanged?(sender.isOn)
+    }
+
+    private func makePayloadMenu(current: FaceAiBasedRtsPayloadSize) -> UIMenu {
+        UIMenu(title: "", options: .displayInline, children: FaceAiBasedRtsPayloadSize.allCases.map { size in
+            UIAction(title: size.title, state: current == size ? .on : .off) { [weak self] _ in
+                self?.onPayloadSizeChanged?(size)
+            }
+        })
     }
 
     private func makeCameraMenu(current: FaceCameraPosition) -> UIMenu {

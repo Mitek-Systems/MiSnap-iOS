@@ -1,6 +1,6 @@
 # MiSnapWorkflow Integration and Customization Guide
 
-Please refer to [MiSnapSampleApp](../../../Examples/Apps/MiSnapSampleApp) as a working example. The sample app is a single workspace with two targets: use the `MiSnapSampleAppUIKit` scheme for UIKit-first integration and `MiSnapSampleAppSwiftUI` for SwiftUI-first integration.
+Please refer to [MiSnapSampleApp](../../../Examples/Apps/MiSnapSampleApp) as a working example. The sample app is a single workspace with two targets: use the `MiSnapSampleUIKit` scheme for UIKit-first integration and `MiSnapSampleSwiftUI` for SwiftUI-first integration.
 
 The Workflow feature is demonstrated in `Features/Workflow/` inside the sample app. `WorkflowViewModel.swift` shows how to configure and launch `MiSnapWorkflowViewController` for common flows including:
 * MobileVerify:

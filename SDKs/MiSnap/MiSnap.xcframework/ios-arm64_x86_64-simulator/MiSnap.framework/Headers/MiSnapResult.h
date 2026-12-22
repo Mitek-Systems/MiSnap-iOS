@@ -153,6 +153,12 @@ typedef NS_ENUM(NSInteger, MiSnapResultCode) {
  */
 @property (nonatomic, readonly) NSString * _Nullable rts;
 /**
+ Base64-encoded AI-based RTS payload collected during the session
+
+ Present only when `aiBasedRtsEnabled` was `TRUE` for the session.
+ */
+@property (nonatomic, readonly) NSString * _Nullable aiBasedRts;
+/**
  A string containing non-PII session analytics
  */
 @property (nonatomic, readonly) NSString * _Nullable mibiDataString DEPRECATED_MSG_ATTRIBUTE("Use `mibi` property instead");

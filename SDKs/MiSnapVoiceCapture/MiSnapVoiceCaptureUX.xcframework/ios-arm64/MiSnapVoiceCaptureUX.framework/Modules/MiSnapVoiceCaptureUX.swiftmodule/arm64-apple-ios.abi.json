@@ -5859,6 +5859,34 @@
           },
           {
             "kind": "Function",
+            "name": "viewDidLoad",
+            "printedName": "viewDidLoad()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@MiSnapVoiceCaptureUX@objc(cs)MiSnapVoiceCaptureViewController(im)viewDidLoad",
+            "mangledName": "$s20MiSnapVoiceCaptureUX0abcD14ViewControllerC11viewDidLoadyyF",
+            "moduleName": "MiSnapVoiceCaptureUX",
+            "overriding": true,
+            "objc_name": "viewDidLoad",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "viewWillAppear",
             "printedName": "viewWillAppear(_:)",
             "children": [
@@ -8075,7 +8103,7 @@
     {
       "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapBiometrics\/MiSnapVoiceCaptureUX\/MiSnapVoiceCaptureUX\/MiSnapVoiceCaptureViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 4918,
+      "offset": 5513,
       "length": 4,
       "value": "true"
     },

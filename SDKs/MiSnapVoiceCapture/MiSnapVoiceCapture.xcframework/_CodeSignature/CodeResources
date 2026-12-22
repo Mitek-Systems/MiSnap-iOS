@@ -18,15 +18,15 @@
 		</data>
 		<key>ios-arm64/MiSnapVoiceCapture.framework/Info.plist</key>
 		<data>
-		aUj8gM0cQzypMD4cPMehlgy5lv4=
+		ROb1g6Isql94uOPiAywQMxu0Mww=
 		</data>
 		<key>ios-arm64/MiSnapVoiceCapture.framework/MiSnapVoiceCapture</key>
 		<data>
-		96lq+Cn2ET9+4XLt1TE01La9/ls=
+		bWgVskBc6DMtjVG7uDyAX8My10U=
 		</data>
 		<key>ios-arm64/MiSnapVoiceCapture.framework/Modules/MiSnapVoiceCapture.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		G1Rs9oCyhF0xpHlMemuBKHrx8DE=
+		W+6VtZf7gOGKA0zU1LLXxvY7nHI=
 		</data>
 		<key>ios-arm64/MiSnapVoiceCapture.framework/Modules/MiSnapVoiceCapture.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>ios-arm64/MiSnapVoiceCapture.framework/_CodeSignature/CodeResources</key>
 		<data>
-		V8Onydfjzb4x/H4NKryCIeVhMVk=
+		gn/D5f+Buhh+ycfgiR75X4peE2k=
 		</data>
 		<key>ios-arm64/MiSnapVoiceCapture.framework/media/snr_computer/gvad_model.cbm</key>
 		<data>
@@ -82,15 +82,15 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapVoiceCapture.framework/Info.plist</key>
 		<data>
-		wSytTxJhrkXVMbW4KlqdEEAflPE=
+		MXmlBYZfYkypzoK9GlTUvw+06BI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapVoiceCapture.framework/MiSnapVoiceCapture</key>
 		<data>
-		xijb6Rma8Gtbudryk/vrAr2utmc=
+		PiDXDCWmEKK83RF42dBTd0aB4x8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapVoiceCapture.framework/Modules/MiSnapVoiceCapture.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		G1Rs9oCyhF0xpHlMemuBKHrx8DE=
+		W+6VtZf7gOGKA0zU1LLXxvY7nHI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapVoiceCapture.framework/Modules/MiSnapVoiceCapture.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -106,7 +106,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapVoiceCapture.framework/Modules/MiSnapVoiceCapture.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		G1Rs9oCyhF0xpHlMemuBKHrx8DE=
+		W+6VtZf7gOGKA0zU1LLXxvY7nHI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapVoiceCapture.framework/Modules/MiSnapVoiceCapture.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -130,7 +130,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapVoiceCapture.framework/_CodeSignature/CodeResources</key>
 		<data>
-		lTCGqq0D49D0+h2WzYXsKytMnE4=
+		IsY1TdGwK6eL6pACUFFOPM2htHI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapVoiceCapture.framework/media/snr_computer/gvad_model.cbm</key>
 		<data>
@@ -176,21 +176,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			KkGMg/OqDIxRf/FPAdKrfYXmkDrMrlSsLS0Z6AVcTvc=
+			wziZgWuriPZ1drIWopV6toz/goPIqtPipWJ8TzDwPpM=
 			</data>
 		</dict>
 		<key>ios-arm64/MiSnapVoiceCapture.framework/MiSnapVoiceCapture</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IcFNvfnsK8dRA+Ncz57khVKwhgomZ7pH+0oikfBbDHc=
+			6EjPdnaPX7oCXcW1XZDqRD9Aky3tou5Bvbx3F/7mYOs=
 			</data>
 		</dict>
 		<key>ios-arm64/MiSnapVoiceCapture.framework/Modules/MiSnapVoiceCapture.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Fk/QZWojxUpNs9zNZ/0jnC8T6kRZBXD6bnbaLYbXk5M=
+			bJDafFdVdLeAGnemu9Vy5U8MfHBX7OlcG05wci6t7DY=
 			</data>
 		</dict>
 		<key>ios-arm64/MiSnapVoiceCapture.framework/Modules/MiSnapVoiceCapture.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -232,7 +232,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			nYYKPImwghuuQ95Q5ZnraY3RNnuCqQUfyhUGa9J8EuY=
+			U41BoeM/XXFm9VJANq6ko9jo4Zmk30EGEdIWJLBlHHI=
 			</data>
 		</dict>
 		<key>ios-arm64/MiSnapVoiceCapture.framework/media/snr_computer/gvad_model.cbm</key>
@@ -288,21 +288,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			PGH4unAZRCtLj23lpVUsqL1n9rs6wQXniphP4MYbtds=
+			wiTUEAlCrz9W1DPD2Z4dn9y0PcONWZ5ez/hLEu7kLt8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MiSnapVoiceCapture.framework/MiSnapVoiceCapture</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			x3knMWwojFZy6wu3F6VsG3K6GnlXDNufjhMb37/UQpU=
+			EYapecyWIX9pNb24fsqm3Cb1hXoSf9kkePTfo8eCDH8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MiSnapVoiceCapture.framework/Modules/MiSnapVoiceCapture.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Fk/QZWojxUpNs9zNZ/0jnC8T6kRZBXD6bnbaLYbXk5M=
+			bJDafFdVdLeAGnemu9Vy5U8MfHBX7OlcG05wci6t7DY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MiSnapVoiceCapture.framework/Modules/MiSnapVoiceCapture.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -330,7 +330,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Fk/QZWojxUpNs9zNZ/0jnC8T6kRZBXD6bnbaLYbXk5M=
+			bJDafFdVdLeAGnemu9Vy5U8MfHBX7OlcG05wci6t7DY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MiSnapVoiceCapture.framework/Modules/MiSnapVoiceCapture.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -372,7 +372,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			7ltX9RJIAQi4Dwpwf3eTSepGV1cj6lRXkBbSPaJERIg=
+			IFaA9fhBFOjWEwVd5UaiszujdbDexvT9CTVdpsjQ4wI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MiSnapVoiceCapture.framework/media/snr_computer/gvad_model.cbm</key>

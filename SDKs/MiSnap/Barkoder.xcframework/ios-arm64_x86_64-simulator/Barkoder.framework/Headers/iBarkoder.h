@@ -9,6 +9,10 @@
 #else
 #endif
 
+// The framework is built with hidden symbols (GCC_SYMBOLS_PRIVATE_EXTERN, also hides Objective-C classes):
+// every public class is marked visible.
+#define BK_OBJC_API __attribute__((visibility("default")))
+
 
 
 typedef enum {
@@ -92,7 +96,7 @@ typedef enum {
 //==========================================================================
 // BKImage
 //==========================================================================
-@interface Image : NSObject
+BK_OBJC_API @interface Image : NSObject
 - (id)initWithPixels:(uint8_t *)pixels width: (int) width height: (int) height  colorFormat: (ColorFormat) colorFormat;
 
 @property (nonatomic, readwrite) uint8_t* pixels;
@@ -105,7 +109,7 @@ typedef enum {
 //==========================================================================
 // Specific Config
 //==========================================================================
-@interface SpecificConfig : NSObject
+BK_OBJC_API @interface SpecificConfig : NSObject
 - (id)initWithDecoderType:(DecoderType)decoderType;
 - (int)setLengthRangeWithMinimum:(int)minimumLength maximum: (int) maximumLength;
 - (DecoderType)decoderType;
@@ -128,7 +132,7 @@ typedef enum {
 //==========================================================================
 // Code 11 Config
 //==========================================================================
-@interface Code11Config : SpecificConfig
+BK_OBJC_API @interface Code11Config : SpecificConfig
 typedef enum {
     Code11_Checksum_Disabled,
     Code11_Checksum_Single,
@@ -143,7 +147,7 @@ typedef enum {
 //==========================================================================
 // Code 25 Config
 //==========================================================================
-@interface Code25Config : SpecificConfig
+BK_OBJC_API @interface Code25Config : SpecificConfig
 
 
 @property (nonatomic, readwrite) StandardChecksum checksum;
@@ -154,7 +158,7 @@ typedef enum {
 //==========================================================================
 // IATA 25 Config
 //==========================================================================
-@interface IATA25Config : SpecificConfig
+BK_OBJC_API @interface IATA25Config : SpecificConfig
 @property (nonatomic, readwrite) StandardChecksum checksum;
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
@@ -162,7 +166,7 @@ typedef enum {
 //==========================================================================
 // Matrix 25 Config
 //==========================================================================
-@interface Matrix25Config : SpecificConfig
+BK_OBJC_API @interface Matrix25Config : SpecificConfig
 @property (nonatomic, readwrite) StandardChecksum checksum;
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
@@ -170,7 +174,7 @@ typedef enum {
 //==========================================================================
 // Datalogic 25 Config
 //==========================================================================
-@interface Datalogic25Config : SpecificConfig
+BK_OBJC_API @interface Datalogic25Config : SpecificConfig
 @property (nonatomic, readwrite) StandardChecksum checksum;
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
@@ -178,7 +182,7 @@ typedef enum {
 //==========================================================================
 // COOP 25 Config
 //==========================================================================
-@interface COOP25Config : SpecificConfig
+BK_OBJC_API @interface COOP25Config : SpecificConfig
 @property (nonatomic, readwrite) StandardChecksum checksum;
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
@@ -186,7 +190,7 @@ typedef enum {
 //==========================================================================
 // Interleaved 2 of 5 Config
 //==========================================================================
-@interface Interleaved25Config : SpecificConfig
+BK_OBJC_API @interface Interleaved25Config : SpecificConfig
 
 @property (nonatomic, readwrite) StandardChecksum checksum;
 
@@ -196,14 +200,14 @@ typedef enum {
 //==========================================================================
 // ITF14 Config
 //==========================================================================
-@interface ITF14Config : SpecificConfig
+BK_OBJC_API @interface ITF14Config : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
 //==========================================================================
 // Code 39 Config
 //==========================================================================
-@interface Code39Config : SpecificConfig
+BK_OBJC_API @interface Code39Config : SpecificConfig
 typedef enum  {
     Code39_Checksum_Disabled,
     Code39_Checksum_Enabled
@@ -217,49 +221,49 @@ typedef enum  {
 //==========================================================================
 // Telepen Config
 //==========================================================================
-@interface TelepenConfig : SpecificConfig
+BK_OBJC_API @interface TelepenConfig : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
 //==========================================================================
 // Postal IMB Config
 //==========================================================================
-@interface PostalIMBConfig : SpecificConfig
+BK_OBJC_API @interface PostalIMBConfig : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
 //==========================================================================
 // Postnet Config
 //==========================================================================
-@interface PostnetConfig : SpecificConfig
+BK_OBJC_API @interface PostnetConfig : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
 //==========================================================================
 // Planet Config
 //==========================================================================
-@interface PlanetConfig : SpecificConfig
+BK_OBJC_API @interface PlanetConfig : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
 //==========================================================================
 // AustralianPost Config
 //==========================================================================
-@interface AustralianPostConfig : SpecificConfig
+BK_OBJC_API @interface AustralianPostConfig : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
 //==========================================================================
 // Royal Mail Config
 //==========================================================================
-@interface RoyalMailConfig : SpecificConfig
+BK_OBJC_API @interface RoyalMailConfig : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
 //==========================================================================
 // Japanese Post Config
 //==========================================================================
-@interface JapanesePostConfig : SpecificConfig
+BK_OBJC_API @interface JapanesePostConfig : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
@@ -267,28 +271,28 @@ typedef enum  {
 //==========================================================================
 // KIX Config
 //==========================================================================
-@interface KIXConfig : SpecificConfig
+BK_OBJC_API @interface KIXConfig : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
 //==========================================================================
 // Dotcode Config
 //==========================================================================
-@interface DotcodeConfig : SpecificConfig
+BK_OBJC_API @interface DotcodeConfig : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
 //==========================================================================
 // Code32 Config
 //==========================================================================
-@interface Code32Config : SpecificConfig
+BK_OBJC_API @interface Code32Config : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
 //==========================================================================
 // Msi Config
 //==========================================================================
-@interface MsiConfig : SpecificConfig
+BK_OBJC_API @interface MsiConfig : SpecificConfig
 typedef enum  {
     Msi_Checksum_Disabled,
     Msi_Checksum_Mod10,
@@ -307,21 +311,21 @@ typedef enum  {
 //==========================================================================
 // Aztec Config
 //==========================================================================
-@interface AztecConfig : SpecificConfig
+BK_OBJC_API @interface AztecConfig : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
 //==========================================================================
 // MaxiCode Config
 //==========================================================================
-@interface MaxiCodeConfig : SpecificConfig
+BK_OBJC_API @interface MaxiCodeConfig : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
 //==========================================================================
 // Datamatrix Config
 //==========================================================================
-@interface DatamatrixConfig : SpecificConfig
+BK_OBJC_API @interface DatamatrixConfig : SpecificConfig
 @property (nonatomic, readwrite) int dpmMode;
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
@@ -329,14 +333,14 @@ typedef enum  {
 //==========================================================================
 // AztecCompact Config
 //==========================================================================
-@interface AztecCompactConfig : SpecificConfig
+BK_OBJC_API @interface AztecCompactConfig : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
 //==========================================================================
 // QR Config
 //==========================================================================
-@interface QRConfig : SpecificConfig
+BK_OBJC_API @interface QRConfig : SpecificConfig
 @property (nonatomic, readwrite) bool multiPartMerge;
 @property (nonatomic, readwrite) int dpmMode;
 - (id)initWithDecoderType:(DecoderType)decoderType;
@@ -345,7 +349,7 @@ typedef enum  {
 //==========================================================================
 // QRMicro Config
 //==========================================================================
-@interface QRMicroConfig : SpecificConfig
+BK_OBJC_API @interface QRMicroConfig : SpecificConfig
 @property (nonatomic, readwrite) int dpmMode;
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
@@ -353,35 +357,35 @@ typedef enum  {
 //==========================================================================
 // Code128 Config
 //==========================================================================
-@interface Code128Config : SpecificConfig
+BK_OBJC_API @interface Code128Config : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
 //==========================================================================
 // Code93 Config
 //==========================================================================
-@interface Code93Config : SpecificConfig
+BK_OBJC_API @interface Code93Config : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
 //==========================================================================
 // Codabar Config
 //==========================================================================
-@interface CodabarConfig : SpecificConfig
+BK_OBJC_API @interface CodabarConfig : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
 //==========================================================================
 // UpcA Config
 //==========================================================================
-@interface UpcAConfig : SpecificConfig
+BK_OBJC_API @interface UpcAConfig : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
 //==========================================================================
 // UpcE Config
 //==========================================================================
-@interface UpcEConfig : SpecificConfig
+BK_OBJC_API @interface UpcEConfig : SpecificConfig
 @property (nonatomic, readwrite) bool expandToUPCA;
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
@@ -389,7 +393,7 @@ typedef enum  {
 //==========================================================================
 // UpcE1 Config
 //==========================================================================
-@interface UpcE1Config : SpecificConfig
+BK_OBJC_API @interface UpcE1Config : SpecificConfig
 @property (nonatomic, readwrite) bool expandToUPCA;
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
@@ -397,56 +401,56 @@ typedef enum  {
 //==========================================================================
 // Ean13 Config
 //==========================================================================
-@interface Ean13Config : SpecificConfig
+BK_OBJC_API @interface Ean13Config : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
 //==========================================================================
 // Ean8 Config
 //==========================================================================
-@interface Ean8Config : SpecificConfig
+BK_OBJC_API @interface Ean8Config : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
 //==========================================================================
 // PDF417 Config
 //==========================================================================
-@interface PDF417Config : SpecificConfig
+BK_OBJC_API @interface PDF417Config : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
 //==========================================================================
 // PDF417Micro Config
 //==========================================================================
-@interface PDF417MicroConfig : SpecificConfig
+BK_OBJC_API @interface PDF417MicroConfig : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
 //==========================================================================
 // Databar 14 Config
 //==========================================================================
-@interface Databar14Config : SpecificConfig
+BK_OBJC_API @interface Databar14Config : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
 //==========================================================================
 // Databar Limited Config
 //==========================================================================
-@interface DatabarLimitedConfig : SpecificConfig
+BK_OBJC_API @interface DatabarLimitedConfig : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
 //==========================================================================
 // Databar Expanded Config
 //==========================================================================
-@interface DatabarExpandedConfig : SpecificConfig
+BK_OBJC_API @interface DatabarExpandedConfig : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
 //==========================================================================
 // ID Document Config
 //==========================================================================
-@interface IDDocumentConfig : SpecificConfig
+BK_OBJC_API @interface IDDocumentConfig : SpecificConfig
 @property (nonatomic, readwrite) StandardChecksum masterChecksum;
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
@@ -454,7 +458,7 @@ typedef enum  {
 //==========================================================================
 // OCR Text Config
 //==========================================================================
-@interface OCRTextConfig : SpecificConfig
+BK_OBJC_API @interface OCRTextConfig : SpecificConfig
 - (id)initWithDecoderType:(DecoderType)decoderType;
 @end
 
@@ -463,7 +467,7 @@ typedef enum  {
 //==========================================================================
 @class Config;
 
-@interface ConfigResponse : NSObject
+BK_OBJC_API @interface ConfigResponse : NSObject
 typedef enum {
     Result_OK,
     Result_Error,
@@ -478,7 +482,7 @@ typedef enum {
 //==========================================================================
 // LicenseCheckResult
 //==========================================================================
-@interface LicenseCheckResult : NSObject
+BK_OBJC_API @interface LicenseCheckResult : NSObject
 typedef enum {
     LC_OK = 0,
     LC_OK_NeedServer,
@@ -493,7 +497,7 @@ typedef enum {
 // Config
 //==========================================================================
 //@interface Config : NSObject
-@interface Config : NSObject <NSCopying>
+BK_OBJC_API @interface Config : NSObject <NSCopying>
 +(ConfigResponse*)configWithLicenseKey:(NSString*)key licenseCheckHandler:(void (^_Nullable)(LicenseCheckResult * _Nonnull result))callback;
 
 +(int) setGlobalOption: (GlobalOption) option value: (int) value;
@@ -557,7 +561,7 @@ typedef enum {
 @property (nonatomic, readwrite) int enableComposite;
 
 
--(void)setEnabledDecoders:(NSArray* _Nonnull)decoders;
+-(void)setEnabledDecoders:(NSArray<NSNumber*>* _Nonnull)decoders;
 -(NSArray<NSNumber*>* _Nonnull)getEnabledDecoders; // returns array of NSNumbers, getIntValue and cast to DecoderType
 -(NSArray<NSNumber*>* _Nonnull)getAvailableDecoders; // returns array of NSNumbers, getIntValue and cast to DecoderType
 -(SpecificConfig* _Nonnull)getConfigForDecoder:(DecoderType)decoderType;
@@ -567,6 +571,10 @@ typedef enum {
 -(NSString * _Nonnull )getLicenseErrorMessage;
 -(int )getcustomOption: (NSString *_Nonnull)option;
 -(void)setcustomOption: (NSString *_Nonnull)option value:(int) value;
+// text custom options (Config::SetCustomOptionString): 0, or -1 for an option this build does not know
+-(int)setcustomOptionString: (NSString *_Nonnull)option value:(NSString *_Nonnull) value;
+// the text of a custom option set with setcustomOptionString (empty: not known or not set)
+-(NSString *_Nonnull)getcustomOptionString: (NSString *_Nonnull)option;
 
 
 @end
@@ -622,7 +630,7 @@ typedef enum {
 } BarcodeType;
 
 
-@interface BKLocation : NSObject {
+BK_OBJC_API @interface BKLocation : NSObject {
     CGPoint location[4];
 }
 @property (nonatomic, readwrite, retain) NSString *locationName;
@@ -631,7 +639,7 @@ typedef enum {
 
 @end;
 
-@interface BKImageDescriptor : NSObject
+BK_OBJC_API @interface BKImageDescriptor : NSObject
 
 #if TARGET_OS_OSX
 @property (nonatomic, strong) NSImage *image;
@@ -652,7 +660,7 @@ UIImage
 
 @end
 
-@interface BKDecoderResult : NSObject {
+BK_OBJC_API @interface BKDecoderResult : NSObject {
     CGPoint location[4];
 }
 
@@ -683,7 +691,7 @@ UIImage
 //==========================================================================
 // iBarkoder
 //==========================================================================
-@interface iBarkoder : NSObject
+BK_OBJC_API @interface iBarkoder : NSObject
 +(NSString *) GetLibVersion;
 +(bool) IsStringVINCompliant: (NSString *) VINString checkLevel: (int) checkLevel;
 +(bool) IsDecoderBusy;

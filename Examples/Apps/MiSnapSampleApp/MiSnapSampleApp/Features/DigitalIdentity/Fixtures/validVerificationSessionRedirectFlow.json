@@ -1,0 +1,10 @@
+{
+  "sessionId": "verification-session-redirect-001",
+  "expiresAt": "2026-12-31T23:59:59Z",
+  "status": "awaitingUserAction",
+  "providerId": "spid-ig",
+  "flowType": "redirect",
+  "flowDetails": {
+    "authorizationUrl": "https://example.com/oauth/authorize?session=verification-session-redirect-001"
+  }
+}

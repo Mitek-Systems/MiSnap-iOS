@@ -650,6 +650,18 @@ SWIFT_CLASS("_TtC10MiSnapCore20MiSnapMibiDeviceInfo")
 @property (nonatomic, readonly, copy) NSString * _Nonnull description;
 @end
 
+/// Digital Identity session info
+SWIFT_CLASS("_TtC10MiSnapCore36MiSnapMibiDigitalIdentitySessionInfo")
+@interface MiSnapMibiDigitalIdentitySessionInfo : MiSnapMibiSessionInfo
+/// Default initializer
+- (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
++ (nonnull instancetype)new;
+/// Creates <code>MiSnapMibiDigitalIdentitySessionInfo</code> from a dictionary
++ (MiSnapMibiDigitalIdentitySessionInfo * _Nonnull)from:(NSDictionary<NSString *, id> * _Nonnull)dictionary SWIFT_WARN_UNUSED_RESULT;
+/// Description
+@property (nonatomic, readonly, copy) NSString * _Nonnull description;
+@end
+
 /// Document session info
 SWIFT_CLASS("_TtC10MiSnapCore29MiSnapMibiDocumentSessionInfo")
 @interface MiSnapMibiDocumentSessionInfo : MiSnapMibiSessionInfo
@@ -793,6 +805,8 @@ typedef SWIFT_ENUM(NSInteger, MiSnapMibiSessionInfoType, open) {
   MiSnapMibiSessionInfoTypeVoice = 4,
 /// NFC
   MiSnapMibiSessionInfoTypeNfc = 5,
+/// Digital Identity
+  MiSnapMibiSessionInfoTypeDigitalIdentity = 6,
 };
 
 /// Session info chip unlock mechanism

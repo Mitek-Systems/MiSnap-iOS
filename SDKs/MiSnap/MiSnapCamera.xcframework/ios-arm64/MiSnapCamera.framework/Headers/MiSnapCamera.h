@@ -7,6 +7,7 @@
 //
 
 #import <UIKit/UIKit.h>
+#import <AVFoundation/AVFoundation.h>
 #import <MiSnapCamera/MiSnapCameraParameters.h>
 
 /**
@@ -28,6 +29,17 @@
 - (void)didReceiveSampleBuffer:(CMSampleBufferRef _Nonnull )sampleBuffer;
 
 @optional
+
+/**
+ Called whenever a `MiSnapCamera` instance outputs a new video frame with capture context
+ 
+ @param sampleBuffer A `CMSampleBuffer` object containing the video frame data
+ @param output The `AVCaptureOutput` that produced the sample buffer
+ @param connection The `AVCaptureConnection` from which the sample buffer was received
+ */
+- (void)didReceiveSampleBuffer:(CMSampleBufferRef _Nonnull)sampleBuffer
+                    fromOutput:(AVCaptureOutput * _Nullable)output
+                    connection:(AVCaptureConnection * _Nullable)connection;
 
 /**
  Delegates receive this message whenever a video frame is dropped. This method is called once for each dropped frame. The CMSampleBuffer object passed to this delegate method will contain metadata about the dropped video frame, such as its duration and presentation time stamp, but will contain no actual video data.

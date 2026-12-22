@@ -76,6 +76,19 @@ typedef NS_ENUM(NSInteger, MiSnapDeviceMotionSensitivityLevel) {
     MiSnapDeviceMotionSensitivityLevelHigh = 2
 };
 /**
+ AI-based RTS payload size
+ */
+typedef NS_ENUM(NSInteger, MiSnapAiBasedRtsPayloadSize) {
+    /**
+     Small
+     */
+    MiSnapAiBasedRtsPayloadSizeSmall   = 0,
+    /**
+     Normal
+     */
+    MiSnapAiBasedRtsPayloadSizeNormal  = 1
+};
+/**
  Parameters used during the document acquisition process
  */
 @interface MiSnapParameters : NSObject <NSSecureCoding>
@@ -147,6 +160,54 @@ typedef NS_ENUM(NSInteger, MiSnapDeviceMotionSensitivityLevel) {
  Device motion sensitivity level
  */
 @property (nonatomic, readwrite) MiSnapDeviceMotionSensitivityLevel motionSensitivityLevel;
+/**
+ Indicates whether an AI-based RTS payload should be collected
+
+ Default: `FALSE`
+
+ - Note: if overridden to `TRUE`:
+ - `MiSnapIAD.xcframework` and `IADCommon.xcframework` must be embedded in the app
+ - No other parameters should be modified unless advised by a Mitek representative
+ - Science's optional data redaction parameter is ignored and BSN redaction of NLD documents is not performed. This applies even if Optional data redaction is configured as enabled. Captured document images and extracted data will be returned without BSN redaction.
+ */
+@property (nonatomic) BOOL aiBasedRtsEnabled;
+/**
+ AI-based RTS payload size
+
+ Default: `.normal`
+
+ - Note:
+ - Only has effect when `aiBasedRtsEnabled` is `TRUE`
+ - SaaS integrators should not change the payload option from the default (normal). The small option is exposed for specific use cases and is not supported for SaaS deployments. Changing the setting can result in reduced performance in detecting document injections.
+ 
+ */
+@property (nonatomic, readwrite) MiSnapAiBasedRtsPayloadSize aiBasedRtsPayloadSize;
+/**
+ Base64-encoded AI-based RTS payload encryption key
+
+ When `nil` (default), a preconfigured key is used.
+
+ - Note: Only has effect when `aiBasedRtsEnabled` is `TRUE`
+ */
+@property (nonatomic, readwrite) NSString * _Nullable aiBasedRtsEncryptionKey;
+/**
+ Identifier passed to the server to indicate which key was used to encrypt the payload
+
+ Only needed when the server manages multiple keys.
+
+ Default: `nil` (field is omitted from the payload)
+
+ - Note: Only has effect when `aiBasedRtsEnabled` is `TRUE`
+ */
+@property (nonatomic, readwrite) NSString * _Nullable aiBasedRtsKeyId;
+/**
+ External metadata string included in the AI-based RTS payload
+
+ Default: `nil` (field is omitted from the payload)
+
+ - Note: Only has effect when `aiBasedRtsEnabled` is `TRUE`
+ */
+@property (nonatomic, readwrite) NSString * _Nullable aiBasedRtsExternalMeta;
 /**
  Logs UX parameters into MIBI for analytics
  */

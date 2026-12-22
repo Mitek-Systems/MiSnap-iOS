@@ -6451,6 +6451,34 @@
             "init_kind": "Designated"
           },
           {
+            "kind": "Function",
+            "name": "didMoveToWindow",
+            "printedName": "didMoveToWindow()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@MiSnapAssetManager@objc(cs)MiSnapRecordingIndicatorView(im)didMoveToWindow",
+            "mangledName": "$s18MiSnapAssetManager0aB22RecordingIndicatorViewC15didMoveToWindowyyF",
+            "moduleName": "MiSnapAssetManager",
+            "overriding": true,
+            "objc_name": "didMoveToWindow",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init(frame:)",
@@ -47477,35 +47505,35 @@
     {
       "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapAssetManager\/MiSnapAssetManager\/Utils.swift",
       "kind": "StringLiteral",
-      "offset": 3053,
+      "offset": 3641,
       "length": 9,
       "value": "\"#1554b8\""
     },
     {
       "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapAssetManager\/MiSnapAssetManager\/Utils.swift",
       "kind": "StringLiteral",
-      "offset": 3133,
+      "offset": 3721,
       "length": 9,
       "value": "\"#b6cff6\""
     },
     {
       "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapAssetManager\/MiSnapAssetManager\/Utils.swift",
       "kind": "StringLiteral",
-      "offset": 3216,
+      "offset": 3804,
       "length": 9,
       "value": "\"#ffffff\""
     },
     {
       "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapAssetManager\/MiSnapAssetManager\/Utils.swift",
       "kind": "StringLiteral",
-      "offset": 3298,
+      "offset": 3886,
       "length": 9,
       "value": "\"#000000\""
     },
     {
       "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapAssetManager\/MiSnapAssetManager\/Utils.swift",
       "kind": "IntegerLiteral",
-      "offset": 7253,
+      "offset": 8072,
       "length": 1,
       "value": "0"
     },
@@ -48898,14 +48926,14 @@
     {
       "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapAssetManager\/MiSnapAssetManager\/MiSnapCameraShutterView.swift",
       "kind": "StringLiteral",
-      "offset": 1534,
+      "offset": 1776,
       "length": 41,
       "value": "\"MiSnapCameraShutterViewConfiguration:\n\""
     },
     {
       "filePath": "\/Volumes\/Storage\/jenkins_workspace\/workspace\/MiSnap\/iOS\/iOS_MiSnap_5x\/MiSnapAssetManager\/MiSnapAssetManager\/MiSnapCameraShutterView.swift",
       "kind": "FloatLiteral",
-      "offset": 1836,
+      "offset": 2078,
       "length": 4,
       "value": "0.05"
     },

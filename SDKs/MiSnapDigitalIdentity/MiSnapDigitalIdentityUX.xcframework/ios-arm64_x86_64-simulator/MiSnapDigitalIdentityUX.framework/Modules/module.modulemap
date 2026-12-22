@@ -1,0 +1,4 @@
+framework module MiSnapDigitalIdentityUX {
+  header "MiSnapDigitalIdentityUX-Swift.h"
+  requires objc
+}

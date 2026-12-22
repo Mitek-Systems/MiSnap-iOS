@@ -582,11 +582,11 @@
 		</data>
 		<key>ios-arm64/MiSnapNFC.framework/Info.plist</key>
 		<data>
-		ZqH+/jqQinxLN9rCb2OET3lz9/E=
+		djCO/ztXYiySQ+mI/hGkFbGKymI=
 		</data>
 		<key>ios-arm64/MiSnapNFC.framework/MiSnapNFC</key>
 		<data>
-		8SU7CptjLaFgoJOYLPtWHIjjcxY=
+		ZJNUZXKCii4xZOWSKBY6zcqXyIQ=
 		</data>
 		<key>ios-arm64/MiSnapNFC.framework/Modules/MiSnapNFC.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -614,7 +614,7 @@
 		</data>
 		<key>ios-arm64/MiSnapNFC.framework/_CodeSignature/CodeResources</key>
 		<data>
-		itJ0O/nX6cXCfLB+xbKadLaI0JQ=
+		TZurhhZVOiBZLEhrDxlAZ+LAaKY=
 		</data>
 		<key>ios-arm64/MiSnapNFC.framework/geos</key>
 		<data>
@@ -1198,11 +1198,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapNFC.framework/Info.plist</key>
 		<data>
-		4Lj/+Lv9B9r2n3n/KPiZkyRCAmI=
+		gZqsHDn1Xd0j+pnYx6nDeS/nRNk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapNFC.framework/MiSnapNFC</key>
 		<data>
-		Wj4GfyfzU5UmTGijAAIU/kFyZdw=
+		cOalm/T0W+s7eSpnhkTKQisegZc=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapNFC.framework/Modules/MiSnapNFC.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -1246,7 +1246,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapNFC.framework/_CodeSignature/CodeResources</key>
 		<data>
-		ksVtshsIBIFfRN+vIWmBjcYv4mI=
+		OLLeah0ua08UYhrFUjR6t2Eey2E=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MiSnapNFC.framework/geos</key>
 		<data>
@@ -2267,14 +2267,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			nk8msrO46IsL3zvxX7WqMdCjZnIswFw5xtYBI3hnj0Y=
+			xtJrdPwTFX8+en9NRWEh/Kg6Zhw4CYxwloUqhxvVCxg=
 			</data>
 		</dict>
 		<key>ios-arm64/MiSnapNFC.framework/MiSnapNFC</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zliknMivUK+DX2weEsLoP1BfmBAfd4hCJR1f5IaLeTI=
+			B46gvL2DsnTYAglhnWv/NQmFS3wqBGHf65Zs/S0yYZg=
 			</data>
 		</dict>
 		<key>ios-arm64/MiSnapNFC.framework/Modules/MiSnapNFC.swiftmodule/arm64-apple-ios.abi.json</key>
@@ -2323,7 +2323,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			HD8htI+HYJ/JgxOiAz4y9JHtYB7vblET7Hn19A8ilqo=
+			tvjhO1sN8LsPWmhMuXqF8IEXIuIsznDJpGSQ+FS9XpE=
 			</data>
 		</dict>
 		<key>ios-arm64/MiSnapNFC.framework/geos</key>
@@ -3345,14 +3345,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			4FdyIzAB76HFgK5bP3/tg5hv10qZFxN7qN65Ijycn/A=
+			P8OuhpW8kWMEZiU/69OooFzcBLhFcgcEuhir8RQBoec=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MiSnapNFC.framework/MiSnapNFC</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5zivHu9PLwo6FeuG9N464kGMzY1VeuPrbNHVIi++KBM=
+			JCEu1lPAgmxzVeKzMMFBP9AJmoPnfHEKJFtz2OQxIkU=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MiSnapNFC.framework/Modules/MiSnapNFC.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -3429,7 +3429,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Pdl7uTTZggR3fFBK4QLpxbvZukSmFQsSem3wK8ov9ws=
+			LeNVWbKrNRKNp4cHXtl4aMG+V4Q4OaQG8x/7AoBf+ZY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MiSnapNFC.framework/geos</key>

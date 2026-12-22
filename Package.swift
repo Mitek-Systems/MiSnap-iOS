@@ -12,7 +12,7 @@ let package = Package(
         .library(
             name: "MiSnap",
             targets: ["MiSnap","MiSnapCamera","MiSnapScience","MobileFlow","MiSnapBarcodeScanner","Barkoder","MiSnapCore"]
-            ),
+        ),
         .library(
             name: "MiSnapUX",
             targets: ["MiSnapUX","MiSnapAssetManager"]
@@ -48,7 +48,15 @@ let package = Package(
         .library(
             name: "MiSnapIAD",
             targets: ["MiSnapIAD", "IADCommon"]
-        )
+        ),
+        .library(
+            name: "MiSnapDigitalIdentity",
+            targets: ["MiSnapDigitalIdentity","MiSnapCore"]
+        ),
+        .library(
+            name: "MiSnapDigitalIdentityUX",
+            targets: ["MiSnapDigitalIdentityUX"]
+        ),
     ],
     targets: [
         .binaryTarget(
@@ -122,6 +130,14 @@ let package = Package(
         .binaryTarget(
             name: "Barkoder",
             path: "SDKs/MiSnap/Barkoder.xcframework"
+        ),
+        .binaryTarget(
+            name: "MiSnapDigitalIdentity",
+            path: "SDKs/MiSnapDigitalIdentity/MiSnapDigitalIdentity.xcframework"
+        ),
+        .binaryTarget(
+            name: "MiSnapDigitalIdentityUX",
+            path: "SDKs/MiSnapDigitalIdentity/MiSnapDigitalIdentityUX.xcframework"
         ),
     ]
 )

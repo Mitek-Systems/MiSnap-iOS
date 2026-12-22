@@ -1,0 +1,11 @@
+{
+  "sessionId": "verification-session-push-001",
+  "expiresAt": "2026-12-31T23:59:59Z",
+  "status": "pending",
+  "providerId": "evrotrust",
+  "flowType": "push",
+  "flowDetails": {
+    "message": "Open your provider app and approve the request.",
+    "userIdentifier": "+370 *** **00"
+  }
+}

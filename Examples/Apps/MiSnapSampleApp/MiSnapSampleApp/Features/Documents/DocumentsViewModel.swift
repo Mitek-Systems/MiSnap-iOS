@@ -17,6 +17,8 @@ class DocumentsViewModel: ObservableObject {
     @Published var selectedPreset: DocumentPreset?
     @Published var captureResult: DocumentCaptureResult?
     @Published var alert: AlertConfig?
+    @Published var aiBasedRtsEnabled = false
+    @Published var aiBasedRtsPayloadSize: DocumentAiBasedRtsPayloadSize = .sdkDefault
     @Published var shouldShowCapture = false
     
     let availablePresets = DocumentPreset.allCases
@@ -93,7 +95,7 @@ class DocumentsViewModel: ObservableObject {
     // MARK: - Build MiSnap Configuration
     func makeConfiguration(for preset: DocumentPreset) -> MiSnapConfiguration {
         // Create configuration using the SDK document type
-        let configuration = MiSnapConfiguration(for: preset.documentType)
+        var configuration = MiSnapConfiguration(for: preset.documentType)
             .withCustomUxParameters { parameters in
                 // IMPORTANT: When autoDismiss is false, you must implement the optional
                 // miSnapShouldBeDismissed() delegate callback to properly dismiss the SDK
@@ -101,6 +103,15 @@ class DocumentsViewModel: ObservableObject {
                 // See handleDismiss() and MiSnapViewControllerRepresentable.onShouldBeDismissed
                 parameters.autoDismiss = false
             }
+        
+        // Apply AI-based RTS if enabled
+        if aiBasedRtsEnabled {
+            configuration = configuration
+                .withCustomParameters { parameters in
+                    parameters.aiBasedRtsEnabled = true
+                    parameters.aiBasedRtsPayloadSize = aiBasedRtsPayloadSize.sdkValue
+                }
+        }
         
         // Apply custom parameters for specific document types
         switch preset {
@@ -325,5 +336,26 @@ class DocumentsViewModel: ObservableObject {
     
     private func showLicenseAlert(message: String) {
         alert = .licenseError(message: message)
+    }
+}
+
+enum DocumentAiBasedRtsPayloadSize: Int, CaseIterable, Hashable {
+    case small = 0
+    case normal = 1
+
+    /// Matches `MiSnapParameters.aiBasedRtsPayloadSize` default
+    static let sdkDefault: DocumentAiBasedRtsPayloadSize = .normal
+
+    var title: String {
+        switch self {
+        case .small: return "Small"
+        case .normal: return "Normal"
+        }
+    }
+}
+
+private extension DocumentAiBasedRtsPayloadSize {
+    var sdkValue: MiSnapAiBasedRtsPayloadSize {
+        MiSnapAiBasedRtsPayloadSize(rawValue: rawValue) ?? .normal
     }
 }

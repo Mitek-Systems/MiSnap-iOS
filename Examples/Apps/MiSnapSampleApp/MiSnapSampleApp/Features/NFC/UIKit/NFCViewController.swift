@@ -45,7 +45,7 @@ final class NFCViewController: UIViewController {
 
     override func viewWillAppear(_ animated: Bool) {
         super.viewWillAppear(animated)
-        OrientationManager.shared.setOrientation(.portrait)
+        OrientationManager.shared.setCaptureOrientation()
     }
 
     private func setupLayout() {

@@ -150,6 +150,7 @@ import _SwiftConcurrencyShims
   @objc @_Concurrency.MainActor @preconcurrency public init(with configuration: MiSnapVoiceCaptureConfiguration, delegate: any MiSnapVoiceCaptureViewControllerDelegate)
   @objc @_Concurrency.MainActor @preconcurrency public static func checkMicrophonePermission(handler: @escaping (Swift.Bool) -> Swift.Void)
   @objc @_Concurrency.MainActor @preconcurrency public static func hasMinDiskSpace(_ minDiskSpace: Swift.Int) -> Swift.Bool
+  @_Concurrency.MainActor @preconcurrency @objc override dynamic public func viewDidLoad()
   @_Concurrency.MainActor @preconcurrency @objc override dynamic public func viewWillAppear(_ animated: Swift.Bool)
   @_Concurrency.MainActor @preconcurrency @objc override dynamic public var prefersStatusBarHidden: Swift.Bool {
     @objc get

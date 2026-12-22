@@ -55,8 +55,8 @@ enum LicenseKey {
 
 1. Open `MiSnapSampleApp.xcodeproj` in Xcode.
 2. Select one scheme:
-   - `MiSnapSampleAppSwiftUI`
-   - `MiSnapSampleAppUIKit`
+   - `MiSnapSampleSwiftUI`
+   - `MiSnapSampleUIKit`
 3. Build and run on a device or simulator.
 4. Grant requested permissions (camera/microphone when applicable).
 
@@ -114,19 +114,22 @@ This keeps the integration flow consistent while making each feature easy to ext
 
 ### Localization assets
 
-Each feature's `Shared/Assets/` folder contains directories with localizable strings (e.g., `MiSnapLocalizable.strings` for Documents, `MiSnapFacialCaptureLocalizable.strings` for Face). These are required for the SDK's built-in UI and can be customized to match your app's terminology.
+Each feature's `Shared/Assets/` folder contains directories with localizable strings (e.g., `MiSnapLocalizable.strings` for Documents, `MiSnapFacialCaptureLocalizable.strings` for Face, `MiSnapDigitalIdentityLocalizable.strings` for Digital Identity). These are required for the SDK's built-in UI and can be customized to match your app's terminology.
+
+Digital Identity form field names, descriptions and dropdown options come from the Providers List in English and can be translated with extra keys in `MiSnapDigitalIdentityLocalizable.strings`. See [Localization](../../../Docs/Guides/MiSnapDigitalIdentity/localization.md) in the Digital Identity guides.
 
 ### Navigating a feature
 
 To understand how a feature is integrated, start with its ViewModel in `Features/<Feature>/` (sibling to SwiftUI, UIKit, Shared):
 
-| Feature   | Start here                                   |
-|-----------|----------------------------------------------|
-| Documents | `Features/Documents/DocumentsViewModel.swift` |
-| Face      | `Features/Face/FaceViewModel.swift`          |
-| Voice     | `Features/Voice/VoiceViewModel.swift`        |
-| NFC       | `Features/NFC/NFCViewModel.swift`            |
-| Workflow  | `Features/Workflow/WorkflowViewModel.swift`  |
+| Feature          | Start here                                              |
+|------------------|---------------------------------------------------------|
+| Documents        | `Features/Documents/DocumentsViewModel.swift`           |
+| Face             | `Features/Face/FaceViewModel.swift`                     |
+| Voice            | `Features/Voice/VoiceViewModel.swift`                   |
+| NFC              | `Features/NFC/NFCViewModel.swift`                       |
+| Digital Identity | `Features/DigitalIdentity/DigitalIdentityViewModel.swift` |
+| Workflow         | `Features/Workflow/WorkflowViewModel.swift`             |
 
 Each ViewModel shows license setup, permission checks, SDK configuration, and delegate/result handling. From there, see the corresponding SwiftUI view or UIKit view controller for presentation.
 

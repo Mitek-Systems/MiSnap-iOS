@@ -23,13 +23,18 @@ public enum MitekPlatformError: Error {
     var stringValue: String {
         switch self {
         case .error(let string, let int):
+            let httpErrorMessage = string.isEmpty ? "" : ": " + string
             switch int {
-            case 400:   return "Bad Request"
-            case 401:   return "Client Authentication Failed"
-            case 403:   return "Forbidden"
-            case 404:   return "Not Found"
-            case 500:   return "Internal Server Error"
-            case 502:   return "Bad Gateway"
+            case 400:   return "400: Bad Request" + httpErrorMessage
+            case 401:   return "401: Client Authentication Failed" + httpErrorMessage
+            case 403:   return "403: Forbidden" + httpErrorMessage
+            case 404:   return "404: Not Found" + httpErrorMessage
+            case 409:   return "409: Conflict" + httpErrorMessage
+            case 429:   return "429: Too Many Requests" + httpErrorMessage
+            case 500:   return "500: Internal Server Error" + httpErrorMessage
+            case 502:   return "502: Bad Gateway" + httpErrorMessage
+            case 503:   return "503: Service Unavailable" + httpErrorMessage
+            case 504:   return "504: Gateway Timeout" + httpErrorMessage
             default:    return string
             }
         }
@@ -233,6 +238,74 @@ public class MitekPlatform: NSObject {
         submit(requestDictionary: requestDictionary, to: path, method: .post, api: api, completed: completed)
     }
     /**
+     Gets MobileVerify Digital Identity Providers List
+     */
+    public func getDigitalIdentityProvidersList(api: MitekPlatformAPI, completed: @escaping ([String: Any]?, MitekPlatformError?) -> Void) {
+        let path: String
+        switch api {
+        case .v2:
+            guard configurationV2.scope.isValid else {
+                return completed(nil, .error("A valid scope has to be passed into `MitekPlatformConfiguration` initializer. Got \"\(configurationV2.scope)\"", -1))
+            }
+            path = "/api/verify/v2/eid/providers"
+        case .v3:
+            return completed(nil, .error("V3 API doesn't support Digital Identity endpoints. Please use V2", -1))
+        }
+        
+        submit(to: path, method: .get, api: api, completed: completed)
+    }
+    /**
+     Starts MobileVerify Digital Identity Session
+     */
+    public func startDigitalIdentitySession(_ requestDictionary: [String : Any], api: MitekPlatformAPI, completed: @escaping ([String: Any]?, MitekPlatformError?) -> Void) {
+        let path: String
+        switch api {
+        case .v2:
+            guard configurationV2.scope.isValid else {
+                return completed(nil, .error("A valid scope has to be passed into `MitekPlatformConfiguration` initializer. Got \"\(configurationV2.scope)\"", -1))
+            }
+            path = "/api/verify/v2/eid/start"
+        case .v3:
+            return completed(nil, .error("V3 API doesn't support Digital Identity endpoints. Please use V2", -1))
+        }
+        
+        submit(requestDictionary: requestDictionary, to: path, method: .post, api: api, completed: completed)
+    }
+    /**
+     Polls status of MobileVerify Digital Identity Session
+     */
+    public func pollDigitalIdentitySession(_ sessionId: String, api: MitekPlatformAPI, completed: @escaping ([String: Any]?, MitekPlatformError?) -> Void) {
+        let path: String
+        switch api {
+        case .v2:
+            guard configurationV2.scope.isValid else {
+                return completed(nil, .error("A valid scope has to be passed into `MitekPlatformConfiguration` initializer. Got \"\(configurationV2.scope)\"", -1))
+            }
+            path = "/api/verify/v2/eid/sessions/" + sessionId
+        case .v3:
+            return completed(nil, .error("V3 API doesn't support Digital Identity endpoints. Please use V2", -1))
+        }
+        
+        submit(to: path, method: .get, api: api, completed: completed)
+    }
+    /**
+     Get MobileVerify Digital Identity User Info
+     */
+    public func getDigitalIdentityUserInfo(_ sessionId: String, api: MitekPlatformAPI, completed: @escaping ([String: Any]?, MitekPlatformError?) -> Void) {
+        let path: String
+        switch api {
+        case .v2:
+            guard configurationV2.scope.isValid else {
+                return completed(nil, .error("A valid scope has to be passed into `MitekPlatformConfiguration` initializer. Got \"\(configurationV2.scope)\"", -1))
+            }
+            path = "/api/verify/v2/eid/sessions/" + sessionId + "/userinfo"
+        case .v3:
+            return completed(nil, .error("V3 API doesn't support Digital Identity endpoints. Please use V2", -1))
+        }
+        
+        submit(to: path, method: .post, api: api, completed: completed)
+    }
+    /**
      MiPass Face and/or Voice Enrollment
      */
     public func enroll(_ requestDictionary: [String : Any], api: MitekPlatformAPI, completed: @escaping ([String: Any]?, MitekPlatformError?) -> Void) {
@@ -293,7 +366,6 @@ public class MitekPlatform: NSObject {
         
         submit(to: path, method: .delete, api: api, completed: completed)
     }
-    // swiftlint:disable line_length
     private func submit(requestDictionary: [String : Any]? = nil, to path: String, method: MitekPlatformHttpMethod, api: MitekPlatformAPI, completed: @escaping ([String: Any]?, MitekPlatformError?) -> Void) {
         let fullPath: String
         switch api {
@@ -369,7 +441,6 @@ public class MitekPlatform: NSObject {
             }
         }
     }
-    // swiftlint:enable line_length
     
     private func submit(request: URLRequest, dataTask: URLSessionDataTask?, completed: @escaping ([String: Any]?, MitekPlatformError?) -> Void) {
         var dataTask = dataTask
@@ -383,11 +454,18 @@ public class MitekPlatform: NSObject {
                 print("[MitekPlatform] An error occured when sending the request to the server")
                 completed(nil, .error(error.localizedDescription, -1))
                 return
-            } else if let httpResponse = response as? HTTPURLResponse {
+            }
+            
+            if let httpResponse = response as? HTTPURLResponse {
                 if httpResponse.statusCode >= 400 && httpResponse.statusCode < 600 {
-                    print("[MitekPlatform] HTTP error: \(httpResponse.statusCode)")
-                    completed(nil, .error("Server response status", httpResponse.statusCode))
-                    return
+                    var message = ""
+                    if let data {
+                        message = String(data: data, encoding: .utf8) ?? ""
+                    }
+                    let error = MitekPlatformError.error(message, httpResponse.statusCode)
+                    
+                    print("[MitekPlatform] " + error.stringValue)
+                    return completed(nil, error)
                 }
                 if let allHeaderFields = httpResponse.allHeaderFields as? [String : String] {
                     if let serverProcessingTime = allHeaderFields["mitek-ServerProcessingTime"], let time = TimeInterval(serverProcessingTime) {
@@ -396,7 +474,7 @@ public class MitekPlatform: NSObject {
                 }
             }
             
-            guard let data = data else { fatalError("[MitekPlatform] response data is nil") }
+            guard let data else { fatalError("[MitekPlatform] response data is nil") }
             
             // Uncomment to save response json for debugging purposes
             //save(data, suffix: "response")

@@ -170,22 +170,26 @@ class MiSnapWorkflowViewControllerFactory {
         }
     }
     #endif
+    
     /**
-     Supported orientation for a given step
+     Supported orientation for a given step and the workflow's traits
      */
-    func supportedOrientationFor(step: MiSnapWorkflowStep) -> UIInterfaceOrientationMask {
+    func supportedOrientationFor(step: MiSnapWorkflowStep, traits: UITraitCollection) -> UIInterfaceOrientationMask {
+        // Like the step view controllers: rotate only where there's room (iPad, iPhone Duo inner display)
+        let sizeClassOrientation: UIInterfaceOrientationMask =
+            traits.horizontalSizeClass == .regular && traits.verticalSizeClass == .regular ? .all : .portrait
         switch step {
         #if canImport(MiSnapNFCUX) && canImport(MiSnapNFC)
-        case .nfc:      
-            return .portrait
+        case .nfc:
+            return sizeClassOrientation
         #endif
         #if canImport(MiSnapFacialCaptureUX) && canImport(MiSnapFacialCapture)
-        case .face:     
-            return UIDevice.current.userInterfaceIdiom == .pad ? .all : .portrait
+        case .face:
+            return sizeClassOrientation
         #endif
         #if canImport(MiSnapVoiceCaptureUX) && canImport(MiSnapVoiceCapture)
-        case .voice:    
-            return .portrait
+        case .voice:
+            return sizeClassOrientation
         #endif
         #if canImport(MiSnapUX) && canImport(MiSnap)
         case .passport, .checkFront, .checkBack:

@@ -82,6 +82,7 @@ class MiSnapWorkflowViewController: UIViewController {
     private var controller: MiSnapWorkflowController?
     private var currentChildVC: UIViewController?
     private var supportedOrientation: UIInterfaceOrientationMask = .all
+    private var currentStep: MiSnapWorkflowStep = .none
     /**
      Initializes a view controller for MobileVerify
      */
@@ -148,6 +149,16 @@ class MiSnapWorkflowViewController: UIViewController {
     
     required init?(coder: NSCoder) {
         fatalError("init(coder:) has not been implemented")
+    }
+    
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        if #available(iOS 17.0, *) {
+            // Steps that follow size classes (face, NFC, voice) change orientations when an iPhone Duo folds or unfolds
+            registerForTraitChanges([UITraitHorizontalSizeClass.self, UITraitVerticalSizeClass.self]) { (self: Self, _: UITraitCollection) in
+                self.updateSupportedOrientation(for: self.traitCollection)
+            }
+        }
     }
     
     override func viewDidAppear(_ animated: Bool) {
@@ -229,6 +240,42 @@ class MiSnapWorkflowViewController: UIViewController {
         }
     }
     
+    private func updateSupportedOrientation(for traits: UITraitCollection) {
+        guard let orientation = controller?.supportedOrientationForCurrentStep(traits: traits),
+              orientation != supportedOrientation else { return }
+        apply(orientation, for: currentStep)
+    }
+    
+    /// One path for a new step and for a fold/unfold: the host, the window and the scene all learn the new orientations
+    private func apply(_ orientation: UIInterfaceOrientationMask, for step: MiSnapWorkflowStep) {
+        supportedOrientation = orientation
+        currentStep = step
+        // Hosts may lock app-wide orientations from this callback (see the sample app's `OrientationManager`)
+        delegate?.miSnapWorkflowOrientationDidChange(orientation, for: step)
+        
+        if #available(iOS 16.0, *) {
+            setNeedsUpdateOfSupportedInterfaceOrientations()
+            guard let windowScene = windowScene else { return }
+            for window in windowScene.windows {
+                window.rootViewController?.setNeedsUpdateOfSupportedInterfaceOrientations()
+            }
+            windowScene.requestGeometryUpdate(.iOS(interfaceOrientations: orientation))
+        } else {
+            if orientation == .portrait || orientation == .all {
+                UIDevice.current.setValue(UIDeviceOrientation.portrait.rawValue, forKey: "orientation")
+            } else if orientation == .landscape {
+                UIDevice.current.setValue(UIDeviceOrientation.landscapeLeft.rawValue, forKey: "orientation")
+            }
+            _ = self.supportedInterfaceOrientations
+        }
+    }
+    
+    /// The scene the workflow is shown in; before it's on screen, the app's first scene
+    @available(iOS 13.0, *)
+    private var windowScene: UIWindowScene? {
+        viewIfLoaded?.window?.windowScene ?? UIApplication.shared.connectedScenes.first as? UIWindowScene
+    }
+    
     private func willRotate(for orientationMask: UIInterfaceOrientationMask) -> Bool {
         if UIInterfaceOrientation.current.isPortrait && (orientationMask == .landscape || orientationMask == .landscapeLeft || orientationMask == .landscapeRight) {
             return true
@@ -250,33 +297,16 @@ extension MiSnapWorkflowViewController: MiSnapWorkflowControllerDelegate {
         dismiss()
     }
     
+    var orientationTraits: UITraitCollection {
+        // Before it's on screen the controller has no size classes yet; the scene has
+        guard #available(iOS 13.0, *), traitCollection.horizontalSizeClass == .unspecified,
+              let sceneTraits = windowScene?.traitCollection else { return traitCollection }
+        return sceneTraits
+    }
+    
     func miSnapWorkflowControllerPresent(_ vc: UIViewController!, supportedOrientation: UIInterfaceOrientationMask, step: MiSnapWorkflowStep) {
-        self.supportedOrientation = supportedOrientation
-        
-        // Notify delegate about orientation change
-        delegate?.miSnapWorkflowOrientationDidChange(supportedOrientation, for: step)
-        
-        var delay: Int = 0
-        if willRotate(for: supportedOrientation) {
-            delay = 250
-        }
-        
-        if #available(iOS 16.0, *) {
-            setNeedsUpdateOfSupportedInterfaceOrientations()
-            guard let windowScene = UIApplication.shared.connectedScenes.first as? UIWindowScene else { return }
-            for window in windowScene.windows {
-                window.rootViewController?.setNeedsUpdateOfSupportedInterfaceOrientations()
-            }
-            windowScene.requestGeometryUpdate(.iOS(interfaceOrientations: supportedOrientation))
-        } else {
-            if supportedOrientation == .portrait || supportedOrientation == .all {
-                UIDevice.current.setValue(UIDeviceOrientation.portrait.rawValue, forKey: "orientation")
-            } else if supportedOrientation == .landscape {
-                UIDevice.current.setValue(UIDeviceOrientation.landscapeLeft.rawValue, forKey: "orientation")
-            }
-            
-            _ = self.supportedInterfaceOrientations
-        }
+        let delay = willRotate(for: supportedOrientation) ? 250 : 0
+        apply(supportedOrientation, for: step)
         
         DispatchQueue.main.asyncAfter(deadline: .now() + .milliseconds(delay)) { [weak self] in
             guard let self = self else { return }

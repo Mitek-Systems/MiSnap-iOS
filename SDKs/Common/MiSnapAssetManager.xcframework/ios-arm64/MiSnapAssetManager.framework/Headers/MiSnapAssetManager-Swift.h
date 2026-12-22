@@ -1433,6 +1433,10 @@ SWIFT_CLASS("_TtC18MiSnapAssetManager28MiSnapRecordingIndicatorView")
 /// Creates and returns <code>MiSnapRecordingIndicatorView</code> with text and an optional configuration
 - (nonnull instancetype)initWith:(MiSnapRecordingIndicatorViewConfiguration * _Nullable)configuration text:(NSString * _Nonnull)text OBJC_DESIGNATED_INITIALIZER;
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder SWIFT_UNAVAILABLE;
+/// The dot blinks with a Core Animation opacity animation: unlike <code>UIView.animate</code>, it isn’t skipped while UIKit animations
+/// are disabled (presentations, mode switches), and the dot stays visible if iOS drops the animation. Restarted whenever
+/// the indicator enters a window, since leaving one removes layer animations.
+- (void)didMoveToWindow;
 - (nonnull instancetype)initWithFrame:(CGRect)frame SWIFT_UNAVAILABLE;
 @end
 

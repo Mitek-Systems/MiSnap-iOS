@@ -286,6 +286,7 @@ import _SwiftConcurrencyShims
   case face
   case voice
   case nfc
+  case digitalIdentity
   #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.Int)
   #endif
@@ -398,6 +399,14 @@ import _SwiftConcurrencyShims
   }
   @objc public init()
   @objc public static func from(_ dictionary: [Swift.String : Any]) -> MiSnapMibiDocumentSessionInfo
+  @objc override dynamic public var description: Swift.String {
+    @objc get
+  }
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers @objc public class MiSnapMibiDigitalIdentitySessionInfo : MiSnapMibiSessionInfo {
+  @objc public init()
+  @objc public static func from(_ dictionary: [Swift.String : Any]) -> MiSnapMibiDigitalIdentitySessionInfo
   @objc override dynamic public var description: Swift.String {
     @objc get
   }

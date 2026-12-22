@@ -548,6 +548,10 @@ SWIFT_CLASS("_TtC20MiSnapVoiceCaptureUX32MiSnapVoiceCaptureViewController")
 + (void)checkMicrophonePermissionWithHandler:(void (^ _Nonnull)(BOOL))handler;
 /// Checks if a device has a given space in MB
 + (BOOL)hasMinDiskSpace:(NSInteger)minDiskSpace SWIFT_WARN_UNUSED_RESULT;
+/// Called after the view has been loaded.
+/// note:
+/// Only exposed due to public status of parent’s function. Do not call it.
+- (void)viewDidLoad;
 /// Called when the view is about to made visible
 /// note:
 /// Only exposed due to public status of parent’s function. Do not call it.

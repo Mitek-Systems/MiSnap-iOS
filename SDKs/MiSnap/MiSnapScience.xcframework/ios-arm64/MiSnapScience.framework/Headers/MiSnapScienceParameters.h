@@ -325,6 +325,17 @@ typedef NS_ENUM(NSInteger, MiSnapScienceGeoRegion) {
  */
 @property (nonatomic, readwrite) BOOL optionalDataRedactionEnabled;
 /**
+ Indicates whether an AI-based RTS payload should be collected
+
+ Default: `FALSE`
+
+ - Note: if overridden to `TRUE`:
+ - `MiSnapIAD.xcframework` and `IADCommon.xcframework` must be embedded in the app
+ - No other parameters should be modified unless advised by a Mitek representative
+ - optional data redaction parameter is ignored and BSN redaction of NLD documents is not performed. This applies even if Optional data redaction is configured as enabled. Captured document images and extracted data will be returned without BSN redaction.
+ */
+@property (nonatomic) BOOL aiBasedRtsEnabled;
+/**
  String code for `MiSnapScienceDocumentType`
  */
 + (NSString * _Nonnull)documentTypeCodeFrom:(MiSnapScienceDocumentType)documentType;

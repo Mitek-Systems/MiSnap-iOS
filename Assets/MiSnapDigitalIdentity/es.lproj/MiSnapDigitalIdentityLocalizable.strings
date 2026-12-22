@@ -1,0 +1,67 @@
+/* Providers */
+"di_ux_providers_title" = "Seleccione un proveedor";
+"di_ux_providers" = "Proveedores";
+"di_ux_matching_providers" = "Proveedores coincidentes";
+"di_ux_providers_count_a11y" = "%d proveedores";
+"di_ux_matching_providers_count_a11y" = "%d proveedores coincidentes";
+"di_ux_recently_used" = "Usados recientemente";
+"di_ux_clear_recently_used" = "Borrar proveedores usados recientemente";
+"di_ux_clear_recently_used_title" = "¿Borrar usados recientemente?";
+"di_ux_clear_recently_used_confirm" = "Borrar";
+"di_ux_no_providers" = "No hay proveedores";
+"di_ux_no_providers_found" = "No se encontraron proveedores";
+"di_ux_search_prompt" = "Buscar países o proveedores";
+"di_ux_search" = "Buscar";
+"di_ux_close" = "Cerrar";
+"di_ux_cancel" = "Cancelar";
+"di_ux_ok" = "Aceptar";
+"di_ux_stop_title" = "¿Detener la verificación?";
+"di_ux_stop_message" = "Tendrá que empezar de nuevo para verificar su identidad.";
+"di_ux_stop_confirm" = "Detener";
+"di_ux_stop_keep" = "Continuar";
+
+/* Confirm / form */
+"di_ux_confirm_title" = "Confirmar proveedor";
+"di_ux_selected_provider" = "Proveedor seleccionado";
+"di_ux_confirm_form_enter_details_a11y" = "Proporcione los datos para este proveedor.";
+"di_ux_start_verification" = "Iniciar verificación";
+"di_ux_required_details" = "Datos obligatorios";
+"di_ux_select_one_option" = "Seleccione una opción";
+"di_ux_select_any_option" = "Complete al menos una opción";
+"di_ux_or" = "O";
+"di_ux_select_placeholder" = "Seleccionar";
+"di_ux_invalid_field" = "Introduzca un valor válido para %@.";
+"di_ux_start_hint_incomplete" = "Complete los datos obligatorios para activarlo";
+"di_ux_option_label" = "Opción %d";
+"di_ux_format_help_a11y" = "Ayuda de formato para %@";
+"di_ux_start_footnote_redirect" = "Continuará en un navegador para verificarse con el proveedor.";
+"di_ux_start_footnote_qr" = "Continuará en su app de billetera para verificarse con el proveedor.";
+"di_ux_start_footnote_push" = "Apruebe la solicitud en la app del proveedor cuando se le indique.";
+"di_ux_start_footnote_default" = "Continuará con el proveedor para completar la verificación.";
+
+/* Waiting */
+"di_ux_status_title" = "Esperando la verificación";
+"di_ux_status_default" = "Estamos esperando a que el proveedor termine. Esto puede tardar un momento.";
+"di_ux_status_redirect_open" = "Continúe en el navegador para completar la verificación.";
+"di_ux_status_redirect_return" = "Estamos esperando a que el proveedor termine. Esto puede tardar un momento.";
+"di_ux_status_qr" = "Continúe en su app de billetera para completar la verificación.";
+"di_ux_status_push_default" = "Apruebe la solicitud en su dispositivo. Esto puede tardar un momento.";
+"di_ux_status_verification_code_hint" = "Confirme que este código coincide con el de su app antes de introducir su PIN.";
+"di_ux_status_continue" = "Esperando a que continúe la verificación…";
+
+/* Errors */
+"di_ux_error_invalid_input" = "No se puede iniciar la verificación";
+"di_ux_error_invalid_input_body" = "Estos datos no se pueden usar con este proveedor. Revíselos e inténtelo de nuevo.";
+"di_ux_error_check_details" = "Uno o más campos son inválidos. Revise sus datos e inténtelo de nuevo.";
+"di_ux_error_missing_required" = "Faltan datos obligatorios. Complételos e inténtelo de nuevo.";
+"di_ux_error_check_fields" = "Revise estos datos: %@.";
+"di_ux_error_fill_in_fields" = "Complete estos datos: %@.";
+"di_ux_error_one_of" = "Complete solo uno de estos: %@.";
+"di_ux_error_any_of" = "Complete al menos uno de estos: %@.";
+"di_ux_error_dependent" = "%1$@ también requiere: %2$@.";
+"di_ux_error_banner_a11y" = "Error. %1$@. %2$@";
+
+/* Coverage */
+"di_ux_coverage_none" = "Ningún país indicado";
+"di_ux_coverage_europe" = "Europa · %d países";
+"di_ux_coverage_count" = "%d países";

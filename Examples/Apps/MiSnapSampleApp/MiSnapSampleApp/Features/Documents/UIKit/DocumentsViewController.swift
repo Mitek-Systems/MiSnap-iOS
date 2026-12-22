@@ -14,6 +14,7 @@ final class DocumentsViewController: UIViewController {
     private let viewModel = DocumentsViewModel()
     private var cancellables = Set<AnyCancellable>()
     private var activeCaptureController: MiSnapViewController?
+    private weak var controlsHeaderView: DocumentsControlsHeaderView?
 
     private lazy var collectionView: UICollectionView = {
         let collectionView = UICollectionView(frame: .zero, collectionViewLayout: makeLayout())
@@ -23,6 +24,11 @@ final class DocumentsViewController: UIViewController {
         collectionView.delegate = self
         collectionView.dataSource = self
         collectionView.register(PresetCardCell.self, forCellWithReuseIdentifier: PresetCardCell.reuseIdentifier)
+        collectionView.register(
+            DocumentsControlsHeaderView.self,
+            forSupplementaryViewOfKind: DocumentsControlsHeaderView.elementKind,
+            withReuseIdentifier: DocumentsControlsHeaderView.reuseIdentifier
+        )
         return collectionView
     }()
 
@@ -81,6 +87,28 @@ final class DocumentsViewController: UIViewController {
                 self.presentAlert(from: alert)
             }
             .store(in: &cancellables)
+
+        viewModel.$aiBasedRtsEnabled
+            .receive(on: DispatchQueue.main)
+            .sink { [weak self] isEnabled in
+                guard let self else { return }
+                self.controlsHeaderView?.configure(
+                    isAiBasedRtsEnabled: isEnabled,
+                    payloadSize: self.viewModel.aiBasedRtsPayloadSize
+                )
+            }
+            .store(in: &cancellables)
+
+        viewModel.$aiBasedRtsPayloadSize
+            .receive(on: DispatchQueue.main)
+            .sink { [weak self] payloadSize in
+                guard let self else { return }
+                self.controlsHeaderView?.configure(
+                    isAiBasedRtsEnabled: self.viewModel.aiBasedRtsEnabled,
+                    payloadSize: payloadSize
+                )
+            }
+            .store(in: &cancellables)
     }
 
     private func presentCapture(for preset: DocumentPreset) {
@@ -120,6 +148,18 @@ final class DocumentsViewController: UIViewController {
                 trailing: sectionInset
             )
 
+            let headerSize = NSCollectionLayoutSize(
+                widthDimension: .fractionalWidth(1.0),
+                heightDimension: .estimated(96)
+            )
+            let header = NSCollectionLayoutBoundarySupplementaryItem(
+                layoutSize: headerSize,
+                elementKind: DocumentsControlsHeaderView.elementKind,
+                alignment: .top
+            )
+            header.contentInsets = NSDirectionalEdgeInsets(top: sectionInset, leading: sectionInset, bottom: sectionInset, trailing: sectionInset)
+            section.boundarySupplementaryItems = [header]
+
             return section
         }
     }
@@ -141,6 +181,36 @@ extension DocumentsViewController: UICollectionViewDataSource {
         let preset = viewModel.availablePresets[indexPath.item]
         cell.configure(symbolName: preset.symbolName, title: preset.rawValue)
         return cell
+    }
+
+    func collectionView(
+        _ collectionView: UICollectionView,
+        viewForSupplementaryElementOfKind kind: String,
+        at indexPath: IndexPath
+    ) -> UICollectionReusableView {
+        guard
+            kind == DocumentsControlsHeaderView.elementKind,
+            let header = collectionView.dequeueReusableSupplementaryView(
+                ofKind: kind,
+                withReuseIdentifier: DocumentsControlsHeaderView.reuseIdentifier,
+                for: indexPath
+            ) as? DocumentsControlsHeaderView
+        else {
+            return UICollectionReusableView()
+        }
+
+        header.configure(
+            isAiBasedRtsEnabled: viewModel.aiBasedRtsEnabled,
+            payloadSize: viewModel.aiBasedRtsPayloadSize
+        )
+        header.onAiBasedRtsChanged = { [weak self] isEnabled in
+            self?.viewModel.aiBasedRtsEnabled = isEnabled
+        }
+        header.onPayloadSizeChanged = { [weak self] payloadSize in
+            self?.viewModel.aiBasedRtsPayloadSize = payloadSize
+        }
+        controlsHeaderView = header
+        return header
     }
 }
 
@@ -186,5 +256,120 @@ extension DocumentsViewController: MiSnapViewControllerDelegate {
         guard let preset = viewModel.selectedPreset else { return }
         let handler = viewModel.handleCustomTutorial(for: preset)
         handler?(documentType, tutorialMode, mode, statuses, image, activeCaptureController)
+    }
+}
+
+// MARK: - Controls Header
+
+private final class DocumentsControlsHeaderView: UICollectionReusableView {
+    static let reuseIdentifier = "DocumentsControlsHeaderView"
+    static let elementKind = "DocumentsControlsHeaderViewKind"
+
+    var onAiBasedRtsChanged: ((Bool) -> Void)?
+    var onPayloadSizeChanged: ((DocumentAiBasedRtsPayloadSize) -> Void)?
+
+    private let iconView = UIImageView()
+    private let titleLabel = UILabel()
+    private let toggleSwitch = UISwitch()
+
+    private let payloadIconView = UIImageView()
+    private let payloadTitleLabel = UILabel()
+    private let payloadMenuButton = UIButton(type: .system)
+
+    override init(frame: CGRect) {
+        super.init(frame: frame)
+        setupViews()
+        setupLayout()
+    }
+
+    required init?(coder: NSCoder) {
+        fatalError("init(coder:) has not been implemented")
+    }
+
+    func configure(isAiBasedRtsEnabled: Bool, payloadSize: DocumentAiBasedRtsPayloadSize = .sdkDefault) {
+        toggleSwitch.setOn(isAiBasedRtsEnabled, animated: false)
+        payloadMenuButton.setTitle(payloadSize.title, for: .normal)
+        payloadMenuButton.menu = makePayloadMenu(current: payloadSize)
+        payloadMenuButton.isEnabled = isAiBasedRtsEnabled
+    }
+
+    private func setupViews() {
+        iconView.translatesAutoresizingMaskIntoConstraints = false
+        iconView.image = UIImage(systemName: "sparkles")
+        iconView.tintColor = .label
+        iconView.preferredSymbolConfiguration = .init(pointSize: 18, weight: .semibold)
+
+        titleLabel.translatesAutoresizingMaskIntoConstraints = false
+        titleLabel.text = "AI-based RTS"
+        titleLabel.font = .preferredFont(forTextStyle: .headline)
+        titleLabel.textColor = .label
+
+        toggleSwitch.translatesAutoresizingMaskIntoConstraints = false
+        toggleSwitch.addTarget(self, action: #selector(toggleChanged), for: .valueChanged)
+
+        payloadIconView.translatesAutoresizingMaskIntoConstraints = false
+        payloadIconView.image = UIImage(systemName: "arrow.down.doc")
+        payloadIconView.tintColor = .label
+        payloadIconView.preferredSymbolConfiguration = .init(pointSize: 18, weight: .semibold)
+
+        payloadTitleLabel.translatesAutoresizingMaskIntoConstraints = false
+        payloadTitleLabel.text = "Payload Size"
+        payloadTitleLabel.font = .preferredFont(forTextStyle: .headline)
+        payloadTitleLabel.textColor = .label
+
+        payloadMenuButton.translatesAutoresizingMaskIntoConstraints = false
+        payloadMenuButton.setTitle(DocumentAiBasedRtsPayloadSize.sdkDefault.title, for: .normal)
+        payloadMenuButton.semanticContentAttribute = .forceRightToLeft
+        payloadMenuButton.showsMenuAsPrimaryAction = true
+        payloadMenuButton.changesSelectionAsPrimaryAction = false
+        payloadMenuButton.menu = makePayloadMenu(current: .sdkDefault)
+
+        addSubview(iconView)
+        addSubview(titleLabel)
+        addSubview(toggleSwitch)
+        addSubview(payloadIconView)
+        addSubview(payloadTitleLabel)
+        addSubview(payloadMenuButton)
+    }
+
+    private func setupLayout() {
+        NSLayoutConstraint.activate([
+            iconView.leadingAnchor.constraint(equalTo: leadingAnchor),
+            iconView.topAnchor.constraint(equalTo: topAnchor, constant: 12),
+            iconView.widthAnchor.constraint(equalToConstant: 20),
+            iconView.heightAnchor.constraint(equalToConstant: 20),
+
+            titleLabel.leadingAnchor.constraint(equalTo: iconView.trailingAnchor, constant: 8),
+            titleLabel.centerYAnchor.constraint(equalTo: iconView.centerYAnchor),
+
+            toggleSwitch.leadingAnchor.constraint(greaterThanOrEqualTo: titleLabel.trailingAnchor, constant: 12),
+            toggleSwitch.trailingAnchor.constraint(equalTo: trailingAnchor),
+            toggleSwitch.centerYAnchor.constraint(equalTo: iconView.centerYAnchor),
+
+            payloadIconView.leadingAnchor.constraint(equalTo: leadingAnchor),
+            payloadIconView.topAnchor.constraint(equalTo: iconView.bottomAnchor, constant: 16),
+            payloadIconView.widthAnchor.constraint(equalToConstant: 20),
+            payloadIconView.heightAnchor.constraint(equalToConstant: 20),
+            payloadIconView.bottomAnchor.constraint(equalTo: bottomAnchor, constant: -12),
+
+            payloadTitleLabel.leadingAnchor.constraint(equalTo: payloadIconView.trailingAnchor, constant: 8),
+            payloadTitleLabel.centerYAnchor.constraint(equalTo: payloadIconView.centerYAnchor),
+
+            payloadMenuButton.leadingAnchor.constraint(greaterThanOrEqualTo: payloadTitleLabel.trailingAnchor, constant: 12),
+            payloadMenuButton.trailingAnchor.constraint(equalTo: trailingAnchor),
+            payloadMenuButton.centerYAnchor.constraint(equalTo: payloadIconView.centerYAnchor)
+        ])
+    }
+
+    @objc private func toggleChanged(_ sender: UISwitch) {
+        onAiBasedRtsChanged?(sender.isOn)
+    }
+
+    private func makePayloadMenu(current: DocumentAiBasedRtsPayloadSize) -> UIMenu {
+        UIMenu(title: "", options: .displayInline, children: DocumentAiBasedRtsPayloadSize.allCases.map { size in
+            UIAction(title: size.title, state: current == size ? .on : .off) { [weak self] _ in
+                self?.onPayloadSizeChanged?(size)
+            }
+        })
     }
 }

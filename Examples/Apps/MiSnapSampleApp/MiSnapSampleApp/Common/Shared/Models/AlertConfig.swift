@@ -13,17 +13,28 @@ struct AlertConfig: Identifiable {
     let message: String
     let primaryButton: AlertButton?
     let secondaryButton: AlertButton?
+    let monospacedMessage: Bool
+    let images: [UIImage]
     
     struct AlertButton {
         let title: String
         let action: () -> Void
     }
     
-    init(title: String, message: String, primaryButton: AlertButton? = nil, secondaryButton: AlertButton? = nil) {
+    init(
+        title: String,
+        message: String,
+        primaryButton: AlertButton? = nil,
+        secondaryButton: AlertButton? = nil,
+        monospacedMessage: Bool = false,
+        images: [UIImage] = []
+    ) {
         self.title = title
         self.message = message
         self.primaryButton = primaryButton
         self.secondaryButton = secondaryButton
+        self.monospacedMessage = monospacedMessage
+        self.images = images
     }
     
     var alert: Alert {
